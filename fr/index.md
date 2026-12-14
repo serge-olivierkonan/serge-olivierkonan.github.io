@@ -9,7 +9,7 @@ lang: fr
   <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
   <div style="flex:1; min-width:260px;">
 
-# Je transforme les compromis des objets connectés en produits durables.
+<h1>Je transforme les compromis des objets connectés en produits durables.</h1>
 
   </div>
 </div>

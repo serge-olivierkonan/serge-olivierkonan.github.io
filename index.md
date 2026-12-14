@@ -7,7 +7,7 @@ title: Home
   <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
   <div style="flex:1; min-width:260px;">
 
-# I turn connected-device trade-offs into products that last.
+<h1>I turn connected-device trade-offs into products that last.</h1>
 
   </div>
 </div>
