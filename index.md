@@ -17,6 +17,14 @@ international go-to-market.
 [How I work]({{ "/how-i-work/" | relative_url }}) ·
 [About & contact]({{ "/about/" | relative_url }})
 
+## Products I manage
+
+Real hardware, managed end to end — from validation to launch, through
+end-of-life transitions, and across international markets.
+
+**[See the products]({{ "/products/" | relative_url }})** — with links to the
+official datasheets.
+
 ## Where I focus
 
 **Connected hardware** — Requirements, connectivity choices, and the discipline
@@ -36,6 +44,6 @@ end-of-life transitions customers experience as continuity, not disruption.
 approach requirements, trade-offs, pricing logic, and launch sequencing. The
 product and figures are invented; the method is the point.
 
-> **Why illustrative?** My project work is under NDA, so this portfolio uses
+> **Why illustrative?** My project work is under confidentiality, so this portfolio uses
 > fictional exercises and public sources to demonstrate method. I am happy to
 > discuss my experience and approach in conversation.

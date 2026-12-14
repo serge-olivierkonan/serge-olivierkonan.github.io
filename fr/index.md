@@ -15,6 +15,14 @@ l'installation — en français comme en anglais.
 **Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
 
+## Produits que je gère
+
+Du matériel réel, géré de bout en bout — de la validation au lancement, en
+passant par les transitions de fin de vie et les marchés internationaux.
+
+**[Voir les produits]({{ "/fr/products/" | relative_url }})** — avec les liens
+vers les fiches techniques officielles.
+
 ## Domaines d'intervention
 
 **Matériel connecté** — Exigences, choix de connectivité, et la discipline de
