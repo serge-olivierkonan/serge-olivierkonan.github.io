@@ -42,8 +42,8 @@ support.
 
 ## Langues
 
-- 🇫🇷 **Français** — langue maternelle
-- 🇬🇧 **Anglais** — professionnel
+- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **Français** — langue maternelle
+- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **Anglais** — professionnel
 
 ## Contact
 

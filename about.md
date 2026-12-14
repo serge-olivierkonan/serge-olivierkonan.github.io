@@ -38,8 +38,8 @@ support teams.
 
 ## Languages
 
-- 🇫🇷 **French** — native
-- 🇬🇧 **English** — professional
+- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **French** — native
+- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **English** — professional
 
 ## Contact
 
