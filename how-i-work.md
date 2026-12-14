@@ -47,3 +47,29 @@ audience that actually has to act on them.
 These principles are demonstrated in the
 [case studies]({{ "/case-studies/" | relative_url }}), which use fictional
 exercises and public sources.
+
+## Experience at a glance
+
+### Product Manager — smart metering products and communication modules
+
+- Own end-to-end product lifecycles, roadmaps and business strategy, from
+  requirements and development through end-of-life
+- Work cross-functionally with sales, bid, engineering and professional
+  services teams to align developments with market requirements
+- Lead internal and external portfolio communications; present products to
+  prospective customers and represent the portfolio at industry events
+- Build and evaluate business cases during and after project execution, with
+  regular portfolio reporting and performance reviews
+
+### Technical Support Specialist — connected metering and utility software
+
+- Troubleshoot and resolve complex hardware, software, database and networking
+  problems across global deployments
+- Install, maintain and administer systems, applications and infrastructure,
+  including SQL databases and Windows/Azure environments
+- Investigate product and process issues, develop technical solutions, and
+  take part in beta-phase product development
+- Prepare briefings, reports and system-efficiency evaluations; create and
+  maintain product and training documentation
+- Train customers in product configuration, troubleshooting and system usage;
+  act as a technical escalation point

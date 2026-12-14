@@ -51,3 +51,31 @@ anglais, pour le public qui doit réellement agir à partir d'eux.
 Ces principes sont illustrés dans les
 [études de cas]({{ "/fr/case-studies/" | relative_url }}), qui utilisent des
 exercices fictifs et des sources publiques.
+
+## Expérience en bref
+
+### Chef de produit — produits de comptage intelligent et modules de communication
+
+- Pilotage du cycle de vie complet des produits, des feuilles de route et de
+  la stratégie, des exigences et du développement jusqu'à la fin de vie
+- Collaboration transverse avec les équipes ventes, offres, ingénierie et
+  services professionnels pour aligner les développements sur les exigences
+  du marché
+- Communication interne et externe sur le portefeuille ; présentation des
+  produits aux clients potentiels et représentation lors d'événements du
+  secteur
+- Construction et évaluation de business cases pendant et après l'exécution
+  des projets, avec reporting et revues de performance réguliers
+
+### Spécialiste support technique — comptage connecté et logiciels utilitaires
+
+- Diagnostic et résolution de problèmes complexes de matériel, logiciel, bases
+  de données et réseaux sur des déploiements mondiaux
+- Installation, maintenance et administration de systèmes, applications et
+  infrastructures, y compris bases SQL et environnements Windows/Azure
+- Investigation des problèmes produit et processus, développement de solutions
+  techniques et participation aux phases bêta
+- Préparation de briefings, rapports et évaluations d'efficacité ; création et
+  maintenance de la documentation produit et de formation
+- Formation des clients à la configuration, au diagnostic et à l'utilisation
+  des systèmes ; point d'escalade technique
