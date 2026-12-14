@@ -1,0 +1,50 @@
+---
+layout: page
+title: Produits
+permalink: /fr/products/
+lang: fr
+---
+
+Dans mon poste actuel, je gère un portefeuille de modules de communication
+pour compteurs d'eau résidentiels intelligents : des dispositifs radio sur
+batterie qui transforment les compteurs d'eau mécaniques en points de
+données connectés pour les distributeurs d'eau. Les produits ci-dessous
+sont publics ; les descriptions proviennent des fiches techniques publiées
+par le fabricant, liées sous chaque produit.
+
+## Cyble SM4
+
+Le module de communication de génération actuelle du portefeuille, qui
+succède au Cyble G3. J'ai participé à son cycle de développement produit,
+de la validation au lancement et à la mise sur le marché, en travaillant
+avec la R&D, la fabrication, la supply chain, les ventes et le support.
+C'est un produit résidentiel à fort volume, où les décisions de coût
+unitaire, d'autonomie et de fabricabilité se prennent à l'échelle de la
+production.
+
+[Page produit et fiche technique officielles](https://es.itron.com/en/products/cyble-sm4)
+
+## Cyble G3-ITR / Cyble 4IoT
+
+Un émetteur radio compact pour compteurs d'eau, prenant en charge la
+relève à distance et la collecte de données IoT. J'ai géré ce produit
+établi jusqu'à sa transition de fin de vie : planification du retrait,
+introduction du successeur et continuité pour la base installée.
+
+[Page produit et fiche technique officielles](https://emea.itron.com/de/products/cyble-g3-itr)
+
+## Cyble LRFv2
+
+Un module de communication compatible avec la gamme de compteurs d'eau
+froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
+cycle de vie, y compris la planification de continuité à long terme pour
+une base installée importante aux longues durées de vie sur le terrain.
+
+[Page produit et fiche technique officielles](https://emea.itron.com/zh/products/cyble-lrfv2)
+
+---
+
+*Les noms et descriptions des produits sont des informations publiques
+issues du site du fabricant. Aucun chiffre interne, plan ou détail client
+n'est partagé ici ; je serai heureux d'échanger sur mon expérience et mon
+approche en entretien.*
