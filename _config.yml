@@ -3,7 +3,7 @@ description: >-
   Product Manager for connected hardware and IoT: lifecycle, pricing and
   international go-to-market. Illustrative and public-source case studies.
   French native, English professional.
-url: "https://sergekonank225.github.io"
+url: "https://serge-olivierkonan.github.io"
 baseurl: ""
 lang: en
 theme: minima
@@ -11,7 +11,7 @@ minima:
   skin: auto
   social_links:
     - { platform: linkedin, user_url: "https://www.linkedin.com/in/serge-olivier-konan" }
-    - { platform: github, user_url: "https://github.com/sergekonank225" }
+    - { platform: github, user_url: "https://github.com/serge-olivierkonan" }
 header_pages:
   - products.md
   - how-i-work.md

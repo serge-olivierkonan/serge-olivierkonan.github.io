@@ -44,7 +44,7 @@ support teams.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/serge-olivier-konan) ·
-[GitHub](https://github.com/sergekonank225)
+[GitHub](https://github.com/serge-olivierkonan)
 
 CV available on request. Because my project work is under NDA, this site
 demonstrates method through illustrative and public-source case studies; I am

@@ -48,7 +48,7 @@ support.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/serge-olivier-konan) ·
-[GitHub](https://github.com/sergekonank225)
+[GitHub](https://github.com/serge-olivierkonan)
 
 CV disponible sur demande. Mon travail de projet étant couvert par un accord
 de confidentialité, ce site démontre ma méthode à travers des études de cas
