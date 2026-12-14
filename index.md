@@ -3,7 +3,15 @@ layout: home
 title: Home
 ---
 
+<div style="display:flex; flex-wrap:wrap; gap:24px; align-items:center;">
+  <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
+  <div style="flex:1; min-width:260px;">
+
 # I turn connected-device trade-offs into products that last.
+
+  </div>
+</div>
+
 
 Battery life versus data. Cost versus reliability. One platform versus many
 markets. My work is aligning those tensions into a product, a price, and a

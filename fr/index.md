@@ -5,7 +5,15 @@ permalink: /fr/
 lang: fr
 ---
 
+<div style="display:flex; flex-wrap:wrap; gap:24px; align-items:center;">
+  <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
+  <div style="flex:1; min-width:260px;">
+
 # Je transforme les compromis des objets connectés en produits durables.
+
+  </div>
+</div>
+
 
 Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
 nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
