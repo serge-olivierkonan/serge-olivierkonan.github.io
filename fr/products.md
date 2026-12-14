@@ -14,6 +14,8 @@ par le fabricant, liées sous chaque produit.
 
 ## Cyble SM4
 
+![Module Cyble SM4 sur un compteur d'eau]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
+
 Le module de communication de génération actuelle du portefeuille, qui
 succède au Cyble G3. J'ai participé à son cycle de développement produit,
 de la validation au lancement et à la mise sur le marché, en travaillant
@@ -26,6 +28,8 @@ production.
 
 ## Cyble G3-ITR / Cyble 4IoT
 
+![Émetteur radio Cyble G3-ITR]({{ "/assets/images/cyble-g3-itr.jpg" | relative_url }})
+
 Un émetteur radio compact pour compteurs d'eau, prenant en charge la
 relève à distance et la collecte de données IoT. J'ai géré ce produit
 établi jusqu'à sa transition de fin de vie : planification du retrait,
@@ -34,6 +38,8 @@ introduction du successeur et continuité pour la base installée.
 [Page produit et fiche technique officielles](https://emea.itron.com/de/products/cyble-g3-itr)
 
 ## Cyble LRFv2
+
+![Module de communication Cyble LRFv2]({{ "/assets/images/cyble-lrfv2.jpg" | relative_url }})
 
 Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
@@ -44,7 +50,10 @@ une base installée importante aux longues durées de vie sur le terrain.
 
 ---
 
-*Les noms et descriptions des produits sont des informations publiques
-issues du site du fabricant. Aucun chiffre interne, plan ou détail client
+*Les noms, descriptions et images des produits sont des informations
+publiques issues du site et des fiches techniques publiées du fabricant.
+Images des produits © Itron.*
+
+* Aucun chiffre interne, plan ou détail client
 n'est partagé ici ; je serai heureux d'échanger sur mon expérience et mon
 approche en entretien.*
