@@ -54,3 +54,25 @@ manufacturer's website and published datasheets. Product images © Itron.*
 * No internal figures, plans or customer details are
 shared here; I am happy to discuss my experience and approach in
 conversation.*
+
+## Selected work
+
+- **New-generation module launch** — Gathered market requirements and aligned
+  R&D, manufacturing, supply chain, sales and support on the trade-offs that
+  define a connected device: battery life, connectivity, data cadence and unit
+  cost; prepared product letters, installation guides and launch materials.
+- **End-of-life transition** — Managed the phase-out of a legacy module and
+  phase-in of its successor, controlling excess and obsolescence while keeping
+  customers supplied and informed.
+- **Component obsolescence** — Built the business case and cross-functional
+  roadmap to replace a module facing critical component end-of-life, securing
+  delivery continuity.
+- **Secure key transfer** — Led the design of a secure, interoperable process
+  for transferring device keys between vendor and customer systems in
+  multi-vendor metering infrastructure.
+- **Pricing and portfolio management** — Set prices from manufacturing cost,
+  margin guidance, market conditions and currency movements; managed the
+  portfolio day to day with sales, R&D and validation teams.
+- **Competitive teardown** — Benchmarked a direct competitor on pricing,
+  battery lifetime and market adoption; adjusted pricing, battery choice and
+  launch sequencing as a result.

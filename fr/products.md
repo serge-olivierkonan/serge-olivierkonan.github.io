@@ -57,3 +57,28 @@ Images des produits © Itron.*
 * Aucun chiffre interne, plan ou détail client
 n'est partagé ici ; je serai heureux d'échanger sur mon expérience et mon
 approche en entretien.*
+
+## Réalisations sélectionnées
+
+- **Lancement d'un module de nouvelle génération** — Recueil des exigences du
+  marché et alignement de la R&D, de la fabrication, de la supply chain, des
+  ventes et du support sur les arbitrages qui définissent un objet connecté :
+  autonomie, connectivité, cadence des données et coût unitaire ; préparation
+  des lettres produit, guides d'installation et supports de lancement.
+- **Transition de fin de vie** — Gestion de l'arrêt d'un module historique et
+  de l'introduction de son successeur, en maîtrisant les stocks excédentaires
+  et l'obsolescence tout en assurant la continuité d'approvisionnement des
+  clients.
+- **Obsolescence de composants** — Construction du business case et de la
+  feuille de route transverse pour remplacer un module confronté à la fin de
+  vie de composants critiques, en sécurisant la continuité des livraisons.
+- **Transfert sécurisé de clés** — Pilotage de la conception d'un processus
+  sécurisé et interopérable de transfert de clés d'appareils entre systèmes
+  fournisseur et client, dans une infrastructure de comptage multi-fournisseurs.
+- **Tarification et gestion de portefeuille** — Définition des prix à partir
+  des coûts de fabrication, des objectifs de marge, des conditions de marché
+  et des variations de change ; gestion quotidienne du portefeuille avec les
+  équipes ventes, R&D et validation.
+- **Analyse concurrentielle** — Comparaison détaillée d'un concurrent direct
+  sur les prix, l'autonomie et l'adoption par marché ; ajustement des prix, du
+  choix de batterie et du séquencement des lancements en conséquence.
