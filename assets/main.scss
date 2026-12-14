@@ -1,0 +1,18 @@
+---
+# Custom styles on top of the minima theme
+---
+@import "minima";
+
+:root { --accent: #0e6e6b; --warm: #c97b3d; }
+
+.site-title { font-weight: 700; }
+.post-content h1, .home h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.12;
+}
+.post-content blockquote, .home blockquote {
+  border-left: 3px solid var(--warm);
+  color: inherit;
+  font-size: 1.05em;
+}
+a { color: var(--accent); }

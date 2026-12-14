@@ -1,0 +1,37 @@
+---
+layout: page
+title: Français
+permalink: /fr/
+lang: fr
+---
+
+# Je transforme les compromis des objets connectés en produits durables.
+
+Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
+nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
+un prix et un plan de cycle de vie qui restent pertinents des années après
+l'installation — en français comme en anglais.
+
+**Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
+mise sur le marché internationale.
+
+## Domaines d'intervention
+
+**Matériel connecté** — Exigences, choix de connectivité, et la discipline de
+protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
+
+**Tarification et portefeuille** — Des prix construits à partir des coûts, de
+l'économie des canaux et du positionnement concurrentiel ; des décisions jugées
+sur la marge, pas seulement sur le volume.
+
+**Cycle de vie et lancement** — Séquencement des lancements par marché, et
+transitions de fin de vie vécues par les clients comme une continuité.
+
+## Études de cas
+
+Mon travail de projet est couvert par un accord de confidentialité : ce
+portfolio démontre donc ma méthode à travers des exercices fictifs et des
+sources publiques : [voir les études de cas]({{ "/fr/case-studies/" | relative_url }}).
+
+Je serai heureux d'échanger sur mon expérience et mon approche en entretien.
+CV disponible sur demande.

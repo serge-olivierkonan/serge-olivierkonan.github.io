@@ -1,0 +1,41 @@
+---
+layout: home
+title: Home
+---
+
+# I turn connected-device trade-offs into products that last.
+
+Battery life versus data. Cost versus reliability. One platform versus many
+markets. My work is aligning those tensions into a product, a price, and a
+lifecycle plan that still make sense years after installation — in French and
+in English.
+
+**Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
+international go-to-market.
+
+[Read the case studies]({{ "/case-studies/" | relative_url }}) ·
+[How I work]({{ "/how-i-work/" | relative_url }}) ·
+[About & contact]({{ "/about/" | relative_url }})
+
+## Where I focus
+
+**Connected hardware** — Requirements, connectivity choices, and the discipline
+to protect battery life, reliability, and unit cost at the same time.
+
+**Pricing & portfolio** — Pricing built from cost, channel economics, and
+competitive position; portfolio decisions judged on margin, not just volume.
+
+**Lifecycle & go-to-market** — Launch sequencing across markets, and
+end-of-life transitions customers experience as continuity, not disruption.
+
+## Featured case study
+
+### [Launching a connected home device]({{ "/case-studies/connected-device-launch/" | relative_url }})
+
+*Illustrative exercise.* A fictional battery-powered sensor, used to show how I
+approach requirements, trade-offs, pricing logic, and launch sequencing. The
+product and figures are invented; the method is the point.
+
+> **Why illustrative?** My project work is under NDA, so this portfolio uses
+> fictional exercises and public sources to demonstrate method. I am happy to
+> discuss my experience and approach in conversation.
