@@ -10,6 +10,7 @@ theme: minima
 minima:
   skin: auto
   social_links:
+    - { platform: linkedin, user_url: "https://www.linkedin.com/in/serge-olivier-konan" }
     - { platform: github, user_url: "https://github.com/sergekonank225" }
 header_pages:
   - how-i-work.md
