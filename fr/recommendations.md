@@ -9,21 +9,17 @@ Ce que mes managers et collaborateurs disent de notre collaboration. Les
 lettres de recommandation complètes sont disponibles sur demande.
 
 > « Un professionnel proactif, fiable et collaboratif, qui apporte clarté,
-> responsabilité et leadership transversal à chaque initiative qu'il mène. »
-> — **Loïc d'Andrimont**, Senior Manager, Product Management (ancien manager)
-
-> « Son bilinguisme français-anglais, combiné à d'excellentes qualités de
+> responsabilité et leadership transversal à chaque initiative qu'il mène. Son
+> bilinguisme français-anglais, combiné à d'excellentes qualités de
 > présentation, en a fait un représentant de confiance auprès des clients et
 > des partenaires. »
-> — **Loïc d'Andrimont**
+> — **Loïc d'Andrimont**, Senior Manager, Product Management chez Itron (ancien manager)
 
 > « Il s'est constamment distingué par sa rigueur analytique, sa gestion
-> calme des escalades critiques et sa capacité à travailler en autonomie. »
-> — **Dávid Tanács**, Support Manager EMEA (ancien manager)
-
-> « Un professionnel dévoué, ingénieux et techniquement polyvalent, doté d'un
+> calme des escalades critiques et sa capacité à travailler en autonomie. Un
+> professionnel dévoué, ingénieux et techniquement polyvalent, doté d'un
 > excellent sens des affaires, qui élève chaque équipe qu'il rejoint. »
-> — **Dávid Tanács**
+> — **Dávid Tanács**, Support Manager EMEA chez Itron (ancien manager)
 
 ## Distinction
 

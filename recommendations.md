@@ -9,22 +9,16 @@ letters are available on request.
 
 > "A proactive, reliable, and collaborative professional who brings clarity,
 > accountability, and cross-functional leadership to every initiative he
-> undertakes."
-> — **Loïc d'Andrimont**, Senior Manager, Product Management (former manager)
-
-> "His bilingual fluency in English and French, combined with strong
-> presentation skills, made him a trusted representative in customer
+> undertakes. His bilingual fluency in English and French, combined with
+> strong presentation skills, made him a trusted representative in customer
 > engagements and channel partner discussions."
-> — **Loïc d'Andrimont**
+> — **Loïc d'Andrimont**, Senior Manager, Product Management at Itron (former manager)
 
 > "He consistently stood out for his analytical rigor, calm ownership of
 > critical escalations, and ability to work independently with minimal
-> supervision."
-> — **Dávid Tanács**, Support Manager EMEA (former manager)
-
-> "A dedicated, resourceful, and technically versatile professional with great
-> business acumen, who elevates every team he joins."
-> — **Dávid Tanács**
+> supervision. A dedicated, resourceful, and technically versatile
+> professional with great business acumen, who elevates every team he joins."
+> — **Dávid Tanács**, Support Manager EMEA at Itron (former manager)
 
 ## Award
 
