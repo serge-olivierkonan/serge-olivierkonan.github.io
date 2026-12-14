@@ -11,8 +11,7 @@ lang: fr
 > créés pour illustrer une méthode de gestion de produit. Elle ne décrit le
 > travail d'aucun employeur. Une liste de contrôle réutilisable tirée de ce
 > guide est disponible en
-> [téléchargement]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }})
-> (en anglais).
+> [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
 
 # Guide de migration de fin de vie
 
@@ -129,8 +128,7 @@ délais, les canaux migrent sans rupture de stock ni vente de déstockage, et
 la base installée conserve un horizon de support publié. Le véritable produit
 de l'exercice est la liste de contrôle : chaque étape ci-dessus, dans l'ordre,
 avec ses responsables — disponible en
-[téléchargement]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }})
-(en anglais) et réutilisable.
+[téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}) et réutilisable.
 
 ## Réflexion
 

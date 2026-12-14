@@ -20,7 +20,7 @@ tarification et séquencement du lancement pour un capteur fictif sur batterie.
 *Exercice illustratif.* Retirer un appareil fictif de première génération
 pendant la montée en puissance de son successeur : planification de la
 transition, exposition des stocks, communication client — avec une checklist
-de migration téléchargeable (en anglais).
+de migration téléchargeable.
 
 ### [Analyse publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Exercice sur sources publiques.* IKEA, Xiaomi et Levoit comparés sur leurs

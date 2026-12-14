@@ -1,0 +1,51 @@
+---
+layout: page
+title: À propos et contact
+permalink: /fr/about/
+lang: fr
+---
+
+## La gestion de produit, du support au portefeuille
+
+Mon parcours vers la gestion de produit passe par le support technique et le
+maintien en condition opérationnelle de produits connectés — des années à
+observer comment les appareils se comportent sur le terrain, ce qui pose
+difficulté aux installateurs, et ce que les clients demandent réellement.
+Cet ancrage façonne ma façon de gérer les produits aujourd'hui : des
+exigences écrites pour le parc installé réel, des plans de cycle de vie qui
+respectent les obligations d'assistance, et une communication traitée comme
+une partie du produit.
+
+Aujourd'hui, je me concentre sur les portefeuilles de matériel connecté et
+d'IoT : stratégie produit, tarification, mise sur le marché internationale et
+gestion du cycle de vie, en travaillant en transversal avec les équipes
+d'ingénierie, de fabrication, de chaîne d'approvisionnement, de vente et de
+support.
+
+## Certifications et formation
+
+- Certification en gestion de produit — Pendo
+- Certification en intelligence artificielle pour la gestion de produit — Google Cloud
+- ITIL Foundation
+- Formation en technologies de l'information et en informatique industrielle
+
+## Langues
+
+- **Français** — langue maternelle
+- **Anglais** — professionnel
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/serge-olivier-konan) ·
+[GitHub](https://github.com/sergekonank225)
+
+CV disponible sur demande. Mon travail de projet étant couvert par un accord
+de confidentialité, ce site démontre ma méthode à travers des études de cas
+illustratives et fondées sur des sources publiques ; je serai heureux
+d'échanger sur mon expérience et mon approche en entretien.
+
+---
+
+*Les opinions exprimées ici sont personnelles. Les études de cas sont des
+exercices illustratifs ou fondés sur des sources publiques ; elles ne
+décrivent les produits, les clients ni les plans d'aucun employeur.*
