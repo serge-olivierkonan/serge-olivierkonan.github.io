@@ -42,8 +42,8 @@ support.
 
 ## Langues
 
-- **Français** — langue maternelle
-- **Anglais** — professionnel
+- 🇫🇷 **Français** — langue maternelle
+- 🇬🇧 **Anglais** — professionnel
 
 ## Contact
 

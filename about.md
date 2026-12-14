@@ -38,8 +38,8 @@ support teams.
 
 ## Languages
 
-- **French** — native
-- **English** — professional
+- 🇫🇷 **French** — native
+- 🇬🇧 **English** — professional
 
 ## Contact
 
