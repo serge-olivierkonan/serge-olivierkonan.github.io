@@ -56,26 +56,26 @@ exercices fictifs et des sources publiques.
 
 ### Chef de produit — produits de comptage intelligent et modules de communication
 
-- Je pilote le cycle de vie complet des produits, les feuilles de route et
+- Pilotage du cycle de vie complet des produits, des feuilles de route et de
   la stratégie, des exigences et du développement jusqu'à la fin de vie
-- Je collabore de manière transverse avec les équipes ventes, offres,
-  ingénierie et services professionnels pour aligner les développements sur
-  les exigences du marché
-- Je conduis la communication interne et externe sur le portefeuille ; je
-  présente les produits aux clients potentiels et je représente le
-  portefeuille lors d'événements du secteur
-- Je construis et j'évalue des business cases pendant et après l'exécution
-  des projets, avec un reporting et des revues de performance réguliers
+- Collaboration transverse avec les équipes ventes, offres, ingénierie et
+  services professionnels pour aligner les développements sur les exigences
+  du marché
+- Communication interne et externe sur le portefeuille ; présentation des
+  produits aux clients potentiels et représentation lors d'événements du
+  secteur
+- Construction et évaluation de business cases pendant et après l'exécution
+  des projets, avec reporting et revues de performance réguliers
 
 ### Spécialiste support technique (L3) — comptage connecté et logiciels utilitaires
 
-- J'ai diagnostiqué et résolu des problèmes complexes de matériel, logiciel,
-  bases de données et réseaux sur des déploiements mondiaux
-- J'ai installé, maintenu et administré des systèmes, applications et
-  infrastructures, y compris des bases SQL et des environnements Windows/Azure
-- J'ai investigué des problèmes produit et processus, développé des solutions
-  techniques et participé aux phases bêta
-- J'ai préparé des briefings, rapports et évaluations d'efficacité ; j'ai
-  créé et maintenu la documentation produit et de formation
-- J'ai formé les clients à la configuration, au diagnostic et à
-  l'utilisation des systèmes ; j'ai été un point d'escalade technique
+- Diagnostic et résolution de problèmes complexes de matériel, logiciel, bases
+  de données et réseaux sur des déploiements mondiaux
+- Installation, maintenance et administration de systèmes, applications et
+  infrastructures, y compris bases SQL et environnements Windows/Azure
+- Investigation des problèmes produit et processus, développement de solutions
+  techniques et participation aux phases bêta
+- Préparation de briefings, rapports et évaluations d'efficacité ; création et
+  maintenance de la documentation produit et de formation
+- Formation des clients à la configuration, au diagnostic et à l'utilisation
+  des systèmes ; point d'escalade technique
