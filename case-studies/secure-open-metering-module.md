@@ -129,5 +129,5 @@ from 11 December 2027.
   conversation.
 - An open standard is a contract; test the seams with other vendors.
 - Evidence designed early is schedule protection.
-- Hybrid AMR/AMI is a migration strategy, not a compromise: it lets utilities
+- Hybrid AMR/AMI is a migration strategy, not a trade-off: it lets utilities
   move at their pace without replacing installed meters.

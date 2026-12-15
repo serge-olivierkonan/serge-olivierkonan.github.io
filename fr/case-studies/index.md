@@ -34,7 +34,7 @@ Un module fictif de comptage d'eau préparé aux exigences
 européennes de sécurité produit et à la collecte ouverte en réseau fixe, sans
 épuiser son budget d'autonomie.
 
-### [Analyse publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
+### [Analyse comparative publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Exercice sur sources publiques · ~6 min de lecture · Analyse · Tarification · Concurrence*
 
 IKEA, Xiaomi et Levoit comparés sur leurs
