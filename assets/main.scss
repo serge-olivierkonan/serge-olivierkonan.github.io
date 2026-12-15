@@ -29,3 +29,8 @@ hr { border:0; border-top:1px solid #dbe7ee; }
   a, .page-link, .kicker { color:#5eead4; }
   table th { background:#164e63; color:#f0fdfa; }
 }
+/* Force readable light theme */
+:root { color-scheme: light; }
+body, .site-header, .site-footer { background:#fff !important; color:#17202a !important; }
+.site-title, h1, h2, h3, h4 { color:#082f49 !important; }
+p, li, blockquote { color:#17202a; }
