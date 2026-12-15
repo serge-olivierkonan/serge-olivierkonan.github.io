@@ -20,7 +20,7 @@ nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
 un prix et un plan de cycle de vie qui restent pertinents des années après
 l'installation.
 
-**Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
+**Chef de produit · Équipements connectés et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
 
 Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·
@@ -41,7 +41,7 @@ vers les fiches techniques officielles.
 
 ## Domaines d'intervention
 
-**Matériel connecté** — Exigences, choix de connectivité, et la discipline de
+**Équipements connectés** — Exigences, choix de connectivité, et la discipline de
 protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 
 

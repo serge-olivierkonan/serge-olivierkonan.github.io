@@ -21,7 +21,7 @@ ma façon de gérer les produits aujourd'hui : des exigences écrites pour le
 parc installé réel, des plans de cycle de vie qui respectent les obligations
 d'assistance, et une communication traitée comme une partie du produit.
 
-Aujourd'hui, je me concentre sur les portefeuilles de matériel connecté et
+Aujourd'hui, je me concentre sur les portefeuilles de équipements connectés et
 d'IoT — stratégie produit, tarification, mise sur le marché internationale et
 gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
 la zone EMEA, de l'Europe du Sud-Est et de l'APAC — en travaillant en

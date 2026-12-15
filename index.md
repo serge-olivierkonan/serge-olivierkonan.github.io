@@ -17,7 +17,7 @@ Battery life versus data. Cost versus reliability. One platform versus many
 markets. My work is aligning those tensions into a product, a price, and a
 lifecycle plan that still make sense years after installation.
 
-**Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
+**Product Manager · Connected devices & IoT** — lifecycle, pricing, and
 international go-to-market.
 
 Smart metering and utilities · LoRaWAN, Sigfox, wM-Bus and WiZE ·
@@ -38,7 +38,7 @@ official datasheets.
 
 ## Where I focus
 
-**Connected hardware** — Requirements, connectivity choices, and the discipline
+**Connected devices** — Requirements, connectivity choices, and the discipline
 to protect battery life, reliability, and unit cost at the same time.
 
 

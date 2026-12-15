@@ -3,7 +3,7 @@
 Bilingual (EN/FR) Jekyll site for GitHub Pages:
 [serge-olivierkonan.com](https://serge-olivierkonan.com)
 
-Product Manager for connected hardware and IoT — lifecycle, pricing and
+Product Manager for connected devices and IoT — lifecycle, pricing and
 international go-to-market. The case studies are illustrative exercises with
 invented data, plus public-source analyses with citations, in English and
 French.
