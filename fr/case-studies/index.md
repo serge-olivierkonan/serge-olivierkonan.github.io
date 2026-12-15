@@ -20,6 +20,13 @@ de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
 fonctionnelles, indicateurs de succès, déploiement par phases, risques et
 questions ouvertes.
 
+### [Sécurisé dès la conception, ouvert par défaut]({{ "/fr/case-studies/secure-open-metering-module/" | relative_url }})
+*Exercice illustratif · ~6 min de lecture · Cybersécurité RED · CRA · OMS/LoRaWAN · Interopérabilité*
+
+Un module fictif de comptage d'eau préparé aux exigences
+européennes de sécurité produit et à la collecte ouverte en réseau fixe, sans
+épuiser son budget d'autonomie.
+
 ### [Analyse publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Exercice sur sources publiques · ~6 min de lecture · Analyse · Tarification · Concurrence*
 

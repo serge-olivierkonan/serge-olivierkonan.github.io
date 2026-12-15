@@ -17,6 +17,13 @@ A fictional device-management platform defined end to
 end: personas, use cases, functional and non-functional requirements, success
 metrics, phased rollout, risks and open questions.
 
+### [Secure by design, open by default]({{ "/case-studies/secure-open-metering-module/" | relative_url }})
+*Illustrative exercise · ~5 min read · RED Cyber · CRA · OMS/LoRaWAN · Interoperability*
+
+A fictional water-meter module prepared for European
+product-security requirements and open fixed-network collection, without
+spending its battery budget.
+
 ### [Public teardown: three air purifiers, three strategies]({{ "/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Public-source exercise · ~5 min read · Teardown · Pricing · Competitive analysis*
 
