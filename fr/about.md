@@ -31,8 +31,8 @@ d'approvisionnement, de vente et de support.
 ## Certifications et formation
 
 - Certification en gestion de produit — Pendo
-- Certification en intelligence artificielle pour la gestion de produit — Google Cloud
-- ITIL Foundation
+- Certification en intelligence artificielle pour la gestion de produit — Google Cloud × Pendo
+- ITIL v3 Foundation certifié — AXELOS
 - Microsoft Certified Solutions Associate (MCSA)
 - Formation en technologies de l'information et en informatique industrielle
 

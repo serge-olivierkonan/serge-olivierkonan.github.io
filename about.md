@@ -26,8 +26,8 @@ with engineering, manufacturing, supply chain, sales and support teams.
 ## Credentials
 
 - Product Management certification — Pendo
-- AI for Product Management certification — Google Cloud
-- ITIL Foundation
+- AI for Product Management certification — Google Cloud × Pendo
+- ITIL v3 Foundation certified — AXELOS
 - Microsoft Certified Solutions Associate (MCSA)
 - Background in information technology and industrial computer science
 
