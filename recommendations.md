@@ -20,6 +20,17 @@ letters are available on request.
 > professional with great business acumen, who elevates every team he joins."
 > — **Dávid Tanács**, Support Manager EMEA at Itron (former manager)
 
+## LinkedIn recommendations
+
+> "A professional who demonstrates his expertise through his actions focused
+> on results. Always available to support others and provide his expertise. He
+> has the ability to lead projects that can help move our business forward."
+> — **Stephane Mathieu N'guessan**, Country IT Superintendent (former manager, LinkedIn, 2020)
+
+> "He proved eager to learn, approachable, and hardworking... I am sure he
+> will be a great asset for any team or company."
+> — **Aaina Sharma**, Technical Business Analyst (same team, LinkedIn, 2021)
+
 ## Award
 
 **Star Employee Award (2022)** — internal recognition for exceptional

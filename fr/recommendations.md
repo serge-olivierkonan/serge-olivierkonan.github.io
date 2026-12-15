@@ -21,6 +21,19 @@ lettres de recommandation complètes sont disponibles sur demande.
 > excellent sens des affaires, qui élève chaque équipe qu'il rejoint. »
 > — **Dávid Tanács**, Support Manager EMEA chez Itron (ancien manager)
 
+## Recommandations LinkedIn
+
+> « Un professionnel qui démontre son expertise par des actions orientées
+> résultats. Toujours disponible pour soutenir les autres et apporter son
+> expertise. Il a la capacité de mener des projets qui font avancer
+> l'entreprise. »
+> — **Stephane Mathieu N'guessan**, Country IT Superintendent (ancien manager, LinkedIn, 2020)
+
+> « L'un des professionnels les plus dévoués avec lesquels j'ai eu la chance
+> de collaborer. Il est créatif, très disponible, orienté-résultat... Il rend
+> possible l'impossible et est ingénieux dans la résolution des incidents. »
+> — **Lin AKE**, IT Infrastructure Manager (LinkedIn, 2014)
+
 ## Distinction
 
 **Star Employee Award (2022)** — reconnaissance interne pour des contributions
