@@ -54,7 +54,7 @@ d'approvisionnement, de vente et de support.
 [LinkedIn](https://www.linkedin.com/in/serge-olivier-konan) ·
 [GitHub](https://github.com/serge-olivierkonan)
 
-**[Télécharger le résumé d'une page (français)]({{ "/assets/downloads/serge-olivier-konan-resume-une-page-fr.pdf" | relative_url }})** · **[Download one-page summary (English)]({{ "/assets/downloads/serge-olivier-konan-one-page-summary-en.pdf" | relative_url }})**
+**[Télécharger mon résumé en une page (français)]({{ "/assets/downloads/serge-olivier-konan-resume-une-page-fr.pdf" | relative_url }})** · **[Download one-page summary (English)]({{ "/assets/downloads/serge-olivier-konan-one-page-summary-en.pdf" | relative_url }})**
 
 CV disponible sur demande. Mon travail de projet étant couvert par un accord
 de confidentialité, ce site démontre ma méthode à travers des études de cas
