@@ -18,7 +18,7 @@ letters are available on request.
 > critical escalations, and ability to work independently with minimal
 > supervision. A dedicated, resourceful, and technically versatile
 > professional with great business acumen, who elevates every team he joins."
-> — **Dávid Tanács**, Support Manager EMEA at Itron (former manager)
+> — **Dávid Tanács**, Global Support Services Manager EMEA at Itron (former manager)
 
 ## LinkedIn recommendations
 

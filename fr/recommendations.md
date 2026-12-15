@@ -19,7 +19,7 @@ lettres de recommandation complètes sont disponibles sur demande.
 > calme des escalades critiques et sa capacité à travailler en autonomie. Un
 > professionnel dévoué, ingénieux et techniquement polyvalent, doté d'un
 > excellent sens des affaires, qui élève chaque équipe qu'il rejoint. »
-> — **Dávid Tanács**, Support Manager EMEA chez Itron (ancien manager)
+> — **Dávid Tanács**, Global Support Services Manager EMEA chez Itron (ancien manager)
 
 ## Recommandations LinkedIn
 
