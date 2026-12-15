@@ -79,6 +79,7 @@ approche en entretien.*
   des coûts de fabrication, des objectifs de marge, des conditions de marché
   et des variations de change ; gestion quotidienne du portefeuille avec les
   équipes ventes, R&D et validation.
-- **Analyse concurrentielle** — Comparaison détaillée d'un concurrent direct
-  sur les prix, l'autonomie et l'adoption par marché ; ajustement des prix, du
-  choix de batterie et du séquencement des lancements en conséquence.
+- **Analyse concurrentielle** — Évaluation continue des offres concurrentes
+  sur la valeur client, le coût total de possession et le positionnement
+  marché ; utilisation des résultats pour affiner le positionnement produit
+  et les priorités de mise sur le marché.

@@ -73,6 +73,6 @@ conversation.*
 - **Pricing and portfolio management** — Set prices from manufacturing cost,
   margin guidance, market conditions and currency movements; managed the
   portfolio day to day with sales, R&D and validation teams.
-- **Competitive teardown** — Benchmarked a direct competitor on pricing,
-  battery lifetime and market adoption; adjusted pricing, battery choice and
-  launch sequencing as a result.
+- **Competitive analysis** — Continuously assessing competing offerings on
+  customer value, total cost of ownership and market positioning; using the
+  findings to refine product positioning and go-to-market priorities.
