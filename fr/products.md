@@ -69,13 +69,13 @@ approche en entretien.*
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
   et l'obsolescence tout en assurant la continuité d'approvisionnement des
   clients.
-- **Obsolescence de composants** — Construction du business case et de la
-  feuille de route transverse pour remplacer un module confronté à la fin de
-  vie de composants critiques, en sécurisant la continuité des livraisons.
+- **Obsolescence de composants** — Construction continue de business cases et de feuilles
+  de route transverses pour remplacer des modules confrontés à la fin de vie
+  de composants critiques, en sécurisant la continuité des livraisons.
 - **Transfert sécurisé de clés** — Pilotage de la conception d'un processus
   sécurisé et interopérable de transfert de clés d'appareils entre systèmes
   fournisseur et client, dans une infrastructure de comptage multi-fournisseurs.
-- **Tarification et gestion de portefeuille** — Définition des prix à partir
+- **Tarification et gestion de portefeuille** — Définition continue des prix à partir
   des coûts de fabrication, des objectifs de marge, des conditions de marché
   et des variations de change ; gestion quotidienne du portefeuille avec les
   équipes ventes, R&D et validation.

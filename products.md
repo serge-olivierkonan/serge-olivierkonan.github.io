@@ -64,15 +64,15 @@ conversation.*
 - **End-of-life transition** — Managed the phase-out of a legacy module and
   phase-in of its successor, controlling excess and obsolescence while keeping
   customers supplied and informed.
-- **Component obsolescence** — Built the business case and cross-functional
-  roadmap to replace a module facing critical component end-of-life, securing
+- **Component obsolescence** — Building business cases and cross-functional
+  roadmaps to replace modules facing critical component end-of-life, securing
   delivery continuity.
 - **Secure key transfer** — Led the design of a secure, interoperable process
   for transferring device keys between vendor and customer systems in
   multi-vendor metering infrastructure.
-- **Pricing and portfolio management** — Set prices from manufacturing cost,
-  margin guidance, market conditions and currency movements; managed the
-  portfolio day to day with sales, R&D and validation teams.
+- **Pricing and portfolio management** — Setting prices from manufacturing
+  cost, margin guidance, market conditions and currency movements; managing
+  the portfolio day to day with sales, R&D and validation teams.
 - **Competitive analysis** — Continuously assessing competing offerings on
   customer value, total cost of ownership and market positioning; using the
   findings to refine product positioning and go-to-market priorities.
