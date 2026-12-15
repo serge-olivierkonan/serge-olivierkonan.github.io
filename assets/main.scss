@@ -16,21 +16,3 @@
   font-size: 1.05em;
 }
 a { color: var(--accent); }
-
-/* Clean professional */
-.site-header { border-top: 6px solid #0e7490; }
-.site-title, h1, h2, h3 { color: #082f49; }
-a, .page-link { color: #0e7490; }
-.kicker { letter-spacing:.13em; font-size:.72rem; font-weight:700; text-transform:uppercase; color:#0e7490; margin-bottom:10px; }
-table th { background:#e8f3f6; color:#082f49; }
-hr { border:0; border-top:1px solid #dbe7ee; }
-@media (prefers-color-scheme: dark) {
-  .site-title, h1, h2, h3 { color:#e2e8f0; }
-  a, .page-link, .kicker { color:#5eead4; }
-  table th { background:#164e63; color:#f0fdfa; }
-}
-/* Force readable light theme */
-:root { color-scheme: light; }
-body, .site-header, .site-footer { background:#fff !important; color:#17202a !important; }
-.site-title, h1, h2, h3, h4 { color:#082f49 !important; }
-p, li, blockquote { color:#17202a; }
