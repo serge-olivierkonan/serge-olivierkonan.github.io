@@ -52,7 +52,7 @@ maîtrisée d'une crise.
 | A. Dernier achat uniquement | Acheter suffisamment d'anciens capteurs pour couvrir la vie restante du produit | Stock ponctuel important ; risque de stockage et de dépréciation | Erreur de prévision de la demande ; trésorerie immobilisée ; toujours en source unique |
 | B. Reconception vers le capteur de remplacement | Carte + firmware + requalification | Coût ponctuel d'ingénierie et de qualification ; évolution possible du coût unitaire | Dérive du planning ; différences de performance perceptibles par les clients |
 | C. Reconception en double source | Qualifier deux capteurs de remplacement de fournisseurs différents | Coût ponctuel le plus élevé ; deux parcours de qualification | Complexité ; volumes partagés qui affaiblissent les prix |
-| D. Accélérer la génération suivante | Avancer le produit successeur et retirer celui-ci plus tôt | Perturbation maximale ; migration du canal sous pression temporelle | Successeur pas prêt ; le problème se répète à plus grande échelle |
+| D. Accélérer la génération suivante | Avancer le produit successeur et retirer celui-ci plus tôt | Perturbation maximale ; migration des partenaires et des clients sous pression temporelle | Successeur pas prêt ; le problème se répète à plus grande échelle |
 | E. Pont + reconception (A allégé + B) | Dernier achat modeste pour couvrir la fenêtre de reconception, puis bascule | Équilibré : stock limité, un seul programme d'ingénierie | Exige une exécution disciplinée sur les deux volets |
 
 ## Recommandation dans le scénario : E, avec C comme objectif de conception

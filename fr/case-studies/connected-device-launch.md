@@ -94,7 +94,7 @@ génération. L'objet de l'exercice est le processus de décision : quels
 arbitrages ont été faits, quelles preuves les feraient évoluer, et ce qui
 serait mesuré dès le premier jour — taux d'activation, réussite de
 l'appairage, taux de rappels, distribution de l'autonomie sur le terrain et
-marge par canal.
+marge partenaire.
 
 ## Réflexion
 
@@ -107,5 +107,5 @@ aux exigences qui le brisent — est le vrai travail du chef de produit.
 ## Compétences illustrées
 
 Stratégie produit matériel · Gestion des exigences et des arbitrages ·
-Logique de tarification · Stratégie de canal · Séquencement du lancement ·
+Logique de tarification · Stratégie partenaires · Séquencement du lancement ·
 Réflexion cycle de vie

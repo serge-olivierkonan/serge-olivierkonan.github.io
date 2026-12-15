@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Tarifer un appareil connecté sans casser le canal"
-description: "Exercice fictif de tarification matérielle : coûts, prix par paliers, cascade canal, analyse concurrentielle et garde-fous de marge."
+title: "Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution"
+description: "Exercice fictif de tarification matérielle : coûts, prix par paliers, cascade des marges partenaires, analyse concurrentielle et règles de protection de la marge."
 permalink: /fr/case-studies/product-pricing-connected-hardware/
 lang: fr
 ---
@@ -11,7 +11,7 @@ lang: fr
 > produit. Elle ne décrit le travail, les coûts, les marges ni les clients
 > d'aucun employeur.
 
-# Tarifer un appareil connecté sans casser le canal
+# Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution
 
 **Scénario :** « AquaSense Mini » est un capteur fictif sur batterie, vendu
 aux services publics et gestionnaires d'installations, en direct et via des
@@ -34,7 +34,7 @@ marge brute et laisse à chaque partenaire une marge suffisante pour le vendre ?
 | **Coût unitaire total** | **32,50 €** |
 
 À 55 € en prix direct, la marge brute est d'environ 41 %. Cela semble sain,
-jusqu'à l'application simultanée des remises canal, d'un mouvement de devise
+jusqu'à l'application simultanée des remises partenaires, d'un mouvement de devise
 et d'une hausse de composant. Le prix doit survivre au mauvais trimestre, pas
 seulement au plan de lancement.
 
@@ -47,7 +47,7 @@ batterie plus longue, installation plus rapide, meilleures données ou coût
 total plus faible. Sans cette raison, la remise fera le positionnement à
 votre place.
 
-## Prix par paliers : volume, canal, fonctionnalités
+## Tarification par paliers : volume, partenaires, fonctionnalités
 
 ### Paliers de volume
 
@@ -60,7 +60,7 @@ votre place.
 La remise volume se mérite par l'engagement, la précision des prévisions et
 les conditions de paiement, pas parce qu'un appel d'offres est important.
 
-### Cascade canal
+### Cascade des marges partenaires
 
 | Niveau | Prix fictif |
 |---|---:|
@@ -94,7 +94,7 @@ l'option batterie, une quantité minimale, ou le retrait d'une fonctionnalité
 
 ## Garde-fous de remise
 
-- Plancher de marge brute par canal.
+- Plancher de marge brute par partenaire.
 - Remise maximale sans validation gestion de produit.
 - Déclencheur de révision devise au-delà d'une bande convenue.
 - Révision annuelle des prix, communiquée tôt aux partenaires.
@@ -104,7 +104,7 @@ l'option batterie, une quantité minimale, ou le retrait d'une fonctionnalité
 
 Lancer avec Standard comme palier héros, Essentiel pour les appels d'offres
 sensibles au prix, et Premium pour les clients valorisant autonomie et
-analyses. Suivre réalisation de prix, marge brute par canal, taux de gain
+analyses. Suivre prix net réalisé, marge brute par partenaire, taux de gain
 par palier, fréquence des remises, taux d'attache des services et précision
 des prévisions par palier de volume.
 
