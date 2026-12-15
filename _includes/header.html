@@ -14,12 +14,14 @@
       </label>
       <div class="trigger">
         {%- if is_fr -%}
+          <a class="page-link" href="{{ "/fr/" | relative_url }}">Accueil</a>
           <a class="page-link" href="{{ "/fr/products/" | relative_url }}">Produits</a>
           <a class="page-link" href="{{ "/fr/how-i-work/" | relative_url }}">Ma méthode</a>
           <a class="page-link" href="{{ "/fr/case-studies/" | relative_url }}">Études de cas</a>
           <a class="page-link" href="{{ "/fr/recommendations/" | relative_url }}">Recommandations</a>
           <a class="page-link" href="{{ "/fr/about/" | relative_url }}">À propos</a>
         {%- else -%}
+          <a class="page-link" href="{{ "/" | relative_url }}">Home</a>
           <a class="page-link" href="{{ "/products/" | relative_url }}">Products</a>
           <a class="page-link" href="{{ "/how-i-work/" | relative_url }}">How I work</a>
           <a class="page-link" href="{{ "/case-studies/" | relative_url }}">Case studies</a>
