@@ -21,5 +21,12 @@
         {%- endif -%}
       </div>
     </div>
+    <p style="text-align:center; font-size:0.85em; opacity:0.75;">
+      {%- if is_fr -%}
+      © {{ site.time | date: '%Y' }} Serge-Olivier Konan. Tous droits réservés.
+      {%- else -%}
+      © {{ site.time | date: '%Y' }} Serge-Olivier Konan. All rights reserved.
+      {%- endif -%}
+    </p>
   </div>
 </footer>
