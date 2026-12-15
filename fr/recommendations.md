@@ -28,11 +28,13 @@ lettres de recommandation complètes sont disponibles sur demande.
 > expertise. Il a la capacité de mener des projets qui font avancer
 > l'entreprise. »
 > — **Stephane Mathieu N'guessan**, Country IT Superintendent (ancien manager, LinkedIn, 2020)
+> [Voir sur LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
 > « L'un des professionnels les plus dévoués avec lesquels j'ai eu la chance
 > de collaborer. Il est créatif, très disponible, orienté-résultat... Il rend
 > possible l'impossible et est ingénieux dans la résolution des incidents. »
 > — **Lin AKE**, IT Infrastructure Manager (LinkedIn, 2014)
+> [Voir sur LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
 ## Distinction
 

@@ -26,10 +26,12 @@ letters are available on request.
 > on results. Always available to support others and provide his expertise. He
 > has the ability to lead projects that can help move our business forward."
 > — **Stephane Mathieu N'guessan**, Country IT Superintendent (former manager, LinkedIn, 2020)
+> [View on LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
 > "He proved eager to learn, approachable, and hardworking... I am sure he
 > will be a great asset for any team or company."
 > — **Aaina Sharma**, Technical Business Analyst (same team, LinkedIn, 2021)
+> [View on LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
 ## Award
 
