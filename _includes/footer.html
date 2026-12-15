@@ -20,6 +20,17 @@
         {%- endif -%}
       </div>
     </div>
+    <p style="text-align:center;">
+      {%- if is_fr -%}
+      <strong><a href="https://www.linkedin.com/in/serge-olivier-konan">LinkedIn</a></strong> ·
+      <strong><a href="{{ "/assets/downloads/serge-olivier-konan-resume-une-page-fr.pdf" | relative_url }}">Résumé en une page</a></strong> ·
+      <strong><a href="{{ "/fr/about/" | relative_url }}">À propos et contact</a></strong>
+      {%- else -%}
+      <strong><a href="https://www.linkedin.com/in/serge-olivier-konan">LinkedIn</a></strong> ·
+      <strong><a href="{{ "/assets/downloads/serge-olivier-konan-one-page-summary-en.pdf" | relative_url }}">One-page summary</a></strong> ·
+      <strong><a href="{{ "/about/" | relative_url }}">About &amp; contact</a></strong>
+      {%- endif -%}
+    </p>
     <p style="text-align:center; font-size:0.85em; opacity:0.75;">
       {%- if is_fr -%}
       © {{ site.time | date: '%Y' }} Serge-Olivier Konan. Tous droits réservés.
