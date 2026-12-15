@@ -5,6 +5,7 @@ permalink: /fr/
 lang: fr
 ---
 
+<div class="kicker">Matériel connecté · IoT · Services publics intelligents</div>
 <div style="display:flex; flex-wrap:wrap; gap:24px; align-items:center;">
   <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
   <div style="flex:1; min-width:260px;">
