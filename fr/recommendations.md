@@ -36,10 +36,13 @@ lettres de recommandation complètes sont disponibles sur demande.
 > — **Lin AKE**, IT Infrastructure Manager (2014)
 > [Voir sur LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
-## Distinction
+## Distinctions
 
 **Star Employee Award (2022)** — reconnaissance interne pour des contributions
-exceptionnelles et un sens aigu du client.
+exceptionnelles et un sens aigu du client. *Itron (Budapest, Hongrie)*
+
+**ACE Excellence Award (2015)** — reconnaissance interne pour des contributions
+exceptionnelles en équipe. *Tata Consultancy Services (New Delhi, Inde)*
 
 ## Autres recommandations
 

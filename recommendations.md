@@ -33,10 +33,13 @@ letters are available on request.
 > — **Aaina Sharma**, Application Support Executive, Tata Consultancy Services, India (same team, 2021)
 > [View on LinkedIn](https://www.linkedin.com/in/serge-olivier-konan/details/recommendations/)
 
-## Award
+## Awards
 
 **Star Employee Award (2022)** — internal recognition for exceptional
-contributions and a customer-first mindset.
+contributions and a customer-first mindset. *Itron (Budapest, Hungary)*
+
+**ACE Excellence Award (2015)** — internal recognition for exceptional team
+contributions. *Tata Consultancy Services (New Delhi, India)*
 
 ## More recommendations
 
