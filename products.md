@@ -57,10 +57,10 @@ conversation.*
 
 ## Selected work
 
-- **New-generation module launch** — Gathered market requirements and aligned
+- **New-generation module launch** — Gathering market requirements and aligning
   R&D, manufacturing, supply chain, sales and support on the trade-offs that
   define a connected device: battery life, connectivity, data cadence and unit
-  cost; prepared product letters, installation guides and launch materials.
+  cost; preparing product letters, installation guides and launch materials.
 - **End-of-life transition** — Managed the phase-out of a legacy module and
   phase-in of its successor, controlling excess and obsolescence while keeping
   customers supplied and informed.

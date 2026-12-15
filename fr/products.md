@@ -60,7 +60,7 @@ approche en entretien.*
 
 ## Réalisations sélectionnées
 
-- **Lancement d'un module de nouvelle génération** — Recueil des exigences du
+- **Lancement d'un module de nouvelle génération** — Recueil continu des exigences du
   marché et alignement de la R&D, de la fabrication, de la supply chain, des
   ventes et du support sur les arbitrages qui définissent un objet connecté :
   autonomie, connectivité, cadence des données et coût unitaire ; préparation
