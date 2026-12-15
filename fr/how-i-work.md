@@ -7,7 +7,9 @@ lang: fr
 
 Six habitudes qui guident chacune de mes décisions produit.
 
-<svg viewBox="0 0 720 92" role="img" aria-label="Cycle de vie : exigences, lancement, migration, maintien, fin de vie" style="width:100%;height:auto;margin:8px 0 18px"><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0e6e6b"/></marker></defs><g font-family="sans-serif" font-size="15" text-anchor="middle"><g fill="#eef5f4" stroke="#0e6e6b"><rect x="5" y="25" width="125" height="42" rx="8"/><rect x="150" y="25" width="125" height="42" rx="8"/><rect x="295" y="25" width="125" height="42" rx="8"/><rect x="440" y="25" width="125" height="42" rx="8"/><rect x="585" y="25" width="125" height="42" rx="8"/></g><g fill="#123c3a"><text x="67" y="51">Exigences</text><text x="212" y="51">Lancement</text><text x="357" y="51">Migration</text><text x="502" y="51">Maintien en condition</text><text x="647" y="51">Fin de vie</text></g><g stroke="#0e6e6b" stroke-width="2"><line x1="132" y1="46" x2="146" y2="46" marker-end="url(#arr)"/><line x1="277" y1="46" x2="291" y2="46" marker-end="url(#arr)"/><line x1="422" y1="46" x2="436" y2="46" marker-end="url(#arr)"/><line x1="567" y1="46" x2="581" y2="46" marker-end="url(#arr)"/></g></g></svg>
+<img src="{{ "/assets/images/continuous-discovery-fr.webp" | relative_url }}" alt="Boucle de découverte continue du cycle de vie" style="display:block;width:min(92vw,520px);height:auto;margin:18px auto;">
+
+**Découverte continue, pas une ligne droite.** Les exigences sont testées avec les clients, les partenaires et les données terrain avant le lancement, puis revisitées pendant la migration, le maintien en condition et la fin de vie. Chaque phase nourrit la décision suivante : quoi construire, à quel prix, quoi retirer et quoi apprendre ensuite.
 
 ## 1. Partir de la réalité du terrain
 
