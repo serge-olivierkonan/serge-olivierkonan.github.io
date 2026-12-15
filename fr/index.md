@@ -23,6 +23,9 @@ l'installation.
 **Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
 
+Comptage intelligent et services publics · Gestion de projet et analyse
+d'affaires · Bilingue français/anglais
+
 **[Voir les études de cas]({{ "/fr/case-studies/" | relative_url }})** ·
 **[Ma méthode]({{ "/fr/how-i-work/" | relative_url }})** ·
 **[À propos et contact]({{ "/fr/about/" | relative_url }})**
@@ -46,6 +49,15 @@ sur la marge, pas seulement sur le volume.
 
 **Cycle de vie et lancement** — Séquencement des lancements par marché, et
 transitions de fin de vie vécues par les clients comme une continuité.
+
+## Étude de cas à la une
+
+### [PRD d'une plateforme de connectivité]({{ "/fr/case-studies/connectivity-platform-prd/" | relative_url }})
+
+*Exercice illustratif.* Une plateforme fictive de gestion d'appareils définie
+de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
+fonctionnelles, indicateurs de succès, déploiement par phases, risques et
+questions ouvertes.
 
 ## Études de cas
 

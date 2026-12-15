@@ -20,6 +20,9 @@ lifecycle plan that still make sense years after installation.
 **Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
 international go-to-market.
 
+Smart metering and utilities · Project management and business analysis ·
+Bilingual French/English
+
 **[Read the case studies]({{ "/case-studies/" | relative_url }})** ·
 **[How I work]({{ "/how-i-work/" | relative_url }})** ·
 **[About & contact]({{ "/about/" | relative_url }})**
@@ -45,11 +48,11 @@ end-of-life transitions customers experience as continuity, not disruption.
 
 ## Featured case study
 
-### [Launching a connected home device]({{ "/case-studies/connected-device-launch/" | relative_url }})
+### [Connectivity platform PRD]({{ "/case-studies/connectivity-platform-prd/" | relative_url }})
 
-*Illustrative exercise.* A fictional battery-powered sensor, used to show how I
-approach requirements, trade-offs, pricing logic, and launch sequencing. The
-product and figures are invented; the method is the point.
+*Illustrative exercise.* A fictional device-management platform defined end to
+end: personas, use cases, functional and non-functional requirements, success
+metrics, phased rollout, risks and open questions.
 
 > **Why illustrative?** My project work is under confidentiality, so this portfolio uses
 > fictional exercises and public sources to demonstrate method. I am happy to
