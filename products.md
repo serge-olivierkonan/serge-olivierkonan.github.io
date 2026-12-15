@@ -51,9 +51,7 @@ base with long field lifetimes.
 *Product names, descriptions and images are public information from the
 manufacturer's website and published datasheets. Product images © Itron.*
 
-* No internal figures, plans or customer details are
-shared here; I am happy to discuss my experience and approach in
-conversation.*
+*No internal figures, plans or customer details are shared here; I am happy to discuss my experience and approach in conversation.*
 
 ## Selected work
 

@@ -59,11 +59,3 @@ de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
 fonctionnelles, indicateurs de succès, déploiement par phases, risques et
 questions ouvertes.
 
-## Études de cas
-
-Mon travail de projet est couvert par un accord de confidentialité : ce
-portfolio démontre donc ma méthode à travers des exercices fictifs et des
-sources publiques : **[voir les études de cas]({{ "/fr/case-studies/" | relative_url }})**, **[ma méthode]({{ "/fr/how-i-work/" | relative_url }})** et **[à propos]({{ "/fr/about/" | relative_url }})**.
-
-Je serai heureux d'échanger sur mon expérience et mon approche en entretien.
-CV disponible sur demande.

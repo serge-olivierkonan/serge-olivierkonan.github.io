@@ -51,7 +51,7 @@ with engineering, manufacturing, supply chain, sales and support teams.
 
 **[Download one-page summary (English)]({{ "/assets/downloads/serge-olivier-konan-one-page-summary-en.pdf" | relative_url }})** · **[Télécharger mon résumé en une page (français)]({{ "/assets/downloads/serge-olivier-konan-resume-une-page-fr.pdf" | relative_url }})**
 
-CV available on request. Because my project work is under NDA, this site
+CV available on request. Because my project work is under confidentiality, this site
 demonstrates method through illustrative and public-source case studies; I am
 glad to discuss experience and approach in conversation.
 

@@ -4,7 +4,7 @@ title: Case studies
 permalink: /case-studies/
 ---
 
-My project work is under NDA, so these case studies demonstrate method through
+My project work is under confidentiality, so these case studies demonstrate method through
 **fictional exercises with invented data** and **public sources with
 citations**. They never describe, rename, or disguise real projects.
 
