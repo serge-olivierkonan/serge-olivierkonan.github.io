@@ -9,16 +9,19 @@ permalink: /about/
 ## Product management, from technical support to portfolio
 
 My path into product management runs through technical support and sustaining
-engineering for connected products — years spent seeing how devices behave in
-the field, what installers struggle with, and what customers actually ask for.
+engineering for connected products, across Côte d'Ivoire, India and Hungary,
+where I'm now based. Along the way I've worked in telecom network operations
+(NOC), public safety, aviation security, financial services and smart city
+solutions — years spent seeing how systems behave in the field, what
+installers and operators struggle with, and what customers actually ask for.
 That grounding shapes how I manage products today: requirements written for
 the real installed base, lifecycle plans that respect support obligations, and
 communication treated as part of the product.
 
-Today I focus on connected hardware and IoT portfolios: product strategy,
-pricing, international go-to-market, and lifecycle management, working
-cross-functionally with engineering, manufacturing, supply chain, sales, and
-support teams.
+Today I focus on connected hardware and IoT portfolios — product strategy,
+pricing, international go-to-market and lifecycle management across Africa,
+North America, EMEA, South-East Europe and APAC — working cross-functionally
+with engineering, manufacturing, supply chain, sales and support teams.
 
 ## Credentials
 

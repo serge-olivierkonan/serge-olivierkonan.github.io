@@ -10,19 +10,23 @@ lang: fr
 ## La gestion de produit, du support technique au portefeuille
 
 Mon parcours vers la gestion de produit passe par le support technique et le
-maintien en condition opérationnelle de produits connectés — des années à
-observer comment les appareils se comportent sur le terrain, ce qui pose
-difficulté aux installateurs, et ce que les clients demandent réellement.
-Cet ancrage façonne ma façon de gérer les produits aujourd'hui : des
-exigences écrites pour le parc installé réel, des plans de cycle de vie qui
-respectent les obligations d'assistance, et une communication traitée comme
-une partie du produit.
+maintien en condition opérationnelle de produits connectés, entre la Côte
+d'Ivoire, l'Inde et la Hongrie, où je suis aujourd'hui basé. Au fil de ce
+parcours, j'ai travaillé dans l'exploitation de réseaux télécoms (NOC), la
+sécurité publique, la sûreté aéroportuaire, les services financiers et les
+solutions de ville intelligente — des années à observer comment les systèmes
+se comportent sur le terrain, ce qui pose difficulté aux installateurs et aux
+exploitants, et ce que les clients demandent réellement. Cet ancrage façonne
+ma façon de gérer les produits aujourd'hui : des exigences écrites pour le
+parc installé réel, des plans de cycle de vie qui respectent les obligations
+d'assistance, et une communication traitée comme une partie du produit.
 
 Aujourd'hui, je me concentre sur les portefeuilles de matériel connecté et
-d'IoT : stratégie produit, tarification, mise sur le marché internationale et
-gestion du cycle de vie, en travaillant en transversal avec les équipes
-d'ingénierie, de fabrication, de chaîne d'approvisionnement, de vente et de
-support.
+d'IoT — stratégie produit, tarification, mise sur le marché internationale et
+gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
+la zone EMEA, de l'Europe du Sud-Est et de l'APAC — en travaillant en
+transversal avec les équipes d'ingénierie, de fabrication, de chaîne
+d'approvisionnement, de vente et de support.
 
 ## Certifications et formation
 
