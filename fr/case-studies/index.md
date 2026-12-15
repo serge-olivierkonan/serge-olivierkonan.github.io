@@ -44,7 +44,7 @@ connectivité, et les décisions que l'analyse éclairerait.
 ### [Lancer un appareil connecté pour la maison]({{ "/fr/case-studies/connected-device-launch/" | relative_url }})
 *Exercice illustratif · ~4 min de lecture · Lancement · Autonomie · Tarification*
 
-Exigences, compromis d'autonomie, logique de
+Exigences, arbitrages d'autonomie, logique de
 tarification et séquencement du lancement pour un capteur fictif sur batterie.
 
 ### [Guide de migration de fin de vie]({{ "/fr/case-studies/end-of-life-migration-playbook/" | relative_url }})

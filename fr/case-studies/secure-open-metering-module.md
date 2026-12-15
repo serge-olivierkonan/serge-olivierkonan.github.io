@@ -141,5 +141,5 @@ partir du 11 septembre 2026 ; obligations principales du CRA à partir du
 - Un standard ouvert est un contrat ; tester les interfaces avec d'autres
   fournisseurs.
 - Des preuves conçues tôt protègent le calendrier.
-- L'AMR/AMI hybride est une stratégie de migration, pas un compromis :
+- L'AMR/AMI hybride est une stratégie de migration, pas un arbitrage :
   avancer au rythme du distributeur sans remplacer les compteurs installés.
