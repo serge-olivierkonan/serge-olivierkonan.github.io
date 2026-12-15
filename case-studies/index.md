@@ -17,6 +17,13 @@ A fictional device-management platform defined end to
 end: personas, use cases, functional and non-functional requirements, success
 metrics, phased rollout, risks and open questions.
 
+### [Pricing a connected device without killing the channel]({{ "/case-studies/product-pricing-connected-hardware/" | relative_url }})
+*Illustrative exercise · ~4 min read · Pricing · Tier pricing · Margin · Channel*
+
+A fictional hardware pricing exercise: cost build-up,
+volume, channel and feature tiers, competitor ceiling, stress tests and
+discount guardrails.
+
 ### [Secure by design, open by default]({{ "/case-studies/secure-open-metering-module/" | relative_url }})
 *Illustrative exercise · ~5 min read · RED Cyber · CRA · OMS/LoRaWAN · Interoperability*
 

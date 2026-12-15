@@ -1,0 +1,113 @@
+---
+layout: page
+title: "Tarifer un appareil connecté sans casser le canal"
+description: "Exercice fictif de tarification matérielle : coûts, prix par paliers, cascade canal, analyse concurrentielle et garde-fous de marge."
+permalink: /fr/case-studies/product-pricing-connected-hardware/
+lang: fr
+---
+
+> **Exercice illustratif.** Le produit, les chiffres et les résultats de cette
+> étude de cas sont fictifs, créés pour démontrer une méthode de gestion de
+> produit. Elle ne décrit le travail, les coûts, les marges ni les clients
+> d'aucun employeur.
+
+# Tarifer un appareil connecté sans casser le canal
+
+**Scénario :** « AquaSense Mini » est un capteur fictif sur batterie, vendu
+aux services publics et gestionnaires d'installations, en direct et via des
+distributeurs et installateurs. L'ingénierie peut le construire. La question
+difficile est commerciale : quel prix gagne les appels d'offres, protège la
+marge brute et laisse à chaque partenaire une marge suffisante pour le vendre ?
+
+> Un prix matériel n'est pas un chiffre. C'est un système : coût, volume,
+> canal, devise, garantie et discipline de remise.
+
+## Partir du coût, pas de l'espoir
+
+| Élément de coût | Coût unitaire fictif |
+|---|---:|
+| Composants et carte électronique | 18,40 € |
+| Batterie et boîtier | 6,20 € |
+| Assemblage et test | 4,10 € |
+| Emballage et logistique | 2,30 € |
+| Réserve garantie et support | 1,50 € |
+| **Coût unitaire total** | **32,50 €** |
+
+À 55 € en prix direct, la marge brute est d'environ 41 %. Cela semble sain,
+jusqu'à l'application simultanée des remises canal, d'un mouvement de devise
+et d'une hausse de composant. Le prix doit survivre au mauvais trimestre, pas
+seulement au plan de lancement.
+
+## L'analyse concurrentielle fixe le plafond
+
+Une analyse de type public compare autonomie, options radio, protection,
+temps d'installation et garantie. Si les concurrents se situent entre 49 €
+et 69 € en prix client final, un prix de 79 € exige une raison visible :
+batterie plus longue, installation plus rapide, meilleures données ou coût
+total plus faible. Sans cette raison, la remise fera le positionnement à
+votre place.
+
+## Prix par paliers : volume, canal, fonctionnalités
+
+### Paliers de volume
+
+| Volume annuel | Prix unitaire | Garde-fou |
+|---:|---:|---|
+| 1 000 | 58 € | Conditions standard |
+| 10 000 | 52 € | Engagement de prévision |
+| 50 000 | 47 € | Validation direction, contrôle du plancher de marge |
+
+La remise volume se mérite par l'engagement, la précision des prévisions et
+les conditions de paiement, pas parce qu'un appel d'offres est important.
+
+### Cascade canal
+
+| Niveau | Prix fictif |
+|---|---:|
+| Prix catalogue | 69 € |
+| Prix d'achat distributeur | 48 € |
+| Prix d'achat installateur | 56 € |
+| Prix client final | 69 € |
+
+La cascade évite l'échec classique : la vente directe qui casse le prix du
+distributeur ayant créé la demande.
+
+### Paliers de fonctionnalités
+
+| Palier | Offre | Logique de prix |
+|---|---|---|
+| Essentiel | Relève mobile, batterie standard | Prix d'entrée appel d'offres |
+| Standard | Prêt réseau fixe, alarmes | Palier principal en volume |
+| Premium | Batterie étendue, analyses avancées | Marge et différenciation |
+
+Essentiel, standard, premium permet aux achats de comparer la valeur au lieu
+de forcer un seul produit dans tous les budgets.
+
+## Tester le prix sous stress
+
+Trois scénarios sont modélisés avant lancement : coût composant +10 %, euro
+plus faible face au dollar, et mix glissant vers le palier essentiel. Si la
+marge passe sous le plancher, la réponse n'est pas la remise automatique.
+Les options sont un déclencheur de révision de prix, une retarification de
+l'option batterie, une quantité minimale, ou le retrait d'une fonctionnalité
+à faible valeur du palier essentiel.
+
+## Garde-fous de remise
+
+- Plancher de marge brute par canal.
+- Remise maximale sans validation gestion de produit.
+- Déclencheur de révision devise au-delà d'une bande convenue.
+- Révision annuelle des prix, communiquée tôt aux partenaires.
+- Pas de garantie étendue gratuite sans offre de service tarifée.
+
+## Décision et indicateurs
+
+Lancer avec Standard comme palier héros, Essentiel pour les appels d'offres
+sensibles au prix, et Premium pour les clients valorisant autonomie et
+analyses. Suivre réalisation de prix, marge brute par canal, taux de gain
+par palier, fréquence des remises, taux d'attache des services et précision
+des prévisions par palier de volume.
+
+**Leçon :** une bonne tarification matérielle protège trois choses à la fois :
+la valeur client, la marge partenaire et la marge produit. Perdez-en une, et
+le produit peut se vendre pendant que l'activité échoue silencieusement.

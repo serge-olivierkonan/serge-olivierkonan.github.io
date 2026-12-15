@@ -20,6 +20,13 @@ de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
 fonctionnelles, indicateurs de succès, déploiement par phases, risques et
 questions ouvertes.
 
+### [Tarifer un appareil connecté sans casser le canal]({{ "/fr/case-studies/product-pricing-connected-hardware/" | relative_url }})
+*Exercice illustratif · ~5 min de lecture · Tarification · Paliers · Marge · Canal*
+
+Exercice fictif de tarification matérielle : coûts,
+paliers volume, canal et fonctionnalités, plafond concurrentiel, tests de
+stress et garde-fous de remise.
+
 ### [Sécurisé dès la conception, ouvert par défaut]({{ "/fr/case-studies/secure-open-metering-module/" | relative_url }})
 *Exercice illustratif · ~6 min de lecture · Cybersécurité RED · CRA · OMS/LoRaWAN · Interopérabilité*
 
