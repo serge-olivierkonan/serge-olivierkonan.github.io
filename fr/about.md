@@ -32,7 +32,7 @@ d'approvisionnement, de vente et de support.
 
 **Connectivité et interopérabilité :** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
 WiZE · OMSv4 · configuration NFC · AMI/AMR · collecte en réseau fixe et
-relève mobile
+relève mobile · AMR/AMI hybride · cas d'usage eau non facturée
 
 **Sécurité produit et conformité :** cybersécurité RED · préparation au Cyber
 Resilience Act · gestion sécurisée des clés · cycle de vie des vulnérabilités ·

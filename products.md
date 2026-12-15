@@ -93,6 +93,10 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **Data and alarm use cases** — Defining metering data and alarm requirements
   beyond billing, including consumption profiles, flow supervision, backflow,
   leak and tamper events, so utilities can act on field conditions earlier.
+- **Non-revenue water and hybrid AMR/AMI** — Framing metering data around
+  utility outcomes: leak, backflow, tamper and abnormal-consumption alarms,
+  hybrid AMR/AMI operation with mobile-reading backup, and migration to
+  fixed-network collection without replacing installed meters.
 - **Forecasting, quality and sustaining** — Aligning demand forecasts, supply
   continuity, inventory exposure, field-quality feedback and sustaining
   actions across manufacturing, supply chain, quality, sales and support.

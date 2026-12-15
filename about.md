@@ -27,7 +27,7 @@ with engineering, manufacturing, supply chain, sales and support teams.
 
 **Connectivity and interoperability:** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
 WiZE · OMSv4 · NFC configuration · AMI/AMR · fixed-network and
-walk-by/drive-by collection
+walk-by/drive-by collection · hybrid AMR/AMI · non-revenue water use cases
 
 **Product security and compliance:** RED cybersecurity · Cyber Resilience Act
 readiness · secure key management · vulnerability lifecycle · technical
