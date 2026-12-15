@@ -23,6 +23,10 @@ l'installation.
 **Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
 
+**[Voir les études de cas]({{ "/fr/case-studies/" | relative_url }})** ·
+**[Ma méthode]({{ "/fr/how-i-work/" | relative_url }})** ·
+**[À propos et contact]({{ "/fr/about/" | relative_url }})**
+
 ## Produits que je gère
 
 Du matériel réel, géré de bout en bout — de la validation au lancement, en
