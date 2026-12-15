@@ -22,7 +22,10 @@ de la validation au lancement et à la mise sur le marché, en travaillant
 avec la R&D, la fabrication, la supply chain, les ventes et le support.
 C'est un produit résidentiel à fort volume, où les décisions de coût
 unitaire, d'autonomie et de fabricabilité se prennent à l'échelle de la
-production.
+production. Sa conception radio agile prend en charge la relève mobile
+et la collecte en réseau fixe, avec configuration locale NFC, construction
+étanche IP68 et batterie longue durée pour les environnements de comptage
+difficiles.
 
 [Page produit et fiche technique officielles](https://es.itron.com/en/products/cyble-sm4)
 
@@ -44,7 +47,10 @@ introduction du successeur et continuité pour la base installée.
 Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
 cycle de vie, y compris la planification de continuité à long terme pour
-une base installée importante aux longues durées de vie sur le terrain.
+une base installée importante aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
+des fonctions de comptage intelligent telles que les alarmes, la supervision
+des débits et les profils de charge, avec communication sécurisée et
+construction étanche IP68 pour les environnements inondés.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/zh/products/cyble-lrfv2)
 
@@ -90,6 +96,18 @@ approche en entretien.*
   produit dans les cadres réglementaires européens et Asie-Pacifique :
   spectre radio, CEM, sécurité produit, cybersécurité, substances, batteries
   et obligations de fin de vie.
+- **Migration AMI/AMR** — Coordination des parcours de migration entre relève
+  mobile et collecte en réseau fixe, en équilibrant couverture, cadence des
+  données, autonomie, continuité du parc installé et modèles d'exploitation
+  des distributeurs.
+- **Cas d'usage données et alarmes** — Définition des exigences de données et
+  d'alarmes au-delà de la facturation, notamment profils de consommation,
+  supervision des débits, reflux, fuites et événements de fraude, afin
+  d'agir plus tôt sur les conditions terrain.
+- **Prévisions, qualité et maintien en condition** — Alignement des prévisions
+  de demande, de la continuité d'approvisionnement, de l'exposition des
+  stocks, des retours qualité terrain et des actions de maintien avec la
+  fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** — Définition continue des prix à partir
   des coûts de fabrication, des objectifs de marge, des conditions de marché
   et des variations de change ; gestion quotidienne du portefeuille avec les

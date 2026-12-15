@@ -23,6 +23,24 @@ pricing, international go-to-market and lifecycle management across Africa,
 North America, EMEA, South-East Europe and APAC — working cross-functionally
 with engineering, manufacturing, supply chain, sales and support teams.
 
+## Skills and standards
+
+**Connectivity and interoperability:** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
+WiZE · OMSv4 · NFC configuration · AMI/AMR · fixed-network and
+walk-by/drive-by collection
+
+**Product security and compliance:** RED cybersecurity · Cyber Resilience Act
+readiness · secure key management · vulnerability lifecycle · technical
+documentation · regional market access
+
+**Hardware lifecycle:** battery-life/data-cadence trade-offs ·
+IP68/environmental design · manufacturability/DFM · validation and field
+trials · quality/RMA and sustaining
+
+**Commercial and operations:** P&L · pricing and currency effects ·
+forecasting/S&OP · inventory and excess/obsolescence · tender/RFP support ·
+channel enablement · product letters and training
+
 ## Credentials
 
 - Product Management certification — Pendo

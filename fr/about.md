@@ -28,6 +28,24 @@ la zone EMEA, de l'Europe du Sud-Est et de l'APAC — en travaillant en
 transversal avec les équipes d'ingénierie, de fabrication, de chaîne
 d'approvisionnement, de vente et de support.
 
+## Compétences et standards
+
+**Connectivité et interopérabilité :** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
+WiZE · OMSv4 · configuration NFC · AMI/AMR · collecte en réseau fixe et
+relève mobile
+
+**Sécurité produit et conformité :** cybersécurité RED · préparation au Cyber
+Resilience Act · gestion sécurisée des clés · cycle de vie des vulnérabilités ·
+documentation technique · accès régional aux marchés
+
+**Cycle de vie matériel :** arbitrages autonomie/cadence des données ·
+conception IP68/environnementale · fabricabilité/DFM · validation et essais
+terrain · qualité/RMA et maintien en condition
+
+**Commercial et opérations :** P&L · tarification et effets de change ·
+prévisions/S&OP · stocks et excédents/obsolescence · support aux appels
+d'offres · enablement des canaux · lettres produit et formation
+
 ## Certifications et formation
 
 - Certification en gestion de produit — Pendo

@@ -23,8 +23,8 @@ l'installation.
 **Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
 
-Comptage intelligent et services publics · Interopérabilité LoRaWAN et OMSv4 ·
-Sécurité produit et conformité européenne · Bilingue français/anglais
+Comptage intelligent et services publics · LoRaWAN, Sigfox, wM-Bus et WiZE ·
+Interopérabilité OMSv4 · Sécurité produit et conformité européenne
 
 **[Voir les études de cas]({{ "/fr/case-studies/" | relative_url }})** ·
 **[Ma méthode]({{ "/fr/how-i-work/" | relative_url }})** ·

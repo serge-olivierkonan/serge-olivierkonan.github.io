@@ -20,7 +20,10 @@ the Cyble G3. I participated in its product development lifecycle from
 validation through launch and go-to-market, working across R&D,
 manufacturing, supply chain, sales and support. It is a high-volume
 residential product, where unit cost, battery life and manufacturability
-decisions are made at production scale.
+decisions are made at production scale. Its radio-agile design supports
+mobile reading and fixed-network collection, with local NFC configuration,
+sealed IP68 construction and a long-life battery design for harsh meter
+environments.
 
 [Official product page and datasheet](https://es.itron.com/en/products/cyble-sm4)
 
@@ -42,7 +45,10 @@ continuity for the installed base.
 A communication module compatible with the manufacturer's range of cold
 and hot water meters pre-equipped with a Cyble target. I manage its
 lifecycle, including long-term continuity planning for a large installed
-base with long field lifetimes.
+base with long field lifetimes. It supports long-range fixed-network
+collection and intelligent metering functions such as alarms, flow
+supervision and load-profile data, with secured communication and sealed
+IP68 construction for flooded environments.
 
 [Official product page and datasheet](https://emea.itron.com/zh/products/cyble-lrfv2)
 
@@ -81,6 +87,15 @@ manufacturer's website and published datasheets. Product images © Itron.*
   across European and Asia-Pacific regulatory frameworks, covering radio
   spectrum, EMC, product safety, cybersecurity, substances, batteries and
   end-of-life obligations.
+- **AMI/AMR migration** — Coordinating migration paths between walk-by/drive-by
+  reading and fixed-network collection, balancing coverage, data cadence,
+  battery life, installed-base continuity and utility operating models.
+- **Data and alarm use cases** — Defining metering data and alarm requirements
+  beyond billing, including consumption profiles, flow supervision, backflow,
+  leak and tamper events, so utilities can act on field conditions earlier.
+- **Forecasting, quality and sustaining** — Aligning demand forecasts, supply
+  continuity, inventory exposure, field-quality feedback and sustaining
+  actions across manufacturing, supply chain, quality, sales and support.
 - **Pricing and portfolio management** — Setting prices from manufacturing
   cost, margin guidance, market conditions and currency movements; managing
   the portfolio day to day with sales, R&D and validation teams.

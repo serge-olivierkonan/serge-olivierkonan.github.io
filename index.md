@@ -20,8 +20,8 @@ lifecycle plan that still make sense years after installation.
 **Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
 international go-to-market.
 
-Smart metering and utilities · LoRaWAN and OMSv4 interoperability ·
-Product security and EU compliance · Bilingual French/English
+Smart metering and utilities · LoRaWAN, Sigfox, wM-Bus and WiZE ·
+OMSv4 interoperability · Product security and EU compliance
 
 **[Read the case studies]({{ "/case-studies/" | relative_url }})** ·
 **[How I work]({{ "/how-i-work/" | relative_url }})** ·
