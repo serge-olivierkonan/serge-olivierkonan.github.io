@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Français
+title: Accueil
 permalink: /fr/
 lang: fr
 ---
