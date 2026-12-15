@@ -68,6 +68,19 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **Secure key transfer** — Led the design of a secure, interoperable process
   for transferring device keys between vendor and customer systems in
   multi-vendor metering infrastructure.
+- **Interoperability and open standards** — Driving LoRaWAN and OMSv4
+  interoperability initiatives for connected metering, aligning radio,
+  data-model, security and key-management requirements for integration into
+  multi-vendor fixed-network and walk-by/drive-by ecosystems.
+- **Product security and EU regulatory compliance** — Leading cross-functional
+  readiness for RED cybersecurity and Cyber Resilience Act requirements across
+  connected communication modules, aligning product security, technical
+  documentation, vulnerability management and lifecycle support with
+  engineering, quality, regulatory and support teams.
+- **Regional compliance and market access** — Coordinating product requirements
+  across European and Asia-Pacific regulatory frameworks, covering radio
+  spectrum, EMC, product safety, cybersecurity, substances, batteries and
+  end-of-life obligations.
 - **Pricing and portfolio management** — Setting prices from manufacturing
   cost, margin guidance, market conditions and currency movements; managing
   the portfolio day to day with sales, R&D and validation teams.

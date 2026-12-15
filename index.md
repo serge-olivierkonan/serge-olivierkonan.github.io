@@ -20,8 +20,8 @@ lifecycle plan that still make sense years after installation.
 **Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
 international go-to-market.
 
-Smart metering and utilities · Project management and business analysis ·
-Bilingual French/English
+Smart metering and utilities · LoRaWAN and OMSv4 interoperability ·
+Product security and EU compliance · Bilingual French/English
 
 **[Read the case studies]({{ "/case-studies/" | relative_url }})** ·
 **[How I work]({{ "/how-i-work/" | relative_url }})** ·
@@ -45,6 +45,10 @@ competitive position; portfolio decisions judged on margin, not just volume.
 
 **Lifecycle & go-to-market** — Launch sequencing across markets, and
 end-of-life transitions customers experience as continuity, not disruption.
+
+**Interoperability, security & compliance** — Open standards, secure device
+lifecycle and regional regulatory readiness for connected products that must
+integrate into multi-vendor utility ecosystems.
 
 ## Featured case study
 

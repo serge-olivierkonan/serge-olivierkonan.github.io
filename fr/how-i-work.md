@@ -5,7 +5,7 @@ permalink: /fr/how-i-work/
 lang: fr
 ---
 
-Cinq habitudes qui guident chacune de mes décisions produit.
+Six habitudes qui guident chacune de mes décisions produit.
 
 ## 1. Partir de la réalité du terrain
 
@@ -46,6 +46,17 @@ de la paperasse après coup ; c'est ainsi que le produit réussit sur le
 terrain. Je les écris avec le même soin que les exigences — en français ou en
 anglais, pour le public qui doit réellement agir à partir d'eux.
 
+## 6. Concevoir pour l'interopérabilité, la sécurité et la conformité
+
+Un module connecté réussit lorsqu'il peut être intégré, sécurisé et
+commercialisé sur différents marchés pendant une longue durée de vie sur le
+terrain. Je traite les standards ouverts, la sécurité produit et les exigences
+réglementaires régionales comme des exigences produit dès le départ, et non
+comme des contrôles de fin de parcours : interopérabilité avec des écosystèmes
+multi-fournisseurs, gestion sécurisée des clés et des vulnérabilités,
+documentation technique, et support du cycle de vie adapté à la durée réelle
+d'installation des appareils.
+
 ---
 
 Ces principes sont illustrés dans les
@@ -64,6 +75,9 @@ exercices fictifs et des sources publiques.
 - Communication interne et externe sur le portefeuille ; présentation des
   produits aux clients potentiels et représentation lors d'événements du
   secteur
+- Coordination des exigences d'interopérabilité, de sécurité produit et de
+  conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
+  préparation au Cyber Resilience Act
 - Construction et évaluation de business cases pendant et après l'exécution
   des projets, avec reporting et revues de performance réguliers
 

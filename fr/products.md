@@ -75,6 +75,21 @@ approche en entretien.*
 - **Transfert sécurisé de clés** — Pilotage de la conception d'un processus
   sécurisé et interopérable de transfert de clés d'appareils entre systèmes
   fournisseur et client, dans une infrastructure de comptage multi-fournisseurs.
+- **Interopérabilité et standards ouverts** — Pilotage d'initiatives
+  d'interopérabilité LoRaWAN et OMSv4 pour le comptage connecté, en alignant
+  les exigences radio, modèle de données, sécurité et gestion des clés pour
+  une intégration dans des écosystèmes multi-fournisseurs, en réseau fixe
+  comme en relève mobile.
+- **Sécurité produit et conformité réglementaire européenne** — Pilotage
+  transverse de la préparation aux exigences RED en matière de cybersécurité
+  et au Cyber Resilience Act pour des modules de communication connectés, en
+  alignant sécurité produit, documentation technique, gestion des
+  vulnérabilités et support du cycle de vie avec les équipes ingénierie,
+  qualité, affaires réglementaires et support.
+- **Conformité régionale et accès aux marchés** — Coordination des exigences
+  produit dans les cadres réglementaires européens et Asie-Pacifique :
+  spectre radio, CEM, sécurité produit, cybersécurité, substances, batteries
+  et obligations de fin de vie.
 - **Tarification et gestion de portefeuille** — Définition continue des prix à partir
   des coûts de fabrication, des objectifs de marge, des conditions de marché
   et des variations de change ; gestion quotidienne du portefeuille avec les

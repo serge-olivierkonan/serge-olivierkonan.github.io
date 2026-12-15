@@ -4,7 +4,7 @@ title: How I work
 permalink: /how-i-work/
 ---
 
-Five habits that shape every product decision I make.
+Six habits that shape every product decision I make.
 
 ## 1. Start from the installed reality
 
@@ -42,6 +42,15 @@ after the fact; they are how the product succeeds in the field. I write them
 with the same care as the requirements — in French or English, for the
 audience that actually has to act on them.
 
+## 6. Design for interoperability, security and compliance
+
+A connected module succeeds when it can be integrated, secured and sold across
+markets over a long field life. I treat open standards, product security and
+regional regulatory requirements as product requirements from the start, not as
+checks at the end: interoperability with multi-vendor ecosystems, secure key
+and vulnerability management, technical documentation, and lifecycle support
+that matches how long devices remain installed.
+
 ---
 
 These principles are demonstrated in the
@@ -58,6 +67,9 @@ exercises and public sources.
   services teams to align developments with market requirements
 - Leading internal and external portfolio communications; presenting products
   to prospective customers and representing the portfolio at industry events
+- Coordinating interoperability, product-security and regional compliance
+  requirements, including LoRaWAN, OMSv4, RED cybersecurity and Cyber
+  Resilience Act readiness
 - Building and evaluating business cases during and after project execution,
   with regular portfolio reporting and performance reviews
 
