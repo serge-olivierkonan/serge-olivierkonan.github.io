@@ -52,7 +52,7 @@ tarification et séquencement du lancement pour un capteur fictif sur batterie.
 
 Retirer un appareil fictif de première génération
 pendant la montée en puissance de son successeur : planification de la
-transition, exposition des stocks, communication client — avec une checklist
+transition, exposition financière du stock, communication client — avec une checklist
 de migration téléchargeable.
 
 ### [Quand un composant critique disparaît]({{ "/fr/case-studies/component-obsolescence-response/" | relative_url }})

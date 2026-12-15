@@ -14,7 +14,7 @@ lang: fr
 # Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution
 
 **Scénario :** « AquaSense Mini » est un capteur fictif sur batterie, vendu
-aux services publics et gestionnaires d'installations, en direct et via des
+aux opérateurs de réseaux et gestionnaires d'installations, en direct et via des
 distributeurs et installateurs. L'ingénierie peut le construire. La question
 difficile est commerciale : quel prix gagne les appels d'offres, protège la
 marge brute et laisse à chaque partenaire une marge suffisante pour le vendre ?

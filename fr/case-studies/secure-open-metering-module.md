@@ -132,7 +132,7 @@ signalement des vulnérabilités et incidents au titre du Cyber Resilience Act �
 partir du 11 septembre 2026 ; obligations principales du CRA à partir du
 11 décembre 2027.
 
-[Télécharger la checklist de préparation]({{ "/assets/downloads/security-interoperability-readiness-checklist-fr.md" | relative_url }})
+[Télécharger la checklist de préparation à la conformité]({{ "/assets/downloads/security-interoperability-readiness-checklist-fr.md" | relative_url }})
 
 ## Enseignements
 

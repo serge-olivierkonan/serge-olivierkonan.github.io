@@ -36,7 +36,7 @@ difficiles.
 Un émetteur radio compact pour compteurs d'eau, prenant en charge la
 relève à distance et la collecte de données IoT. J'ai géré ce produit
 établi jusqu'à sa transition de fin de vie : planification du retrait,
-introduction du successeur et continuité pour la base installée.
+introduction du successeur et continuité pour la parc installé.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/de/products/cyble-g3-itr)
 
@@ -47,7 +47,7 @@ introduction du successeur et continuité pour la base installée.
 Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
 cycle de vie, y compris la planification de continuité à long terme pour
-une base installée importante aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
+une parc installé importante aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
 des fonctions de comptage intelligent telles que les alarmes, la supervision
 des débits et les profils de charge, avec communication sécurisée et
 construction étanche IP68 pour les environnements inondés.

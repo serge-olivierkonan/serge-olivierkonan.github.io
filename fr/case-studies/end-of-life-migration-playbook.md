@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Guide de migration de fin de vie"
-description: "Un scénario fictif et un guide réutilisable pour retirer un appareil connecté pendant la montée en puissance de son successeur — planification de l'introduction et du retrait progressifs, exposition des stocks et communication clients."
+description: "Un scénario fictif et un guide réutilisable pour retirer un appareil connecté pendant la montée en puissance de son successeur — planification de l'introduction et du retrait progressifs, exposition financière du stock et communication clients."
 permalink: /fr/case-studies/end-of-life-migration-playbook/
 lang: fr
 ---
@@ -9,7 +9,7 @@ lang: fr
 > **Exercice illustratif.** Le produit, l'entreprise, les chiffres et les
 > résultats présentés dans cette étude de cas sont fictifs ; ils ont été
 > créés pour illustrer une méthode de gestion de produit. Elle ne décrit le
-> travail d'aucun employeur. Une liste de contrôle réutilisable tirée de ce
+> travail d'aucun employeur. Une checklist réutilisable tirée de ce
 > guide est disponible en
 > [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
 
@@ -19,7 +19,7 @@ lang: fr
 « AirSense One », présenté dans mon
 [étude de cas de lancement]({{ "/fr/case-studies/connected-device-launch/" | relative_url }}),
 a un successeur, « AirSense Two », prêt à monter en puissance. La première
-génération compte une base installée fictive de 120 000 unités, deux canaux
+génération compte une parc installé fictive de 120 000 unités, deux canaux
 de vente et un stock de composants acheté en anticipation de la demande. La
 question est de savoir comment retirer la première génération sans abandonner
 ni les clients, ni les installateurs, ni les stocks.
@@ -37,7 +37,7 @@ Trois modes d'échec expliquent la plupart des retraits douloureux :
 2. **Les stocks orphelins.** Les composants et les produits finis achetés pour
    l'ancien produit n'ont plus de débouché une fois la demande basculée vers
    le successeur.
-3. **La base installée abandonnée.** Le support, les pièces de rechange et la
+3. **La parc installé abandonnée.** Le support, les pièces de rechange et la
    maintenance logicielle prennent fin selon le calendrier du fabricant plutôt
    que celui du client.
 
@@ -63,7 +63,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 
 | Phase | Calendrier (relatif) | Actions clés |
 |---|---|---|
-| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer l'exposition des stocks ; convenir de l'horizon de support pour la base installée |
+| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer l'exposition financière du stock ; convenir de l'horizon de support pour la parc installé |
 | 2. Préparer | T-9 | Segmenter les clients et les canaux ; rédiger les communications ; geler les modifications non essentielles du produit en fin de vie |
 | 3. Annoncer | T-6 | Lettre produit aux canaux et aux comptes clés ; parcours de migration et dates ; briefing des installateurs |
 | 4. Migrer | T-6 à T-1 | Montée en puissance du successeur par segment ; fenêtre de dernière commande ; revue hebdomadaire des stocks et des commandes |
@@ -76,7 +76,7 @@ successeur prend du retard, les étapes du retrait sont décalées —
 l'annonce déjà faite reste honnête, car elle promettait un parcours de
 migration, et pas seulement une date.
 
-## Gérer l'exposition des stocks
+## Gérer l'exposition financière du stock
 
 Le risque d'excédents et d'obsolescence se gère par le calcul, pas par
 l'espoir :
@@ -115,8 +115,8 @@ est l'habitude transférable.
 ## Indicateurs que je suivrais
 
 Taux de migration par segment · couverture d'approvisionnement du successeur ·
-exposition des stocks par composant · adoption de la dernière commande ·
-tickets de support émanant de la base installée · semaines de stock dans les
+exposition financière du stock par composant · adoption de la dernière commande ·
+tickets de support émanant de la parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
 généralement de la communication ou de la préparation du successeur — rarement
 du prix.
@@ -125,8 +125,8 @@ du prix.
 
 Dans le cas de base fictif, la première génération est retirée dans les
 délais, les canaux migrent sans rupture de stock ni vente de déstockage, et
-la base installée conserve un horizon de support publié. Le véritable produit
-de l'exercice est la liste de contrôle : chaque étape ci-dessus, dans l'ordre,
+la parc installé conserve un horizon de support publié. Le véritable produit
+de l'exercice est la checklist : chaque étape ci-dessus, dans l'ordre,
 avec ses responsables — disponible en
 [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}) et réutilisable.
 
