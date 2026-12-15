@@ -124,6 +124,16 @@ terrain, délai de tri des vulnérabilités, complétude documentaire, et part d
 compteurs encore lisibles en relève mobile pendant les coupures du réseau
 fixe.
 
+## Calendrier réglementaire public
+
+Jalons publics génériques uniquement, sans affirmation de statut produit :
+exigences RED en matière de cybersécurité applicables depuis le 1er août 2025 ;
+signalement des vulnérabilités et incidents au titre du Cyber Resilience Act à
+partir du 11 septembre 2026 ; obligations principales du CRA à partir du
+11 décembre 2027.
+
+[Télécharger la checklist de préparation]({{ "/assets/downloads/security-interoperability-readiness-checklist-fr.md" | relative_url }})
+
 ## Enseignements
 
 - Sécurité, interopérabilité et autonomie appartiennent à la même conversation

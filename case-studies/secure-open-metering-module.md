@@ -114,6 +114,15 @@ headend, alarm latency, battery-model variance in field trials, vulnerability
 triage time, documentation completeness, and the share of meters still
 readable by mobile backup during fixed-network outages.
 
+## Public regulation timeline
+
+Generic public milestones only, not a product status claim: RED cybersecurity
+requirements apply from 1 August 2025; Cyber Resilience Act vulnerability and
+incident reporting applies from 11 September 2026; main CRA obligations apply
+from 11 December 2027.
+
+[Download the readiness checklist]({{ "/assets/downloads/security-interoperability-readiness-checklist.md" | relative_url }})
+
 ## Lessons
 
 - Security, interoperability and battery life belong in the same requirements

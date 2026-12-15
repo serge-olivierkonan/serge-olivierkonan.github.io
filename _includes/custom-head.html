@@ -11,6 +11,7 @@ document.addEventListener('click', function (e) {
   if (href.indexOf('linkedin.com') !== -1) name = 'outbound-linkedin';
   else if (href.indexOf('github.com') !== -1) name = 'outbound-github';
   else if (href.indexOf('itron.com') !== -1) name = 'outbound-itron-datasheet';
+  else if (href.indexOf('/case-studies/') !== -1) name = 'case-click-' + href.replace(/\/+$/, '').split('/').pop();
   if (name) window.goatcounter.count({ path: name, title: 'Outbound click', event: true });
 });
 </script>
