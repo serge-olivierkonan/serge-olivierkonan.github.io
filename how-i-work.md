@@ -52,24 +52,24 @@ exercises and public sources.
 
 ### Product Manager — smart metering products and communication modules
 
-- Own end-to-end product lifecycles, roadmaps and business strategy, from
+- Owning end-to-end product lifecycles, roadmaps and business strategy, from
   requirements and development through end-of-life
-- Work cross-functionally with sales, bid, engineering and professional
+- Working cross-functionally with sales, bid, engineering and professional
   services teams to align developments with market requirements
-- Lead internal and external portfolio communications; present products to
-  prospective customers and represent the portfolio at industry events
-- Build and evaluate business cases during and after project execution, with
-  regular portfolio reporting and performance reviews
+- Leading internal and external portfolio communications; presenting products
+  to prospective customers and representing the portfolio at industry events
+- Building and evaluating business cases during and after project execution,
+  with regular portfolio reporting and performance reviews
 
-### Technical Support Specialist — connected metering and utility software
+### Technical Support Specialist (L3) — connected metering and utility software
 
-- Troubleshoot and resolve complex hardware, software, database and networking
+- Troubleshot and resolved complex hardware, software, database and networking
   problems across global deployments
-- Install, maintain and administer systems, applications and infrastructure,
-  including SQL databases and Windows/Azure environments
-- Investigate product and process issues, develop technical solutions, and
-  take part in beta-phase product development
-- Prepare briefings, reports and system-efficiency evaluations; create and
-  maintain product and training documentation
-- Train customers in product configuration, troubleshooting and system usage;
-  act as a technical escalation point
+- Installed, maintained and administered systems, applications and
+  infrastructure, including SQL databases and Windows/Azure environments
+- Investigated product and process issues, developed technical solutions, and
+  took part in beta-phase product development
+- Prepared briefings, reports and system-efficiency evaluations; created and
+  maintained product and training documentation
+- Trained customers in product configuration, troubleshooting and system
+  usage; acted as a technical escalation point
