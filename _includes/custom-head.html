@@ -1,2 +1,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="{{ "/assets/images/favicon-32.png" | relative_url }}">
 <link rel="apple-touch-icon" href="{{ "/assets/images/apple-touch-icon.png" | relative_url }}">
+<script data-goatcounter="https://serge-olivierkonan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var href = a.getAttribute('href') || '';
+  var name = null;
+  if (href.indexOf('linkedin.com') !== -1) name = 'outbound-linkedin';
+  else if (href.indexOf('github.com') !== -1) name = 'outbound-github';
+  else if (href.indexOf('itron.com') !== -1) name = 'outbound-itron-datasheet';
+  if (name) window.goatcounter.count({ path: name, title: 'Outbound click', event: true });
+});
+</script>
