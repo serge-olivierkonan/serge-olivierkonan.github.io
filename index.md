@@ -52,11 +52,11 @@ integrate into multi-vendor utility ecosystems.
 
 ## Featured case study
 
-### [Connectivity platform PRD]({{ "/case-studies/connectivity-platform-prd/" | relative_url }})
+### [Secure by design, open by default]({{ "/case-studies/secure-open-metering-module/" | relative_url }})
 
-*Illustrative exercise.* A fictional device-management platform defined end to
-end: personas, use cases, functional and non-functional requirements, success
-metrics, phased rollout, risks and open questions.
+*Illustrative exercise.* A fictional water-meter module prepared for European
+product-security requirements and OMS over LoRaWAN interoperability, without
+spending its battery budget.
 
 > **Why illustrative?** My project work is under confidentiality, so this portfolio uses
 > fictional exercises and public sources to demonstrate method. I am happy to

@@ -56,10 +56,9 @@ connectés devant s'intégrer dans des écosystèmes utilitaires multi-fournisse
 
 ## Étude de cas à la une
 
-### [PRD d'une plateforme de connectivité]({{ "/fr/case-studies/connectivity-platform-prd/" | relative_url }})
+### [Sécurisé dès la conception, ouvert par défaut]({{ "/fr/case-studies/secure-open-metering-module/" | relative_url }})
 
-*Exercice illustratif.* Une plateforme fictive de gestion d'appareils définie
-de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
-fonctionnelles, indicateurs de succès, déploiement par phases, risques et
-questions ouvertes.
+*Exercice illustratif.* Un module fictif de comptage d'eau préparé aux exigences
+européennes de sécurité produit et à l'interopérabilité OMS sur LoRaWAN, sans
+épuiser son budget d'autonomie.
 
