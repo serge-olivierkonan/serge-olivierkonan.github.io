@@ -6,7 +6,7 @@ permalink: /about/
 
 <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="220" style="border-radius: 8px;">
 
-## Product management, from support desk to portfolio
+## Product management, from technical support to portfolio
 
 My path into product management runs through technical support and sustaining
 engineering for connected products — years spent seeing how devices behave in

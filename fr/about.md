@@ -7,7 +7,7 @@ lang: fr
 
 <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="220" style="border-radius: 8px;">
 
-## La gestion de produit, du support au portefeuille
+## La gestion de produit, du support technique au portefeuille
 
 Mon parcours vers la gestion de produit passe par le support technique et le
 maintien en condition opérationnelle de produits connectés — des années à
