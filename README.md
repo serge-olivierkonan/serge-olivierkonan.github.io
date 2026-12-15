@@ -1,7 +1,7 @@
 # Product management portfolio
 
 Bilingual (EN/FR) Jekyll site for GitHub Pages:
-[serge-olivierkonan.github.io](https://serge-olivierkonan.github.io)
+[serge-olivierkonan.com](https://serge-olivierkonan.com)
 
 Product Manager for connected hardware and IoT — lifecycle, pricing and
 international go-to-market. The case studies are illustrative exercises with

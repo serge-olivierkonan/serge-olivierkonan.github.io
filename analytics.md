@@ -12,7 +12,7 @@ Private portfolio analytics are available in the GoatCounter dashboard (login re
 
 Tagged sharing links:
 
-- LinkedIn: `https://serge-olivierkonan.github.io/?utm_source=linkedin`
-- Instagram: `https://serge-olivierkonan.github.io/?utm_source=instagram`
-- Threads: `https://serge-olivierkonan.github.io/?utm_source=threads`
-- CV: `https://serge-olivierkonan.github.io/?utm_source=cv`
+- LinkedIn: `https://serge-olivierkonan.com/?utm_source=linkedin`
+- Instagram: `https://serge-olivierkonan.com/?utm_source=instagram`
+- Threads: `https://serge-olivierkonan.com/?utm_source=threads`
+- CV: `https://serge-olivierkonan.com/?utm_source=cv`
