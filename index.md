@@ -15,8 +15,7 @@ title: Home
 
 Battery life versus data. Cost versus reliability. One platform versus many
 markets. My work is aligning those tensions into a product, a price, and a
-lifecycle plan that still make sense years after installation — in French and
-in English.
+lifecycle plan that still make sense years after installation.
 
 **Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
 international go-to-market.

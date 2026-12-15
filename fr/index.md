@@ -18,7 +18,7 @@ lang: fr
 Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
 nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
 un prix et un plan de cycle de vie qui restent pertinents des années après
-l'installation — en français comme en anglais.
+l'installation.
 
 **Chef de produit · Matériel connecté et IoT** — cycle de vie, tarification et
 mise sur le marché internationale.
