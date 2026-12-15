@@ -20,9 +20,9 @@ lifecycle plan that still make sense years after installation.
 **Product Manager · Connected hardware & IoT** — lifecycle, pricing, and
 international go-to-market.
 
-[Read the case studies]({{ "/case-studies/" | relative_url }}) ·
-[How I work]({{ "/how-i-work/" | relative_url }}) ·
-[About & contact]({{ "/about/" | relative_url }})
+**[Read the case studies]({{ "/case-studies/" | relative_url }})** ·
+**[How I work]({{ "/how-i-work/" | relative_url }})** ·
+**[About & contact]({{ "/about/" | relative_url }})**
 
 ## Products I manage
 
