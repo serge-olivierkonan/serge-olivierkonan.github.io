@@ -33,7 +33,7 @@ with engineering, manufacturing, supply chain, sales and support teams.
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin:18px 0;">
   <img src="{{ "/assets/images/badge-ai-product-management.png" | relative_url }}" alt="AI for Product Management — Google Cloud, Pendo and Mind the Product" title="AI for Product Management — Google Cloud, Pendo and Mind the Product" height="96">
-  <img src="{{ "/assets/images/badge-pendo-product-led.png" | relative_url }}" alt="Pendo Product-led Certified" title="Pendo Product-led Certified" height="96">
+  <img src="{{ "/assets/images/badge-pendo-product-led.png" | relative_url }}" alt="Pendo Product-led Certified" title="Pendo Product-led Certified" height="112">
   <img src="{{ "/assets/images/badge-pendo-basics.png" | relative_url }}" alt="Pendo Product Management Basics Certified" title="Pendo Product Management Basics Certified" height="96">
   <img src="{{ "/assets/images/badge-itil-foundation.png" | relative_url }}" alt="ITIL Foundation" title="ITIL Foundation" height="96">
   <img src="{{ "/assets/images/badge-mcsa-v2.png" | relative_url }}" alt="Microsoft Certified Solutions Associate (MCSA)" title="Microsoft Certified Solutions Associate (MCSA)" height="96">
