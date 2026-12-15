@@ -42,9 +42,8 @@ deux canaux puissent y trouver leur compte.
    couverture Wi-Fi, les écosystèmes de passerelles et les habitudes des
    installateurs diffèrent ; l'appareil doit s'intégrer à l'infrastructure
    existante.
-3. **Deux canaux, une seule architecture de prix.** Les marges des
-   installateurs et de la distribution doivent coexister sans conflit de
-   canal.
+3. **Deux routes de distribution, une seule architecture tarifaire.** Les marges des
+   installateurs et de la distribution doivent coexister sans conflit entre routes de distribution.
 
 ## Approche des exigences
 
@@ -99,7 +98,7 @@ marge partenaire.
 ## Réflexion
 
 Le plus difficile, dans le lancement d'un produit matériel connecté, est
-rarement la technologie ; c'est d'aligner la batterie, le coût, le canal et
+rarement la technologie ; c'est d'aligner la batterie, le coût, les partenaires et
 la compréhension par l'utilisateur en un seul produit qui ait encore du sens
 trois ans après l'installation. Cet alignement — et la discipline de dire non
 aux exigences qui le brisent — est le vrai travail du chef de produit.

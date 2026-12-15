@@ -20,7 +20,7 @@ difficile est commerciale : quel prix gagne les appels d'offres, protège la
 marge brute et laisse à chaque partenaire une marge suffisante pour le vendre ?
 
 > Un prix matériel n'est pas un chiffre. C'est un système : coût, volume,
-> canal, devise, garantie et discipline de remise.
+> partenaires, devise, garantie et discipline de remise.
 
 ## Partir du coût, pas de l'espoir
 

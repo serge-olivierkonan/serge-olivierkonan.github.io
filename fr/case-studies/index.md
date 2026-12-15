@@ -21,7 +21,7 @@ fonctionnelles, indicateurs de succès, déploiement par phases, risques et
 questions ouvertes.
 
 ### [Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution]({{ "/fr/case-studies/product-pricing-connected-hardware/" | relative_url }})
-*Exercice illustratif · ~5 min de lecture · Tarification · Paliers · Marge · Canal*
+*Exercice illustratif · ~5 min de lecture · Tarification · Paliers · Marge · Partenaires*
 
 Exercice fictif de tarification matérielle : coûts,
 paliers volume, partenaires et fonctionnalités, plafond concurrentiel, tests de
