@@ -60,7 +60,7 @@ conditions, et comment l'équipe le prouvera.
 ## Étape 2 : modéliser les menaces sur tout le cycle de vie
 
 Un module de comptage a une vie longue et physique. Le modèle de menaces
-fictif la suit de bout en bout : provisionnement en usine, transfert de clés
+fictif la suit de bout en bout : mise en service en usine, transfert de clés
 vers le distributeur ou son prestataire, installation et activation,
 fonctionnement normal, gestion des alarmes, changement de configuration,
 transfert de propriété, désinstallation et élimination.

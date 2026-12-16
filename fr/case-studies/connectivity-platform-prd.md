@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "PRD : plateforme de connectivité"
-description: "Un document d'exigences produit fictif pour une plateforme de gestion d'appareils : personas, cas d'usage, exigences, indicateurs et déploiement."
+description: "Un document d'exigences produit fictif pour une plateforme de gestion des équipements : personas, cas d'usage, exigences, indicateurs et déploiement."
 permalink: /fr/case-studies/connectivity-platform-prd/
 lang: fr
 ---
@@ -12,10 +12,10 @@ lang: fr
 
 # PRD : plateforme de connectivité
 
-**Produit :** « FleetLink » — une plateforme fictive de gestion d'appareils pour
+**Produit :** « FleetLink » — une plateforme fictive de gestion des équipements pour
 la famille de capteurs AirSense de mes études de cas précédentes, utilisée par
 les installateurs, les équipes support et les gestionnaires de portefeuille pour
-provisionner les appareils, surveiller la santé du parc et gérer le firmware et
+mettre en service les appareils, surveiller la santé du parc et gérer le firmware et
 la configuration à distance.
 
 > Le matériel est livré une fois ; la connectivité est une promesse que l'on
@@ -35,7 +35,7 @@ s'en aperçoivent.
 
 **Objectifs**
 
-- Provisionner un nouvel appareil en moins de cinq minutes, dès la première
+- Mettre en service un nouvel appareil en moins de cinq minutes, dès la première
   tentative, par un installateur sans formation spécialisée.
 - Détecter une panne silencieuse d'appareil dans un délai d'un cycle de
   reporting et l'acheminer vers le bon responsable, avec le contexte nécessaire.
@@ -62,7 +62,7 @@ s'en aperçoivent.
 
 ## 4. Cas d'usage clés
 
-1. **Provisionnement.** L'installateur scanne le code d'un appareil, l'assigne à
+1. **Mise en service.** L'installateur scanne le code d'un appareil, l'assigne à
    un site et à un client, confirme l'arrivée des premières données, puis
    repart. Objectif : moins de cinq minutes, sans ordinateur portable.
 2. **Détection des pannes silencieuses.** Un appareil manque sa fenêtre de
@@ -77,7 +77,7 @@ s'en aperçoivent.
    reporting à un segment défini (par modèle, région ou client), avec aperçu
    des appareils concernés et confirmation de l'état appliqué pour chaque
    appareil.
-5. **Reporting du cycle de vie.** Vision du portefeuille des appareils par
+5. **Rapports du cycle de vie.** Vision du portefeuille des appareils par
    génération, firmware, santé de la batterie et horizon de support — la donnée
    d'entrée de la planification de fin de vie.
 
@@ -85,7 +85,7 @@ s'en aperçoivent.
 
 - Registre des appareils avec identité, modèle, génération, site, client,
   installateur et étape du cycle de vie ; import en masse et accès par API.
-- Parcours de provisionnement avec scan de code, détection des doublons et
+- Parcours de mise en service avec scan de code, détection des doublons et
   récupération guidée en cas d'erreur.
 - Surveillance de la santé : dernier contact, tendance de la batterie, qualité
   du signal, compteurs d'erreurs ; règles d'exception avec niveau de gravité et
@@ -124,14 +124,14 @@ s'en aperçoivent.
 
 | Indicateur | Pourquoi il compte |
 |---|---|
-| Taux de réussite du provisionnement et temps médian | L'expérience installateur est la porte d'entrée de l'adoption |
+| Taux de réussite du mise en service et temps médian | L'expérience installateur est la porte d'entrée de l'adoption |
 | Temps moyen de détection des pannes silencieuses | La promesse centrale de la plateforme |
 | Taux de réussite / de retour arrière des déploiements firmware | La sécurité du changement à grande échelle |
 | % du parc sous firmware supporté | Hygiène du cycle de vie et de la sécurité |
 | Tickets support résolus sans visite sur site | Impact sur les coûts et l'expérience client |
 | Âge de la file d'exceptions par niveau de gravité | La capacité des opérations à suivre le rythme |
 
-Indicateurs garde-fous : taux d'erreur de provisionnement par cohorte
+Indicateurs garde-fous : taux d'erreur de mise en service par cohorte
 d'installateurs, volume d'alertes pour 1 000 appareils (fatigue d'alerte) et
 coût de la plateforme par appareil et par mois.
 
@@ -139,7 +139,7 @@ coût de la plateforme par appareil et par mois.
 
 1. **Pilote** avec une petite cohorte d'installateurs et une génération
    d'appareils ; critères de succès convenus à l'avance (temps de
-   provisionnement, temps de détection).
+   mise en service, temps de détection).
 2. **Extension** à tous les installateurs et toutes les générations ;
    intégration au système de tickets activée.
 3. **Durcissement :** automatisation du déploiement progressif, reporting du
@@ -156,10 +156,10 @@ preuves, et non de l'optimisme de la feuille de route initiale.
 - **Fatigue d'alerte :** une détection sans priorisation devient du bruit.
   Atténuation : niveaux de gravité, responsables désignés et indicateur
   garde-fou dès le premier jour.
-- **Adoption par les installateurs :** si le provisionnement est plus lent que
+- **Adoption par les installateurs :** si le mise en service est plus lent que
   l'ancienne méthode, il sera contourné. Atténuation : piloter avec de vrais
   installateurs, mesurer le temps honnêtement.
-- **Cycle de vie des identifiants :** provisionnement, rotation, révocation et
+- **Cycle de vie des identifiants :** mise en service, rotation, révocation et
   transfert d'appareil entre clients doivent être conçus avant le lancement, pas
   bricolés après.
 - **Questions ouvertes :** Quels supports de connectivité doivent être pris en

@@ -71,7 +71,7 @@ ultérieure.
 ## Logique de tarification (chiffres inventés)
 
 Construire le prix à partir du coût total de fabrication, ajouter les marges
-des canaux, puis vérifier la cohérence avec les prix publics d'appareils
+des routes de distribution, puis vérifier la cohérence avec les prix publics d'appareils
 grand public comparables. Modéliser trois scénarios — prudent, de base,
 optimiste — avec des volumes inventés, et identifier le volume auquel les
 coûts d'outillage et de certification sont amortis. Tous les chiffres de la

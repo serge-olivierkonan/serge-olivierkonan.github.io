@@ -25,7 +25,7 @@ question est de savoir comment retirer la première génération sans abandonner
 ni les clients, ni les installateurs, ni les stocks.
 
 > La fin de vie n'est pas un avis d'arrêt de commercialisation. C'est une
-> migration — des clients, des canaux, des stocks et des obligations de
+> migration — des clients, des routes de distribution, des stocks et des obligations de
 > support — et les clients doivent la vivre comme une continuité.
 
 ## Pourquoi les fins de vie tournent mal
@@ -50,7 +50,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
   gagner la confiance.
 - **La préparation du successeur conditionne le calendrier.** Aucune étape du
   retrait n'est figée tant que le successeur ne peut pas réellement absorber
-  la demande — approvisionnement, certification, formation des installateurs
+  la demande — apmise en service, certification, formation des installateurs
   et support compris.
 - **Segmenter la migration.** Les comptes à fort volume, les canaux de
   distribution et les clients de la longue traîne migrent à des rythmes
@@ -71,7 +71,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 | 6. Assurer le support | T à T+36 | Pièces de rechange, réparations et maintenance logicielle selon l'horizon publié ; rappel annuel avant la fin de chaque étape de support |
 
 Ces délais sont illustratifs ; c'est la logique d'enchaînement qui compte.
-Chaque phase comporte un point de décision : si l'approvisionnement du
+Chaque phase comporte un point de décision : si l'apmise en service du
 successeur prend du retard, les étapes du retrait sont décalées —
 l'annonce déjà faite reste honnête, car elle promettait un parcours de
 migration, et pas seulement une date.
@@ -84,7 +84,7 @@ l'espoir :
 - **Exposition = stock disponible + commandes en cours − (demande prévisionnelle
   jusqu'à la dernière commande + réserve de pièces de rechange).** La revoir
   chaque semaine pendant la phase de migration, composant par composant.
-- Arrêter d'abord le réapprovisionnement des composants spécifiques à cette
+- Arrêter d'abord le réapmise en service des composants spécifiques à cette
   génération ; les composants partagés avec le successeur ne présentent aucun
   risque lié au retrait.
 - Proposer une fenêtre de dernière commande bien définie, afin que les
@@ -114,7 +114,7 @@ est l'habitude transférable.
 
 ## Indicateurs que je suivrais
 
-Taux de migration par segment · couverture d'approvisionnement du successeur ·
+Taux de migration par segment · couverture d'apmise en service du successeur ·
 exposition financière du stock par composant · adoption de la dernière commande ·
 tickets de support émanant de la parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève

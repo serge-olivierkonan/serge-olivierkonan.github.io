@@ -30,7 +30,7 @@ vie, la marge et la complexité ?*
 
 ## 3. Traiter la tarification comme une décision produit
 
-Le prix se construit à partir du coût total et de l'économie des canaux,
+Le prix se construit à partir du coût total et de l'économie des routes de distribution,
 puis se teste face au positionnement concurrentiel et à la disposition à
 payer — marché par marché. La question n'est jamais seulement « quelle marge
 voulons-nous ? », mais « quel prix gagne ici, face à cette alternative, tout

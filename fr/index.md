@@ -46,7 +46,7 @@ protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 
 
 **Tarification et portefeuille** — Des prix construits à partir des coûts, de
-l'économie des canaux et du positionnement concurrentiel ; des décisions jugées
+l'économie des routes de distribution et du positionnement concurrentiel ; des décisions jugées
 sur la marge, pas seulement sur le volume.
 
 

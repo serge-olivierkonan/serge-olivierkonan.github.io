@@ -15,7 +15,7 @@ décrivent, ne renomment ni ne déguisent jamais de projets réels.
 ### [PRD d'une plateforme de connectivité]({{ "/fr/case-studies/connectivity-platform-prd/" | relative_url }})
 *Exercice illustratif · ~7 min de lecture · PRD · Plateforme · Exigences · Indicateurs*
 
-Une plateforme fictive de gestion d'appareils définie
+Une plateforme fictive de gestion des équipements définie
 de bout en bout : personas, cas d'usage, exigences fonctionnelles et non
 fonctionnelles, indicateurs de succès, déploiement par phases, risques et
 questions ouvertes.

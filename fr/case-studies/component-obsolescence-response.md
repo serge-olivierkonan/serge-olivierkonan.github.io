@@ -64,7 +64,7 @@ capteur de remplacement, en disposant la carte de sorte qu'une seconde
 source puisse être qualifiée plus tard sans nouvelle reconception. L'option D
 est rejetée : accélérer un successeur sous la contrainte échange un problème
 de composant contre un problème de produit. L'option A seule est rejetée
-parce qu'elle convertit un risque d'approvisionnement en pari sur les stocks
+parce qu'elle convertit un risque d'apmise en service en pari sur les stocks
 fondé sur une prévision de demande.
 
 ## Structure du business case
@@ -92,7 +92,7 @@ l'ordre, aux questions suivantes :
 | Glissement de la qualification ou de la certification | Stock de transition dimensionné avec marge ; parcours de test parallèles ; revues de jalons hebdomadaires |
 | Pic de demande pendant la fenêtre de transition | Règles d'allocation convenues à l'avance avec les Ventes ; quantité du dernier achat revue à la date limite de commande, pas avant |
 | Livraison finale du fournisseur incomplète ou en retard | Allocation confirmée par écrit ; livraisons fractionnées ; stock de sécurité détenu séparément du stock de production |
-| Achats de panique ou perte de confiance des canaux | Communication proactive : le plan de continuité d'abord, les dates ensuite, aucune surprise |
+| Achats de panique ou perte de confiance des routes de distribution | Communication proactive : le plan de continuité d'abord, les dates ensuite, aucune surprise |
 
 ## Rythme d'exécution
 
@@ -113,7 +113,7 @@ La réponse à l'obsolescence la moins chère est celle conçue à l'avance :
   abstraction dans le firmware).
 - **Suivi du cycle de vie** de la nomenclature : revues du statut des
   fournisseurs à cadence fixe, avec vérification des années
-  d'approvisionnement pour les composants en source unique.
+  d'apmise en service pour les composants en source unique.
 - **Couches d'abstraction** dans le firmware, pour qu'un changement de
   capteur soit une tâche de calibration, pas une réécriture.
 - **Délais de préavis contractuels** négociés avant d'en avoir besoin.

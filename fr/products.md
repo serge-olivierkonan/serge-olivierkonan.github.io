@@ -68,12 +68,12 @@ approche en entretien.*
 
 - **Lancement d'un module de nouvelle génération** — Recueil continu des exigences du
   marché et alignement de la R&D, de la fabrication, de la supply chain, des
-  ventes et du support sur les arbitrages qui définissent un objet connecté :
+  ventes et du support sur les arbitrages qui définissent un équipement connecté :
   autonomie, connectivité, cadence des données et coût unitaire ; préparation
   des lettres produit, guides d'installation et supports de lancement.
 - **Transition de fin de vie** — Gestion de l'arrêt d'un module historique et
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
-  et l'obsolescence tout en assurant la continuité d'approvisionnement des
+  et l'obsolescence tout en assurant la continuité d'apmise en service des
   clients.
 - **Obsolescence de composants** — Construction continue de business cases et de feuilles
   de route transverses pour remplacer des modules confrontés à la fin de vie
@@ -107,7 +107,7 @@ approche en entretien.*
   d'agir plus tôt sur les conditions terrain.
 - **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
 - **Prévisions, qualité et maintien en condition** — Alignement des prévisions
-  de demande, de la continuité d'approvisionnement, de l'exposition des
+  de demande, de la continuité d'apmise en service, de l'exposition des
   stocks, des retours qualité terrain et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** — Définition continue des prix à partir
