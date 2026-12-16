@@ -38,7 +38,7 @@ s'en aperçoivent.
 - Mettre en service un nouvel appareil en moins de cinq minutes, dès la première
   tentative, par un installateur sans formation spécialisée.
 - Détecter une panne silencieuse d'appareil dans un délai d'un cycle de
-  reporting et l'acheminer vers le bon responsable, avec le contexte nécessaire.
+  remontée des données et l'acheminer vers le bon responsable, avec le contexte nécessaire.
 - Déployer les changements de firmware et de configuration en toute sécurité :
   de manière progressive, réversible et observable.
 - Donner à la gestion de portefeuille une vision fiable du parc installé :
@@ -66,7 +66,7 @@ s'en aperçoivent.
    un site et à un client, confirme l'arrivée des premières données, puis
    repart. Objectif : moins de cinq minutes, sans ordinateur portable.
 2. **Détection des pannes silencieuses.** Un appareil manque sa fenêtre de
-   reporting attendue ; la plateforme lève une exception avec le dernier état
+   remontée des données attendue ; la plateforme lève une exception avec le dernier état
    connu et les causes probables, assignée au support ou à l'installateur de
    référence.
 3. **Déploiement progressif du firmware.** Diffusion à 1 % du parc,
@@ -74,7 +74,7 @@ s'en aperçoivent.
    extension par étapes, arrêt automatique en cas de dépassement des seuils de
    régression, retour arrière si nécessaire.
 4. **Changement de configuration.** Envoi d'une modification de l'intervalle de
-   reporting à un segment défini (par modèle, région ou client), avec aperçu
+   remontée des données à un segment défini (par modèle, région ou client), avec aperçu
    des appareils concernés et confirmation de l'état appliqué pour chaque
    appareil.
 5. **Rapports du cycle de vie.** Vision du portefeuille des appareils par
@@ -142,7 +142,7 @@ coût de la plateforme par appareil et par mois.
    mise en service, temps de détection).
 2. **Extension** à tous les installateurs et toutes les générations ;
    intégration au système de tickets activée.
-3. **Durcissement :** automatisation du déploiement progressif, reporting du
+3. **Durcissement :** automatisation du déploiement progressif, remontée des données du
    cycle de vie, API pour les partenaires.
 4. **Optimisation :** alertes prédictives de batterie et de santé, une fois
    l'historique suffisant pour être honnête sur la précision.
