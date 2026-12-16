@@ -14,7 +14,7 @@ based in Budapest, Hungary. You can contact me about privacy through
 **Analytics.** This site uses GoatCounter, a privacy-friendly analytics
 service, to count visits and see which pages and referrers are popular, in
 aggregate. It uses no advertising or marketing cookies, and the statistics
-are visible only to me.
+are visible only to me. It also counts, in aggregate, clicks on outbound LinkedIn, GitHub and datasheet links and on case-study links.
 
 **Hosting.** The site is hosted on GitHub Pages and the domain is managed
 through Cloudflare. Those providers process technical data such as IP

@@ -98,7 +98,7 @@ marge partenaire.
 
 ## Réflexion
 
-Le plus difficile, dans le lancement d'un produit équipements connectés, est
+Le plus difficile, dans le lancement d'un équipement connecté, est
 rarement la technologie ; c'est d'aligner la batterie, le coût, les partenaires et
 la compréhension par l'utilisateur en un seul produit qui ait encore du sens
 trois ans après l'installation. Cet alignement — et la discipline de dire non

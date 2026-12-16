@@ -15,7 +15,7 @@ via [LinkedIn](https://www.linkedin.com/in/serge-olivier-konan).
 d'audience respectueux de la vie privée, pour compter les visites et voir
 quelles pages et sources de trafic sont populaires, sous forme agrégée. Il
 n'utilise aucun cookie publicitaire ou marketing, et les statistiques ne
-sont visibles que par moi.
+sont visibles que par moi. Il compte aussi, sous forme agrégée, les clics sur les liens sortants LinkedIn, GitHub et fiches techniques, ainsi que sur les liens vers les études de cas.
 
 **Hébergement.** Le site est hébergé sur GitHub Pages et le domaine est
 géré via Cloudflare. Ces prestataires traitent des données techniques,
