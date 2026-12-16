@@ -37,7 +37,7 @@ Trois modes d'échec expliquent la plupart des retraits douloureux :
 2. **Les stocks orphelins.** Les composants et les produits finis achetés pour
    l'ancien produit n'ont plus de débouché une fois la demande basculée vers
    le successeur.
-3. **La parc installé abandonnée.** Le support, les pièces de rechange et la
+3. **Le parc installé abandonné.** Le support, les pièces de rechange et la
    maintenance logicielle prennent fin selon le calendrier du fabricant plutôt
    que celui du client.
 
@@ -116,7 +116,7 @@ est l'habitude transférable.
 
 Taux de migration par segment · couverture d'approvisionnement du successeur ·
 exposition financière du stock par composant · adoption de la dernière commande ·
-tickets de support émanant de le parc installé · semaines de stock dans les
+tickets de support émanant du parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
 généralement de la communication ou de la préparation du successeur — rarement
 du prix.
