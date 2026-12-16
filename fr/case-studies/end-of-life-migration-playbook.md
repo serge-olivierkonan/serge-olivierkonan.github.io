@@ -19,7 +19,7 @@ lang: fr
 « AirSense One », présenté dans mon
 [étude de cas de lancement]({{ "/fr/case-studies/connected-device-launch/" | relative_url }}),
 a un successeur, « AirSense Two », prêt à monter en puissance. La première
-génération compte une parc installé fictive de 120 000 unités, deux canaux
+génération compte un parc installé fictif de 120 000 unités, deux canaux
 de vente et un stock de composants acheté en anticipation de la demande. La
 question est de savoir comment retirer la première génération sans abandonner
 ni les clients, ni les installateurs, ni les stocks.
@@ -50,7 +50,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
   gagner la confiance.
 - **La préparation du successeur conditionne le calendrier.** Aucune étape du
   retrait n'est figée tant que le successeur ne peut pas réellement absorber
-  la demande — apmise en service, certification, formation des installateurs
+  la demande — approvisionnement, certification, formation des installateurs
   et support compris.
 - **Segmenter la migration.** Les comptes à fort volume, les canaux de
   distribution et les clients de la longue traîne migrent à des rythmes
@@ -63,7 +63,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 
 | Phase | Calendrier (relatif) | Actions clés |
 |---|---|---|
-| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer l'exposition financière du stock ; convenir de l'horizon de support pour la parc installé |
+| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer l'exposition financière du stock ; convenir de l'horizon de support pour le parc installé |
 | 2. Préparer | T-9 | Segmenter les clients et les canaux ; rédiger les communications ; geler les modifications non essentielles du produit en fin de vie |
 | 3. Annoncer | T-6 | Lettre produit aux canaux et aux comptes clés ; parcours de migration et dates ; briefing des installateurs |
 | 4. Migrer | T-6 à T-1 | Montée en puissance du successeur par segment ; fenêtre de dernière commande ; revue hebdomadaire des stocks et des commandes |
@@ -71,7 +71,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 | 6. Assurer le support | T à T+36 | Pièces de rechange, réparations et maintenance logicielle selon l'horizon publié ; rappel annuel avant la fin de chaque étape de support |
 
 Ces délais sont illustratifs ; c'est la logique d'enchaînement qui compte.
-Chaque phase comporte un point de décision : si l'apmise en service du
+Chaque phase comporte un point de décision : si l'approvisionnement du
 successeur prend du retard, les étapes du retrait sont décalées —
 l'annonce déjà faite reste honnête, car elle promettait un parcours de
 migration, et pas seulement une date.
@@ -84,7 +84,7 @@ l'espoir :
 - **Exposition = stock disponible + commandes en cours − (demande prévisionnelle
   jusqu'à la dernière commande + réserve de pièces de rechange).** La revoir
   chaque semaine pendant la phase de migration, composant par composant.
-- Arrêter d'abord le réapmise en service des composants spécifiques à cette
+- Arrêter d'abord le réapprovisionnement des composants spécifiques à cette
   génération ; les composants partagés avec le successeur ne présentent aucun
   risque lié au retrait.
 - Proposer une fenêtre de dernière commande bien définie, afin que les
@@ -114,9 +114,9 @@ est l'habitude transférable.
 
 ## Indicateurs que je suivrais
 
-Taux de migration par segment · couverture d'apmise en service du successeur ·
+Taux de migration par segment · couverture d'approvisionnement du successeur ·
 exposition financière du stock par composant · adoption de la dernière commande ·
-tickets de support émanant de la parc installé · semaines de stock dans les
+tickets de support émanant de le parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
 généralement de la communication ou de la préparation du successeur — rarement
 du prix.
@@ -125,7 +125,7 @@ du prix.
 
 Dans le cas de base fictif, la première génération est retirée dans les
 délais, les canaux migrent sans rupture de stock ni vente de déstockage, et
-la parc installé conserve un horizon de support publié. Le véritable produit
+le parc installé conserve un horizon de support publié. Le véritable produit
 de l'exercice est la checklist : chaque étape ci-dessus, dans l'ordre,
 avec ses responsables — disponible en
 [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}) et réutilisable.

@@ -83,7 +83,7 @@ exercices fictifs et des sources publiques.
   conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
   préparation au Cyber Resilience Act
 - Construction et évaluation de business cases pendant et après l'exécution
-  des projets, avec reporting et revues de performance réguliers
+  des projets, avec rapports et revues de performance réguliers
 
 ### Spécialiste support technique (L3) — comptage connecté et logiciels utilitaires
 

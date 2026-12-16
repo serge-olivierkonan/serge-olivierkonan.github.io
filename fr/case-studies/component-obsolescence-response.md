@@ -64,7 +64,7 @@ capteur de remplacement, en disposant la carte de sorte qu'une seconde
 source puisse être qualifiée plus tard sans nouvelle reconception. L'option D
 est rejetée : accélérer un successeur sous la contrainte échange un problème
 de composant contre un problème de produit. L'option A seule est rejetée
-parce qu'elle convertit un risque d'apmise en service en pari sur les stocks
+parce qu'elle convertit un risque d'approvisionnement en pari sur les stocks
 fondé sur une prévision de demande.
 
 ## Structure du business case
@@ -113,7 +113,7 @@ La réponse à l'obsolescence la moins chère est celle conçue à l'avance :
   abstraction dans le firmware).
 - **Suivi du cycle de vie** de la nomenclature : revues du statut des
   fournisseurs à cadence fixe, avec vérification des années
-  d'apmise en service pour les composants en source unique.
+  d'approvisionnement pour les composants en source unique.
 - **Couches d'abstraction** dans le firmware, pour qu'un changement de
   capteur soit une tâche de calibration, pas une réécriture.
 - **Délais de préavis contractuels** négociés avant d'en avoir besoin.

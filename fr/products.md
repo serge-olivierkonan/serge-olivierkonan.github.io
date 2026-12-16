@@ -36,7 +36,7 @@ difficiles.
 Un émetteur radio compact pour compteurs d'eau, prenant en charge la
 relève à distance et la collecte de données IoT. J'ai géré ce produit
 établi jusqu'à sa transition de fin de vie : planification du retrait,
-introduction du successeur et continuité pour la parc installé.
+introduction du successeur et continuité pour le parc installé.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/de/products/cyble-g3-itr)
 
@@ -47,7 +47,7 @@ introduction du successeur et continuité pour la parc installé.
 Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
 cycle de vie, y compris la planification de continuité à long terme pour
-une parc installé importante aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
+un parc installé important aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
 des fonctions de comptage intelligent telles que les alarmes, la supervision
 des débits et les profils de charge, avec communication sécurisée et
 construction étanche IP68 pour les environnements inondés.
@@ -73,7 +73,7 @@ approche en entretien.*
   des lettres produit, guides d'installation et supports de lancement.
 - **Transition de fin de vie** — Gestion de l'arrêt d'un module historique et
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
-  et l'obsolescence tout en assurant la continuité d'apmise en service des
+  et l'obsolescence tout en assurant la continuité d'approvisionnement des
   clients.
 - **Obsolescence de composants** — Construction continue de business cases et de feuilles
   de route transverses pour remplacer des modules confrontés à la fin de vie
@@ -107,7 +107,7 @@ approche en entretien.*
   d'agir plus tôt sur les conditions terrain.
 - **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
 - **Prévisions, qualité et maintien en condition** — Alignement des prévisions
-  de demande, de la continuité d'apmise en service, de l'exposition des
+  de demande, de la continuité d'approvisionnement, de l'exposition des
   stocks, des retours qualité terrain et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** — Définition continue des prix à partir

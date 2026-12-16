@@ -26,7 +26,7 @@ d'IoT — stratégie produit, tarification, mise sur le marché internationale e
 gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
 la zone EMEA, de l'Europe du Sud-Est et de l'APAC — en travaillant en
 transversal avec les équipes d'ingénierie, de fabrication, de chaîne
-d'apmise en service, de vente et de support.
+d'approvisionnement, de vente et de support.
 
 ## Compétences et standards
 
@@ -44,7 +44,7 @@ terrain · qualité/RMA et maintien en condition
 
 **Commercial et opérations :** P&L · tarification et effets de change ·
 prévisions/S&OP · stocks et excédents/obsolescence · support aux appels
-d'offres · enablement des routes de distribution · lettres produit et formation
+d'offres · accompagnement des partenaires de distribution · lettres produit et formation
 
 ## Certifications et formation
 

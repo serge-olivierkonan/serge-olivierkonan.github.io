@@ -124,7 +124,7 @@ s'en aperçoivent.
 
 | Indicateur | Pourquoi il compte |
 |---|---|
-| Taux de réussite du mise en service et temps médian | L'expérience installateur est la porte d'entrée de l'adoption |
+| Taux de réussite de la mise en service et temps médian | L'expérience installateur est la porte d'entrée de l'adoption |
 | Temps moyen de détection des pannes silencieuses | La promesse centrale de la plateforme |
 | Taux de réussite / de retour arrière des déploiements firmware | La sécurité du changement à grande échelle |
 | % du parc sous firmware supporté | Hygiène du cycle de vie et de la sécurité |
@@ -156,7 +156,7 @@ preuves, et non de l'optimisme de la feuille de route initiale.
 - **Fatigue d'alerte :** une détection sans priorisation devient du bruit.
   Atténuation : niveaux de gravité, responsables désignés et indicateur
   garde-fou dès le premier jour.
-- **Adoption par les installateurs :** si le mise en service est plus lent que
+- **Adoption par les installateurs :** si la mise en service est plus lente que
   l'ancienne méthode, il sera contourné. Atténuation : piloter avec de vrais
   installateurs, mesurer le temps honnêtement.
 - **Cycle de vie des identifiants :** mise en service, rotation, révocation et
