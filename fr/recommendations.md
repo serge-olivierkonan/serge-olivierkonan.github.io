@@ -13,13 +13,13 @@ lettres de recommandation complètes sont disponibles sur demande.
 > bilinguisme français-anglais, combiné à d'excellentes qualités de
 > présentation, en a fait un représentant de confiance auprès des clients et
 > des partenaires. »
-> — **L.D.**, Senior Manager, Product Management chez Itron (ancien manager)
+> — **L.D.**, ancien manager
 
 > « Il s'est constamment distingué par sa rigueur analytique, sa gestion
 > calme des escalades critiques et sa capacité à travailler en autonomie. Un
 > professionnel dévoué, ingénieux et techniquement polyvalent, doté d'un
 > excellent sens des affaires, qui élève chaque équipe qu'il rejoint. »
-> — **D.T.**, Global Support Services Manager EMEA chez Itron (ancien manager)
+> — **D.T.**, ancien manager
 
 ## Recommandations LinkedIn
 

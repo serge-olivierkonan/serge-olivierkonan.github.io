@@ -12,13 +12,13 @@ letters are available on request.
 > undertakes. His bilingual fluency in English and French, combined with
 > strong presentation skills, made him a trusted representative in customer
 > engagements and channel partner discussions."
-> — **L.D.**, Senior Manager, Product Management at Itron (former manager)
+> — **L.D.**, former manager
 
 > "He consistently stood out for his analytical rigor, calm ownership of
 > critical escalations, and ability to work independently with minimal
 > supervision. A dedicated, resourceful, and technically versatile
 > professional with great business acumen, who elevates every team he joins."
-> — **D.T.**, Global Support Services Manager EMEA at Itron (former manager)
+> — **D.T.**, former manager
 
 ## LinkedIn recommendations
 
