@@ -13,7 +13,6 @@ lang: fr
 > guide est disponible en
 > [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
 
-# Guide de migration de fin de vie
 
 > **En bref** — **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, l'exposition du stock, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
 

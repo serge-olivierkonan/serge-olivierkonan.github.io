@@ -11,7 +11,6 @@ lang: fr
 > pour illustrer une méthode de gestion de produit. Elle ne décrit le travail
 > d'aucun employeur.
 
-# Lancer un appareil connecté pour la maison
 
 > **En bref** — **Problème :** lancer un équipement domestique sur batterie qui doit fonctionner des années, satisfaire deux routes de distribution et protéger la marge. **Mon rôle :** chef de produit du lancement. **Décisions clés :** arbitrer exigences, connectivité et autonomie, tarification et séquencement du lancement. **Pertinent pour :** produits connectés pour la maison et mise sur le marché.
 

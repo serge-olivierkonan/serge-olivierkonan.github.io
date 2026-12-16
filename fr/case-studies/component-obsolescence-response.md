@@ -11,7 +11,6 @@ lang: fr
 > démontrer une méthode de gestion de produit. Elle ne décrit le travail
 > d'aucun employeur.
 
-# Quand un composant critique disparaît
 
 > **En bref** — **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer achat de couverture finale, reconception et requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
 

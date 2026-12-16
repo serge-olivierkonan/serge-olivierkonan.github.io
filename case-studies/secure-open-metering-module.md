@@ -10,7 +10,6 @@ lang: en
 > study are fictional, created to demonstrate product-management method using
 > public regulation and standards. It does not describe any employer's work.
 
-# Secure by design, open by default
 
 > **At a glance** — **Problem:** combine open interoperability, European product-security requirements and a long battery life in one module. **My role:** product manager for the module. **Key decisions:** treat security, interoperability and battery as one early design decision, with a readiness checklist. **Best fit for:** product security, EU compliance and smart metering.
 

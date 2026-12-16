@@ -10,7 +10,6 @@ lang: en
 > this case study are fictional, created to demonstrate product-management
 > method. It does not describe any employer's work.
 
-# When a critical component dies
 
 > **At a glance** — **Problem:** a single-source critical component is discontinued and stock runs out in months. **My role:** product manager leading the response. **Key decisions:** compare last-time buy, redesign and requalification, and build a bridge plan. **Best fit for:** lifecycle management, supply risk and portfolio continuity.
 

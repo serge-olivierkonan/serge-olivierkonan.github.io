@@ -10,7 +10,6 @@ lang: en
 > case study are fictional, created to demonstrate product-management method.
 > It does not describe any employer's work.
 
-# Launching a connected home device
 
 > **At a glance** — **Problem:** launch a battery-powered home device that must run for years, satisfy two channels and protect margin. **My role:** product manager for the launch. **Key decisions:** balance requirements, connectivity and battery trade-offs, pricing and launch sequencing. **Best fit for:** connected-home products and go-to-market.
 

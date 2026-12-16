@@ -10,7 +10,6 @@ lang: en
 > study are fictional, created to demonstrate product-management method. It
 > does not describe any employer's work, costs, margins or customers.
 
-# Pricing a connected device without killing the channel
 
 > **At a glance** — **Problem:** set a hardware price that wins tenders, protects margin and still pays every channel partner. **My role:** product manager owning the pricing decision. **Key decisions:** build the cost stack, design volume and feature tiers, set discount guardrails and stress-test the result. **Best fit for:** pricing, channel economics and portfolio strategy.
 

@@ -11,7 +11,6 @@ lang: fr
 > produit. Elle ne décrit le travail, les coûts, les marges ni les clients
 > d'aucun employeur.
 
-# Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution
 
 > **En bref** — **Problème :** fixer un prix matériel qui gagne les appels d'offres, protège la marge et rémunère chaque partenaire de distribution. **Mon rôle :** chef de produit responsable de la décision tarifaire. **Décisions clés :** décomposer le coût de revient, concevoir les paliers de volume et de fonctionnalités, fixer les garde-fous de remise et tester le résultat. **Pertinent pour :** tarification, économie des partenaires de distribution et stratégie de portefeuille.
 

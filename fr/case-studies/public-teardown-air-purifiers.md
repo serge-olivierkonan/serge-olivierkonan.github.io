@@ -13,7 +13,6 @@ lang: fr
 > non des mesures indépendantes. Cette analyse ne décrit ni les produits ni
 > les projets d'aucun employeur.
 
-# Analyse concurrentielle publique : trois purificateurs d'air, trois stratégies
 
 > **En bref** — **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies retail établies. **Mon rôle :** chef de produit réalisant l'analyse concurrentielle. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse concurrentielle et positionnement produit.
 

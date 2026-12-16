@@ -10,7 +10,6 @@ lang: fr
 > chiffres de ce document sont fictifs, créés pour illustrer une méthode de
 > product management. Il ne décrit ni les produits ni les plans d'un employeur.
 
-# PRD : plateforme de connectivité
 
 > **En bref** — **Problème :** les équipements sur le terrain tombent en panne en silence et le support n'a aucune vue du parc. **Mon rôle :** chef de produit plateforme. **Décisions clés :** définir personas, cas d'usage, exigences fonctionnelles et non fonctionnelles, indicateurs de succès et déploiement par phases. **Pertinent pour :** plateformes IoT et gestion des équipements.
 

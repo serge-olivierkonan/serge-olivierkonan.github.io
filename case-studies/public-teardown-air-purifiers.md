@@ -12,7 +12,6 @@ lang: en
 > not independently measured. This analysis does not describe any employer's
 > products or plans.
 
-# Public teardown: three air purifiers, three strategies
 
 > **At a glance** — **Problem:** position a new connected air-quality product against three established retail strategies. **My role:** product manager doing the competitive analysis. **Key decisions:** compare only published specifications and prices, then turn the findings into positioning decisions. **Best fit for:** competitive analysis and product positioning.
 

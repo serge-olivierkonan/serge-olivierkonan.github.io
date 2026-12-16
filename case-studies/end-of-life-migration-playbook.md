@@ -12,7 +12,6 @@ lang: en
 > playbook is available to
 > [download]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }}).
 
-# End-of-life migration playbook
 
 > **At a glance** — **Problem:** retire a first-generation device while its successor ramps, without stranding customers or inventory. **My role:** product manager for the transition. **Key decisions:** plan phase-in/phase-out, inventory exposure, support obligations and customer communication. **Best fit for:** lifecycle and end-of-life migration.
 

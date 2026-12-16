@@ -10,7 +10,6 @@ lang: en
 > document are fictional, created to demonstrate product-management method.
 > It does not describe any employer's products or plans.
 
-# Connectivity platform PRD
 
 > **At a glance** — **Problem:** field devices fail silently and support has no fleet view. **My role:** platform product manager. **Key decisions:** define personas, use cases, functional and non-functional requirements, success metrics and phased rollout. **Best fit for:** IoT platforms and device management.
 

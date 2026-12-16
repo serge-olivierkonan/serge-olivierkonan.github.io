@@ -11,7 +11,6 @@ lang: fr
 > produit à partir de réglementations et de standards publics. Elle ne décrit
 > le travail d'aucun employeur.
 
-# Sécurisé dès la conception, ouvert par défaut
 
 > **En bref** — **Problème :** combiner interopérabilité ouverte, exigences européennes de sécurité produit et longue autonomie dans un seul module. **Mon rôle :** chef de produit du module. **Décisions clés :** traiter sécurité, interopérabilité et autonomie comme une seule décision de conception précoce, avec une checklist de préparation. **Pertinent pour :** sécurité produit, conformité européenne et comptage intelligent.
 
