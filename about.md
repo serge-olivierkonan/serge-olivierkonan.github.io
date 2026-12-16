@@ -47,7 +47,7 @@ channel enablement · product letters and training
 - AI for Product Management certification — Google Cloud × Pendo
 - ITIL v3 Foundation certified — AXELOS
 - Microsoft Certified Solutions Associate (MCSA)
-- Background in Information Technology And Industrial Computer Science
+- Background in Information Technology and Industrial Computer Science
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin:18px 0;">
   <img src="{{ "/assets/images/badge-ai-product-management.png" | relative_url }}" alt="AI for Product Management — Google Cloud, Pendo and Mind the Product" title="AI for Product Management — Google Cloud, Pendo and Mind the Product" height="96">
