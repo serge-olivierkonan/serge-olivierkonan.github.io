@@ -96,6 +96,7 @@ approche en entretien.*
   produit dans les cadres réglementaires européens et Asie-Pacifique :
   spectre radio, CEM, sécurité produit, cybersécurité, substances, batteries
   et obligations de fin de vie.
+- **Décommissionnement et recyclage des équipements IoT** : Préparation du retrait sécurisé des équipements connectés : suppression des données et des clés, gestion des batteries, récupération des matériaux, filières DEEE/recyclage et communication client, pour une fin de vie qui protège les utilisateurs, les partenaires et l’environnement.
 - **Migration AMI/AMR** — Coordination des parcours de migration entre relève
   mobile et collecte en réseau fixe, en équilibrant couverture, cadence des
   données, autonomie, continuité du parc installé et modèles d'exploitation

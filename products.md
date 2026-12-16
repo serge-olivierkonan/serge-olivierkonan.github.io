@@ -87,6 +87,7 @@ manufacturer's website and published datasheets. Product images © Itron.*
   across European and Asia-Pacific regulatory frameworks, covering radio
   spectrum, EMC, product safety, cybersecurity, substances, batteries and
   end-of-life obligations.
+- **IoT device decommissioning and recycling** — Planning secure retirement of connected devices: data/key removal, battery handling, materials recovery, WEEE/recycling routes and customer communication, so end of life protects users, partners and the environment.
 - **AMI/AMR migration** — Coordinating migration paths between walk-by/drive-by
   reading and fixed-network collection, balancing coverage, data cadence,
   battery life, installed-base continuity and utility operating models.
