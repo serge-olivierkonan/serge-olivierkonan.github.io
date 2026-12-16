@@ -7,6 +7,10 @@ lang: fr
 
 <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="220" style="border-radius: 8px;">
 
+## Pour les recruteurs
+
+Chef de produit pour les équipements connectés et l'IoT, basé à Budapest. Français (langue maternelle) et anglais (professionnel). Titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou aide à la relocalisation requis hors UE. Références complètes disponibles sur demande.
+
 ## La gestion de produit, du support technique au portefeuille
 
 Mon parcours vers la gestion de produit passe par le support technique et le

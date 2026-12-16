@@ -13,6 +13,8 @@ lang: fr
 
 # Sécurisé dès la conception, ouvert par défaut
 
+> **En bref** — **Problème :** combiner interopérabilité ouverte, exigences européennes de sécurité produit et longue autonomie dans un seul module. **Mon rôle :** chef de produit du module. **Décisions clés :** traiter sécurité, interopérabilité et autonomie comme une seule décision de conception précoce, avec une checklist de préparation. **Pertinent pour :** sécurité produit, conformité européenne et comptage intelligent.
+
 **Scénario :** l'« AquaLink One » fictif est un module clipsable étanche, sur
 batterie, qui transforme un compteur d'eau mécanique en point de données
 connecté. Vente aux distributeurs d'eau via des distributeurs. Trois exigences

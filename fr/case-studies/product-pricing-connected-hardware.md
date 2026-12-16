@@ -13,6 +13,8 @@ lang: fr
 
 # Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution
 
+> **En bref** — **Problème :** fixer un prix matériel qui gagne les appels d'offres, protège la marge et rémunère chaque partenaire de distribution. **Mon rôle :** chef de produit responsable de la décision tarifaire. **Décisions clés :** décomposer le coût de revient, concevoir les paliers de volume et de fonctionnalités, fixer les garde-fous de remise et tester le résultat. **Pertinent pour :** tarification, économie des partenaires de distribution et stratégie de portefeuille.
+
 **Scénario :** « AquaSense Mini » est un capteur fictif sur batterie, vendu
 aux opérateurs de réseaux et gestionnaires d'installations, en direct et via des
 distributeurs et installateurs. L'ingénierie peut le construire. La question

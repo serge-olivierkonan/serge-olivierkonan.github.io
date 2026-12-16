@@ -13,6 +13,8 @@ lang: fr
 
 # Quand un composant critique disparaît
 
+> **En bref** — **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer achat de couverture finale, reconception et requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
+
 **Scénario :** le capteur fictif « AirSense Two » de mes études de cas
 précédentes dépend d'un élément de mesure de la qualité de l'air en source
 unique. Le fournisseur fictif annonce sa fin de vie : dernières commandes

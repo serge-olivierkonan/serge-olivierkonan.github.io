@@ -27,6 +27,14 @@ OMSv4 interoperability · Product security and EU compliance
 **[How I work]({{ "/how-i-work/" | relative_url }})** ·
 **[About & contact]({{ "/about/" | relative_url }})**
 
+## For recruiters
+
+**Target roles:** Product Manager — Connected devices & IoT, B2B hardware and
+platforms. **Based in:** Budapest, Hungary. **Languages:** French (native),
+English (professional). **Work authorisation:** EU Blue Card holder in
+Hungary; employer sponsorship or relocation support required for roles
+outside the EU. **References:** full references available on request.
+
 
 ## Products I manage
 

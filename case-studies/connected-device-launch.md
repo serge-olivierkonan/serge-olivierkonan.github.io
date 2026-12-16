@@ -12,6 +12,8 @@ lang: en
 
 # Launching a connected home device
 
+> **At a glance** — **Problem:** launch a battery-powered home device that must run for years, satisfy two channels and protect margin. **My role:** product manager for the launch. **Key decisions:** balance requirements, connectivity and battery trade-offs, pricing and launch sequencing. **Best fit for:** connected-home products and go-to-market.
+
 **Scenario:** A fictional manufacturer is launching "AirSense One," a
 battery-powered indoor air-quality and humidity sensor for homes, sold through
 professional installers and retail, in several European markets.

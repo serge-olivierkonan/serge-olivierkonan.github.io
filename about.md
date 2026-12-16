@@ -6,6 +6,10 @@ permalink: /about/
 
 <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="220" style="border-radius: 8px;">
 
+## For recruiters
+
+Product Manager for Connected devices & IoT, based in Budapest. French (native) and English (professional). EU Blue Card holder in Hungary; employer sponsorship or relocation support required outside the EU. Full references available on request.
+
 ## Product management, from technical support to portfolio
 
 My path into product management runs through technical support and sustaining

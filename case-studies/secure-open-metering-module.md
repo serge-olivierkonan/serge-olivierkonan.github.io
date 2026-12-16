@@ -12,6 +12,8 @@ lang: en
 
 # Secure by design, open by default
 
+> **At a glance** — **Problem:** combine open interoperability, European product-security requirements and a long battery life in one module. **My role:** product manager for the module. **Key decisions:** treat security, interoperability and battery as one early design decision, with a readiness checklist. **Best fit for:** product security, EU compliance and smart metering.
+
 **Scenario:** The fictional "AquaLink One" is a battery-powered, sealed clip-on
 module that turns a mechanical water meter into a connected data point. It is
 sold to water utilities through distributors. The fictional brief has three

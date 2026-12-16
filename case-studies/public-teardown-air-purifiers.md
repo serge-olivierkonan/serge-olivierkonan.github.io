@@ -14,6 +14,8 @@ lang: en
 
 # Public teardown: three air purifiers, three strategies
 
+> **At a glance** — **Problem:** position a new connected air-quality product against three established retail strategies. **My role:** product manager doing the competitive analysis. **Key decisions:** compare only published specifications and prices, then turn the findings into positioning decisions. **Best fit for:** competitive analysis and product positioning.
+
 **Question:** If I were positioning a new connected air-quality product, what
 would the current retail shelf teach me? I compared three widely sold air
 purifiers — IKEA STARKVIND, Xiaomi Smart Air Purifier 4 Lite, and Levoit Core

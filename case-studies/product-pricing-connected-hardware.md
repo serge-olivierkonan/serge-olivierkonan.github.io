@@ -12,6 +12,8 @@ lang: en
 
 # Pricing a connected device without killing the channel
 
+> **At a glance** — **Problem:** set a hardware price that wins tenders, protects margin and still pays every channel partner. **My role:** product manager owning the pricing decision. **Key decisions:** build the cost stack, design volume and feature tiers, set discount guardrails and stress-test the result. **Best fit for:** pricing, channel economics and portfolio strategy.
+
 **Scenario:** "AquaSense Mini" is a fictional battery-powered sensor sold to
 utilities and facility managers, direct and through distributors and
 installers. Engineering can build it. The hard question is commercial: what

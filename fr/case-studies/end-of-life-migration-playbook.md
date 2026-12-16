@@ -15,6 +15,8 @@ lang: fr
 
 # Guide de migration de fin de vie
 
+> **En bref** — **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, l'exposition du stock, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
+
 **Scénario :** Le capteur fictif de qualité de l'air intérieur
 « AirSense One », présenté dans mon
 [étude de cas de lancement]({{ "/fr/case-studies/connected-device-launch/" | relative_url }}),

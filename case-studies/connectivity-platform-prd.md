@@ -12,6 +12,8 @@ lang: en
 
 # Connectivity platform PRD
 
+> **At a glance** — **Problem:** field devices fail silently and support has no fleet view. **My role:** platform product manager. **Key decisions:** define personas, use cases, functional and non-functional requirements, success metrics and phased rollout. **Best fit for:** IoT platforms and device management.
+
 **Product:** "FleetLink" — a fictional device-management platform for the
 AirSense sensor family from my earlier case studies, used by installers,
 support teams, and portfolio managers to provision devices, monitor fleet

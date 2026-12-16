@@ -14,6 +14,8 @@ lang: en
 
 # End-of-life migration playbook
 
+> **At a glance** — **Problem:** retire a first-generation device while its successor ramps, without stranding customers or inventory. **My role:** product manager for the transition. **Key decisions:** plan phase-in/phase-out, inventory exposure, support obligations and customer communication. **Best fit for:** lifecycle and end-of-life migration.
+
 **Scenario:** The fictional "AirSense One" indoor air-quality sensor from my
 [launch case study]({{ "/case-studies/connected-device-launch/" | relative_url }})
 has a successor, "AirSense Two," ready to ramp. The first generation has an

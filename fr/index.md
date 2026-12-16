@@ -30,6 +30,15 @@ Interopérabilité OMSv4 · Sécurité produit et conformité européenne
 **[Ma méthode]({{ "/fr/how-i-work/" | relative_url }})** ·
 **[À propos et contact]({{ "/fr/about/" | relative_url }})**
 
+## Pour les recruteurs
+
+**Postes visés :** Chef de produit — Équipements connectés et IoT, matériel
+et plateformes B2B. **Basé à :** Budapest, Hongrie. **Langues :** français
+(langue maternelle), anglais (professionnel). **Autorisation de travail :**
+titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou
+aide à la relocalisation requis pour les postes hors UE. **Références :**
+références complètes disponibles sur demande.
+
 
 ## Produits que je gère
 

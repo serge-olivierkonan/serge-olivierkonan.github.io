@@ -12,6 +12,8 @@ lang: en
 
 # When a critical component dies
 
+> **At a glance** — **Problem:** a single-source critical component is discontinued and stock runs out in months. **My role:** product manager leading the response. **Key decisions:** compare last-time buy, redesign and requalification, and build a bridge plan. **Best fit for:** lifecycle management, supply risk and portfolio continuity.
+
 **Scenario:** The fictional "AirSense Two" sensor from my earlier case studies
 depends on a single-source air-quality sensing element. The fictional supplier
 announces end-of-life: last orders in 90 days, final delivery six months

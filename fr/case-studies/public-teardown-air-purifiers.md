@@ -15,6 +15,8 @@ lang: fr
 
 # Analyse concurrentielle publique : trois purificateurs d'air, trois stratégies
 
+> **En bref** — **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies retail établies. **Mon rôle :** chef de produit réalisant l'analyse concurrentielle. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse concurrentielle et positionnement produit.
+
 **Question :** si je devais positionner un nouveau produit connecté dédié à
 la qualité de l'air, que m'apprendrait l'offre actuellement en rayon ? J'ai
 comparé trois purificateurs d'air largement commercialisés — IKEA STARKVIND,

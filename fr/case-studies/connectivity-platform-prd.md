@@ -12,6 +12,8 @@ lang: fr
 
 # PRD : plateforme de connectivité
 
+> **En bref** — **Problème :** les équipements sur le terrain tombent en panne en silence et le support n'a aucune vue du parc. **Mon rôle :** chef de produit plateforme. **Décisions clés :** définir personas, cas d'usage, exigences fonctionnelles et non fonctionnelles, indicateurs de succès et déploiement par phases. **Pertinent pour :** plateformes IoT et gestion des équipements.
+
 **Produit :** « FleetLink » — une plateforme fictive de gestion des équipements pour
 la famille de capteurs AirSense de mes études de cas précédentes, utilisée par
 les installateurs, les équipes support et les gestionnaires de portefeuille pour
