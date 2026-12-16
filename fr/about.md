@@ -52,7 +52,7 @@ d'offres · accompagnement des partenaires de distribution · lettres produit et
 - Certification en intelligence artificielle pour la gestion de produit — Google Cloud × Pendo
 - ITIL v3 Foundation certifié — AXELOS
 - Microsoft Certified Solutions Associate (MCSA)
-- Formation en technologies de l'information et en informatique industrielle
+- Formation en Technologies De L’Information Et En Informatique Industrielle
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin:18px 0;">
   <img src="{{ "/assets/images/badge-ai-product-management.png" | relative_url }}" alt="AI for Product Management — Google Cloud, Pendo and Mind the Product" title="AI for Product Management — Google Cloud, Pendo and Mind the Product" height="96">
