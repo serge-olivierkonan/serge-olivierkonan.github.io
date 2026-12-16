@@ -105,11 +105,7 @@ approche en entretien.*
   d'alarmes au-delà de la facturation, notamment profils de consommation,
   supervision des débits, reflux, fuites et événements de fraude, afin
   d'agir plus tôt sur les conditions terrain.
-- **Eau non facturée et AMR/AMI hybride** — Cadrage des données de comptage
-  autour des résultats pour les distributeurs : alarmes de fuite, reflux,
-  fraude et consommation anormale, fonctionnement hybride AMR/AMI avec relève
-  mobile en secours, et migration vers la collecte en réseau fixe sans
-  remplacer les compteurs installés.
+- **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
 - **Prévisions, qualité et maintien en condition** — Alignement des prévisions
   de demande, de la continuité d'approvisionnement, de l'exposition des
   stocks, des retours qualité terrain et des actions de maintien avec la
