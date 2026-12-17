@@ -78,9 +78,10 @@ approche en entretien.*
 - **Obsolescence de composants** — Construction continue de business cases et de feuilles
   de route transverses pour remplacer des modules confrontés à la fin de vie
   de composants critiques, en sécurisant la continuité des livraisons.
-- **Transfert sécurisé de clés** — Pilotage de la conception d'un processus
-  sécurisé et interopérable de transfert de clés d'appareils entre systèmes
-  fournisseur et client, dans une infrastructure de comptage multi-fournisseurs.
+- **Cycle de vie sécurisé des équipements** — Identité sécurisée des
+  équipements et gestion des clés, dans le cadre des travaux de sécurité
+  produit et d'interopérabilité pour une infrastructure de comptage
+  multi-fournisseurs.
 - **Interopérabilité et standards ouverts** — Pilotage d'initiatives
   d'interopérabilité LoRaWAN et OMSv4 pour le comptage connecté, en alignant
   les exigences radio, modèle de données, sécurité et gestion des clés pour
@@ -110,10 +111,9 @@ approche en entretien.*
   de demande, de la continuité d'approvisionnement, de l'exposition des
   stocks, des retours qualité terrain et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
-- **Tarification et gestion de portefeuille** — Définition continue des prix à partir
-  des coûts de fabrication, des objectifs de marge, des conditions de marché
-  et des variations de change ; gestion quotidienne du portefeuille avec les
-  équipes ventes, R&D et validation.
+- **Tarification et gestion de portefeuille** — Décisions commerciales pour
+  un portefeuille d'équipements connectés ; gestion quotidienne du
+  portefeuille avec les équipes ventes, R&D et validation.
 - **Analyse concurrentielle** — Évaluation continue des offres concurrentes
   sur la valeur client, le coût total de possession et le positionnement
   marché ; utilisation des résultats pour affiner le positionnement produit

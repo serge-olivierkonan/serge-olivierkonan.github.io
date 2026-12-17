@@ -71,9 +71,9 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **Component obsolescence** — Building business cases and cross-functional
   roadmaps to replace modules facing critical component end-of-life, securing
   delivery continuity.
-- **Secure key transfer** — Led the design of a secure, interoperable process
-  for transferring device keys between vendor and customer systems in
-  multi-vendor metering infrastructure.
+- **Secure device lifecycle** — Secure device identity and key management
+  as part of product security and interoperability work for multi-vendor
+  metering infrastructure.
 - **Interoperability and open standards** — Driving LoRaWAN and OMSv4
   interoperability initiatives for connected metering, aligning radio,
   data-model, security and key-management requirements for integration into
@@ -98,9 +98,9 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **Forecasting, quality and sustaining** — Aligning demand forecasts, supply
   continuity, inventory exposure, field-quality feedback and sustaining
   actions across manufacturing, supply chain, quality, sales and support.
-- **Pricing and portfolio management** — Setting prices from manufacturing
-  cost, margin guidance, market conditions and currency movements; managing
-  the portfolio day to day with sales, R&D and validation teams.
+- **Pricing and portfolio management** — Commercial decision-making for a
+  connected-device portfolio, managing the portfolio day to day with sales,
+  R&D and validation teams.
 - **Competitive analysis** — Continuously assessing competing offerings on
   customer value, total cost of ownership and market positioning; using the
   findings to refine product positioning and go-to-market priorities.
