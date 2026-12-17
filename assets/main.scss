@@ -1,18 +1,136 @@
 ---
-# Custom styles on top of the minima theme
+# Custom styles on top of the minima theme — Synelia-style redesign (Dec 2026)
 ---
 @import "minima";
 
-:root { --accent: #0e6e6b; --warm: #c97b3d; }
+/* ---------- Synelia-style design system ---------- */
+$violet: #2e2458;
+$violet-mid: #6e5cb0;
+$ink: #17132e;
+$body-grey: #3f3a55;
+$lav-bg: #edeaf5;
+$lav-border: #e3deef;
+$cyan: #82d2e8;
+$teal-link: #2e7d74;
 
-.site-title { font-weight: 700; }
-.post-content h1, .home h1 {
-  font-family: Georgia, "Times New Roman", serif;
+body {
+  background-color: $lav-bg;
+  color: $ink;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+.post-content h1, .home h1, .post-title, .page-heading {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: $ink;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   line-height: 1.12;
 }
+
+a { color: $teal-link; }
+a:hover { color: $violet; }
+
 .post-content blockquote, .home blockquote {
-  border-left: 3px solid var(--warm);
-  color: inherit;
+  border-left: 3px solid $violet-mid;
+  color: $body-grey;
   font-size: 1.05em;
 }
-a { color: var(--accent); }
+
+/* ---------- Header: deep indigo-violet ---------- */
+.site-header {
+  background-color: $violet;
+  border-top: none;
+  border-bottom: none;
+}
+.site-title, .site-title:visited {
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.site-nav .page-link, .site-nav .page-link:visited { color: #ffffff; }
+.site-nav .page-link:hover { color: $cyan; text-decoration: none; }
+.site-nav .menu-icon > svg path { fill: #ffffff; }
+@media screen and (max-width: 600px) {
+  .site-nav { background-color: $violet; border-color: $violet-mid; }
+}
+
+/* ---------- Footer: deep indigo-violet ---------- */
+.site-footer {
+  background-color: $violet;
+  border-top: none;
+  color: #cfc9e6;
+}
+.site-footer a, .site-footer a:visited { color: #ffffff; }
+.site-footer a:hover { color: $cyan; }
+.site-footer .footer-heading { color: #ffffff; }
+.site-footer .contact-list, .site-footer .social-media-list { color: #cfc9e6; }
+.site-footer .svg-icon { fill: #cfc9e6; }
+
+/* ---------- Hero panel (home pages) ---------- */
+.hero-panel {
+  background-color: #0b0b0d;
+  border-radius: 24px;
+  padding: 36px 32px;
+  margin: 8px 0 28px;
+  color: #ffffff;
+}
+.hero-panel .hero-eyebrow {
+  color: $cyan;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+.hero-panel h1 {
+  color: #ffffff;
+  font-size: 2.3em;
+  margin: 0 0 16px;
+}
+.hero-panel h1 .hero-accent { color: $cyan; }
+.hero-panel p { color: #cfc9e6; line-height: 1.6; }
+.hero-panel p.hero-role { color: #ffffff; }
+.hero-panel img.hero-photo {
+  border-radius: 16px;
+  float: right;
+  margin: 0 0 16px 24px;
+  max-width: 160px;
+  height: auto;
+}
+@media screen and (max-width: 600px) {
+  .hero-panel { padding: 26px 20px; }
+  .hero-panel h1 { font-size: 1.8em; }
+  .hero-panel img.hero-photo { float: none; margin: 0 0 16px; }
+}
+.hero-actions { margin-top: 22px; }
+.btn-primary, .btn-secondary {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.92em;
+  text-decoration: none;
+  margin: 0 8px 8px 0;
+}
+a.btn-primary, a.btn-primary:visited { background: #ffffff; color: $ink; }
+a.btn-primary:hover { background: $cyan; color: $ink; text-decoration: none; }
+a.btn-secondary, a.btn-secondary:visited { background: transparent; color: #ffffff; border: 1px solid #6e639a; }
+a.btn-secondary:hover { border-color: $cyan; color: $cyan; text-decoration: none; }
+.hero-panel a.hero-link, .hero-panel a.hero-link:visited { color: $cyan; font-weight: 700; }
+
+/* ---------- Focus cards (home pages) ---------- */
+.focus-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 8px; }
+@media screen and (max-width: 600px) { .focus-grid { grid-template-columns: 1fr; } }
+.focus-card {
+  background: #ffffff;
+  border: 1px solid $lav-border;
+  border-radius: 20px;
+  padding: 18px 20px;
+}
+.focus-card p { margin: 0; color: $body-grey; line-height: 1.55; }
+.focus-card strong { color: $ink; }
+
+/* ---------- Case-study filter pills ---------- */
+.case-filter { border-color: $violet-mid; color: $violet; }
+.case-filter.is-active { background: $violet; border-color: $violet; color: #ffffff; }

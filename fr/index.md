@@ -5,30 +5,24 @@ permalink: /fr/
 lang: fr
 ---
 
-<div style="display:flex; flex-wrap:wrap; gap:24px; align-items:center;">
-  <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160" style="border-radius: 8px;">
-  <div style="flex:1; min-width:260px;">
-
-<h1>Je transforme les arbitrages des équipements connectés en produits durables.</h1>
-
-  </div>
+<div class="hero-panel">
+  <img class="hero-photo" src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160">
+  <p class="hero-eyebrow">Chef de produit · Équipements connectés et IoT</p>
+  <h1>Je transforme les arbitrages des équipements connectés en <span class="hero-accent">produits durables.</span></h1>
+  <p>Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
+  nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
+  un prix et un plan de cycle de vie qui restent pertinents des années après
+  l'installation.</p>
+  <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> — cycle de vie, tarification et
+  mise sur le marché internationale.</p>
+  <p>Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·
+  Interopérabilité OMSv4 · Sécurité produit et conformité européenne</p>
+  <p class="hero-actions">
+    <a class="btn-primary" href="{{ "/fr/case-studies/" | relative_url }}">Voir les études de cas ↗</a>
+    <a class="btn-secondary" href="{{ "/fr/about/" | relative_url }}">À propos et contact</a>
+    <a class="hero-link" href="{{ "/fr/how-i-work/" | relative_url }}">Ma méthode →</a>
+  </p>
 </div>
-
-
-Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
-nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
-un prix et un plan de cycle de vie qui restent pertinents des années après
-l'installation.
-
-**Chef de produit · Équipements connectés et IoT** — cycle de vie, tarification et
-mise sur le marché internationale.
-
-Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·
-Interopérabilité OMSv4 · Sécurité produit et conformité européenne
-
-**[Voir les études de cas]({{ "/fr/case-studies/" | relative_url }})** ·
-**[Ma méthode]({{ "/fr/how-i-work/" | relative_url }})** ·
-**[À propos et contact]({{ "/fr/about/" | relative_url }})**
 
 ## Pour les recruteurs
 
@@ -50,22 +44,46 @@ vers les fiches techniques officielles.
 
 ## Domaines d'intervention
 
+<div class="focus-grid">
+
+<div class="focus-card" markdown="1">
+
 **Équipements connectés** — Exigences, choix de connectivité, et la discipline de
 protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 
+</div>
+
+<div class="focus-card" markdown="1">
 
 **Tarification et portefeuille** — Des prix construits à partir des coûts, de
 l'économie des routes de distribution et du positionnement concurrentiel ; des décisions jugées
 sur la marge, pas seulement sur le volume.
 
+</div>
+
+<div class="focus-card" markdown="1">
 
 **Cycle de vie et lancement** — Séquencement des lancements par marché, et
 transitions de fin de vie vécues par les clients comme une continuité.
 
+</div>
+
+<div class="focus-card" markdown="1">
 
 **Interopérabilité, sécurité et conformité** — Standards ouverts, cycle de vie
 sécurisé des appareils et préparation réglementaire régionale pour des produits
 connectés devant s'intégrer dans des écosystèmes utilitaires multi-fournisseurs.
+
+</div>
+
+</div>
+
+
+
+
+
+
+
 
 
 ## Étude de cas à la une
