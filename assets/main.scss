@@ -142,3 +142,25 @@ a.btn-secondary:hover { border-color: $cyan; color: $cyan; text-decoration: none
 a { color: #256a62; }
 a:visited { color: #5b4a8a; }
 .site-footer { color: #e6e1f5; }
+
+/* Animated burger menu (mobile) */
+@media screen and (max-width: 600px) {
+  .site-nav .trigger {
+    display: block;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-8px);
+    transition: max-height 0.35s ease, opacity 0.3s ease, transform 0.3s ease, padding 0.3s ease;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .site-nav input:checked ~ .trigger {
+    max-height: 460px;
+    opacity: 1;
+    transform: translateY(0);
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  .site-nav .menu-icon > svg path { fill: #ffffff; }
+}
