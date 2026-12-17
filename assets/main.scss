@@ -164,3 +164,26 @@ a:visited { color: #5b4a8a; }
   }
   .site-nav .menu-icon > svg path { fill: #ffffff; }
 }
+
+/* Burger menu animation fix: match minima specificity so the transition actually runs */
+@media screen and (max-width: 600px) {
+  .site-nav input ~ .trigger {
+    display: block;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-8px);
+    transition: max-height 0.35s ease, opacity 0.3s ease, transform 0.3s ease, padding 0.3s ease;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .site-nav input:checked ~ .trigger {
+    max-height: 460px;
+    opacity: 1;
+    transform: translateY(0);
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  .site-nav .trigger:has(#lang-menu:not([hidden])) { max-height: 720px; }
+  #lang-menu { position: static !important; margin-top: 6px; }
+}
