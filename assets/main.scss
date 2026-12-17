@@ -134,3 +134,11 @@ a.btn-secondary:hover { border-color: $cyan; color: $cyan; text-decoration: none
 /* ---------- Case-study filter pills ---------- */
 .case-filter { border-color: $violet-mid; color: $violet; }
 .case-filter.is-active { background: $violet; border-color: $violet; color: #ffffff; }
+
+/* Synelia QA fixes 2026-12-17 */
+.site-header { color: #ffffff; }
+.site-header .wrapper, .site-footer .wrapper { max-width: 1100px; }
+#lang-button { border-color: rgba(255,255,255,.55) !important; color: #fff !important; }
+a { color: #256a62; }
+a:visited { color: #5b4a8a; }
+.site-footer { color: #e6e1f5; }
