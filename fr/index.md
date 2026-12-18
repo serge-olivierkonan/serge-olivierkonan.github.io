@@ -26,8 +26,7 @@ lang: fr
 
 ## Pour les recruteurs
 
-**Postes visés :** Chef de produit — Équipements connectés et IoT, matériel
-et plateformes B2B. **Basé à :** Budapest, Hongrie. **Langues :** français
+**Postes visés :** Chef de produit / Chef de projet / Analyste d'entreprise. **Basé à :** Budapest, Hongrie. **Langues :** français
 (langue maternelle), anglais (professionnel). **Autorisation de travail :**
 titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou
 aide à la relocalisation requis pour les postes hors UE. **Références :**

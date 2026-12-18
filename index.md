@@ -23,8 +23,7 @@ title: Home
 
 ## For recruiters
 
-**Target roles:** Product Manager — Connected devices & IoT, B2B hardware and
-platforms. **Based in:** Budapest, Hungary. **Languages:** French (native),
+**Target roles:** Product Manager / Project Manager / Business Analyst. **Based in:** Budapest, Hungary. **Languages:** French (native),
 English (professional). **Work authorisation:** EU Blue Card holder in
 Hungary; employer sponsorship or relocation support required for roles
 outside the EU. **References:** full references available on request.
