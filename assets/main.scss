@@ -51,6 +51,9 @@ a:hover { color: $violet; }
 .site-nav .page-link, .site-nav .page-link:visited { color: #ffffff; }
 .site-nav .page-link:hover { color: $cyan; text-decoration: none; }
 .site-nav .menu-icon > svg path { fill: #ffffff; }
+.site-nav .menu-icon > svg.icon-close { display: none; }
+.site-nav .nav-trigger:checked ~ label .menu-icon > svg.icon-burger { display: none; }
+.site-nav .nav-trigger:checked ~ label .menu-icon > svg.icon-close { display: block; }
 @media screen and (max-width: 600px) {
   .site-nav { background-color: $violet; border-color: $violet-mid; }
 }

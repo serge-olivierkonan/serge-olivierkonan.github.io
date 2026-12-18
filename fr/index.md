@@ -7,7 +7,7 @@ lang: fr
 
 <div class="hero-panel">
   <img class="hero-photo" src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160">
-  <p class="hero-eyebrow">Chef de produit · Équipements connectés et IoT</p>
+  <p class="hero-eyebrow">Chef de produit</p>
   <h1>Je transforme les arbitrages des équipements connectés en <span class="hero-accent">produits durables.</span></h1>
   <p>Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
   nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,

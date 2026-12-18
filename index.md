@@ -5,7 +5,7 @@ title: Home
 
 <div class="hero-panel">
   <img class="hero-photo" src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="160">
-  <p class="hero-eyebrow">Product Manager · Connected Devices &amp; IoT</p>
+  <p class="hero-eyebrow">Product Manager</p>
   <h1>I turn connected-device trade-offs into <span class="hero-accent">products that last.</span></h1>
   <p>Battery life versus data. Cost versus reliability. One platform versus many
   markets. My work is aligning those tensions into a product, a price, and a
