@@ -87,7 +87,7 @@ a:hover { color: $violet; }
   .site-nav .page-link:visited { color: #241d4d; }
   .site-nav .page-link:hover { background-color: #edeaf5; color: $violet; }
   .site-nav .page-link + .page-link { border-top: 1px solid #efeaf8; }
-  .site-nav .lang-picker { display: block; margin: 8px 4px 4px !important; color: #241d4d; }
+  .site-nav .lang-link { border-top: 1px solid #efeaf8; }
 }
 
 /* ---------- Footer: deep indigo-violet ---------- */
