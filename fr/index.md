@@ -26,11 +26,11 @@ lang: fr
 
 ## Pour les recruteurs
 
-**Postes visés :** Chef de produit / Chef de projet / Analyste d'entreprise. **Basé à :** Budapest, Hongrie. **Langues :** français
-(langue maternelle), anglais (professionnel). **Autorisation de travail :**
-titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou
-aide à la relocalisation requis pour les postes hors UE. **Références :**
-références complètes disponibles sur demande.
+**Postes visés :** Chef de produit / Chef de projet / Analyste d'entreprise.<br>
+**Basé à :** Budapest, Hongrie.<br>
+**Langues :** français (langue maternelle), anglais (professionnel).<br>
+**Autorisation de travail :** titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou aide à la relocalisation requis pour les postes hors UE.<br>
+**Références :** références complètes disponibles sur demande.
 
 
 ## Produits que je gère

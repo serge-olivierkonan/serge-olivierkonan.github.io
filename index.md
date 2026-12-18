@@ -23,10 +23,11 @@ title: Home
 
 ## For recruiters
 
-**Target roles:** Product Manager / Project Manager / Business Analyst. **Based in:** Budapest, Hungary. **Languages:** French (native),
-English (professional). **Work authorisation:** EU Blue Card holder in
-Hungary; employer sponsorship or relocation support required for roles
-outside the EU. **References:** full references available on request.
+**Target roles:** Product Manager / Project Manager / Business Analyst.<br>
+**Based in:** Budapest, Hungary.<br>
+**Languages:** French (native), English (professional).<br>
+**Work authorisation:** EU Blue Card holder in Hungary; employer sponsorship or relocation support required for roles outside the EU.<br>
+**References:** full references available on request.
 
 
 ## Products I manage
