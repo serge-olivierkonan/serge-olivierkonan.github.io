@@ -66,4 +66,15 @@
       });
     })();
   </script>
+  <script>
+    (function () {
+      var trigger = document.getElementById('nav-trigger');
+      if (!trigger) return;
+      document.addEventListener('click', function (e) {
+        if (trigger.checked && !(e.target.closest && e.target.closest('.site-nav'))) {
+          trigger.checked = false;
+        }
+      });
+    })();
+  </script>
 </header>
