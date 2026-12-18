@@ -3,6 +3,7 @@ layout: page
 title: Ma méthode
 permalink: /fr/how-i-work/
 lang: fr
+description: "Ma méthode de chef de produit : découverte continue, arbitrages explicites, tarification et gestion du cycle de vie des équipements connectés."
 ---
 
 Six habitudes qui guident chacune de mes décisions produit.

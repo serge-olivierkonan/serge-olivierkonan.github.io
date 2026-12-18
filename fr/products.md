@@ -3,6 +3,7 @@ layout: page
 title: Produits
 permalink: /fr/products/
 lang: fr
+description: "Les équipements connectés que je gère, avec les liens vers les fiches techniques officielles : comptage intelligent, interopérabilité et sécurité produit."
 ---
 
 Dans mon poste actuel, je gère un portefeuille de modules de communication

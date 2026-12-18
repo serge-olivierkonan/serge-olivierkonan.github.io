@@ -3,6 +3,7 @@ layout: page
 title: Accueil
 permalink: /fr/
 lang: fr
+description: "Chef de produit pour les équipements connectés et l'IoT : cycle de vie, tarification et mise sur le marché internationale. Études de cas illustratives et fondées sur des sources publiques. Français langue maternelle, anglais professionnel."
 ---
 
 <div class="hero-panel">
@@ -92,4 +93,9 @@ connectés devant s'intégrer dans des écosystèmes utilitaires multi-fournisse
 *Exercice illustratif.* Un module fictif de comptage d'eau préparé aux exigences
 européennes de sécurité produit et à l'interopérabilité OMS sur LoRaWAN, sans
 épuiser son budget d'autonomie.
+
+> **Pourquoi des exercices illustratifs ?** Mes projets professionnels sont
+> couverts par la confidentialité ; ce portfolio s'appuie donc sur des
+> exercices fictifs et des sources publiques pour montrer ma méthode. Je serai
+> ravi d'échanger sur mon expérience et mon approche en entretien.
 

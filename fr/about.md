@@ -3,6 +3,7 @@ layout: page
 title: À propos et contact
 permalink: /fr/about/
 lang: fr
+description: "À propos de Serge-Olivier Konan, chef de produit équipements connectés et IoT basé à Budapest. Français langue maternelle, anglais professionnel."
 ---
 
 <img src="{{ "/assets/images/serge-olivier-konan.jpg" | relative_url }}" alt="Serge-Olivier Konan" width="220" style="border-radius: 8px;">

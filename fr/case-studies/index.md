@@ -3,6 +3,7 @@ layout: page
 title: Études de cas
 permalink: /fr/case-studies/
 lang: fr
+description: "Études de cas illustratives et analyses fondées sur des sources publiques : tarification, sécurité produit, interopérabilité et fin de vie d'équipements connectés."
 ---
 
 Mon travail de projet est couvert par un accord de confidentialité : ces
