@@ -51,6 +51,17 @@ a:hover { color: $violet; }
 .site-nav .page-link, .site-nav .page-link:visited { color: #ffffff; }
 .site-nav .page-link:hover { color: $cyan; text-decoration: none; }
 .site-nav .page-link.is-active { color: #ffffff; font-weight: 700; border-bottom: 3px solid $cyan; padding-bottom: 3px; }
+.lang-rows { display: none; }
+.lang-dropdown { position: relative; display: inline-block; margin-left: 10px; vertical-align: middle; }
+.lang-button { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.35); color: #ffffff; border-radius: 999px; padding: 6px 12px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; }
+.lang-button:hover { border-color: $cyan; color: $cyan; }
+.lang-caret { font-size: 10px; }
+.lang-menu { display: none; position: absolute; right: 0; top: calc(100% + 8px); background: #ffffff; border: 1px solid #e3ddf2; border-radius: 12px; box-shadow: 0 10px 28px rgba(20,12,60,.22); padding: 6px; width: 190px; z-index: 30; }
+.lang-dropdown.open .lang-menu { display: block; }
+.lang-option { display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 8px; color: #241d4d; font-size: 15px; text-decoration: none; }
+.lang-option:hover { background-color: #edeaf5; text-decoration: none; }
+.lang-option[aria-current="true"] { background-color: #edeaf5; font-weight: 700; }
+.lang-check { margin-left: auto; color: $violet; }
 .site-nav .menu-icon > svg path { fill: #ffffff; }
 @media screen and (max-width: 600px) {
   .site-nav { background-color: transparent; border: none; }
@@ -88,6 +99,8 @@ a:hover { color: $violet; }
   .site-nav .page-link:visited { color: #241d4d; }
   .site-nav .page-link:hover { background-color: #edeaf5; color: $violet; }
   .site-nav .page-link.is-active { background-color: #edeaf5; color: $violet; border-bottom: none; padding-bottom: 11px; }
+  .lang-dropdown { display: none; }
+  .lang-rows { display: contents; }
   .site-nav .page-link + .page-link { border-top: 1px solid #efeaf8; }
   .site-nav .lang-link { border-top: 1px solid #efeaf8; }
 }
