@@ -12,9 +12,8 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
   <h1>Je transforme les arbitrages propres aux équipements connectés en <span class="hero-accent">produits durables.</span></h1>
   <p>Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
   nombreux marchés.</p>
-  <p>Mon travail consiste à aligner ces tensions en un produit et un prix,
-  ainsi qu'un plan de cycle de vie qui restent pertinents des années après
-  l'installation.</p>
+  <p>Mon travail consiste à aligner ces tensions en un produit, un prix et un
+  plan de cycle de vie qui restent pertinents des années après l'installation.</p>
   <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> : cycle de vie, tarification et
   mise sur le marché internationale.</p>
   <p>Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·

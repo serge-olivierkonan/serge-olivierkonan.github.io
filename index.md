@@ -8,8 +8,8 @@ title: Home
   <p class="hero-eyebrow">Product Manager</p>
   <h1>I turn connected-device trade-offs into <span class="hero-accent">products that last.</span></h1>
   <p>Battery life versus data. Cost versus reliability. One platform versus many
-  markets. My work is aligning those tensions into a product and a price, together with a
-  lifecycle plan that still make sense years after installation.</p>
+  markets. My work is aligning those tensions into a product, a price and a lifecycle plan
+  that still make sense years after installation.</p>
   <p class="hero-role"><strong>Product Manager · Connected devices &amp; IoT</strong>: lifecycle and pricing, together with
   international go-to-market.</p>
   <p>Smart metering and utilities · LoRaWAN, Sigfox, wM-Bus and WiZE ·
@@ -45,7 +45,7 @@ official datasheets.
 <div class="focus-card" markdown="1">
 
 **Connected devices**: Requirements, connectivity choices, and the discipline
-to protect battery life and reliability, together with unit cost, at the same time.
+to protect battery life, reliability and unit cost at the same time.
 
 </div>
 
