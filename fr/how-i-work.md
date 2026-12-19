@@ -33,7 +33,7 @@ vie, la marge et la complexité ?*
 
 Le prix se construit à partir du coût total et de l'économie des canaux de distribution,
 puis se teste face au positionnement concurrentiel et à la disposition à
-payer — marché par marché. La question n'est jamais seulement « quelle marge
+payer, marché par marché. La question n'est jamais seulement « quelle marge
 voulons-nous ? », mais « quel prix gagne ici, face à cette alternative, tout
 en laissant un portefeuille qui vaut la peine d'être géré ? »
 
@@ -48,15 +48,17 @@ Une bonne fin de vie est vécue par le client comme une continuité.
 
 Lettres produit, guides d'installation et supports de formation ne sont pas
 de la paperasse après coup ; c'est ainsi que le produit réussit sur le
-terrain. Je les écris avec le même soin que les exigences — en français ou en
+terrain.
+
+Je les écris avec le même soin que les exigences, en français ou en
 anglais, pour le public qui doit réellement agir à partir d'eux.
 
 ## 6. Concevoir pour l'interopérabilité, la sécurité et la conformité
 
 Un module connecté réussit lorsqu'il peut être intégré, sécurisé et
 commercialisé sur différents marchés pendant une longue durée de vie sur le
-terrain. Je traite les standards ouverts, la sécurité produit et les exigences
-réglementaires régionales comme des exigences produit dès le départ, et non
+terrain. Je traite les standards ouverts et la sécurité produit, ainsi que les
+exigences réglementaires régionales, comme des exigences produit dès le départ, et non
 comme des contrôles de fin de parcours : interopérabilité avec des écosystèmes
 multi-fournisseurs, gestion sécurisée des clés et des vulnérabilités,
 documentation technique, et support du cycle de vie adapté à la durée réelle
@@ -70,7 +72,7 @@ exercices fictifs et des sources publiques.
 
 ## Expérience en bref
 
-### Chef de produit — produits de comptage intelligent et modules de communication
+### Chef de produit : produits de comptage intelligent et modules de communication
 
 - Pilotage du cycle de vie complet des produits, des feuilles de route et de
   la stratégie, des exigences et du développement jusqu'à la fin de vie
@@ -83,13 +85,13 @@ exercices fictifs et des sources publiques.
 - Coordination des exigences d'interopérabilité, de sécurité produit et de
   conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
   préparation au Cyber Resilience Act
-- Construction et évaluation de business cases pendant et après l'exécution
-  des projets, avec rapports et revues de performance réguliers
+- Je construis et j'évalue les business cases pendant et après l'exécution
+  des projets, avec des rapports et des revues de performance réguliers.
 
-### Spécialiste support technique (L3) — comptage connecté et logiciels pour les opérateurs de réseaux
+### Spécialiste support technique (L3) : comptage connecté et logiciels pour les opérateurs de réseaux
 
-- Diagnostic et résolution de problèmes complexes de matériel, logiciel, bases
-  de données et réseaux sur des déploiements mondiaux
+- Je diagnostique et je résous des problèmes complexes de matériel, logiciel,
+  bases de données et réseaux sur des déploiements mondiaux.
 - Installation, maintenance et administration de systèmes, applications et
   infrastructures, y compris bases SQL et environnements Windows/Azure
 - Investigation des problèmes produit et processus, développement de solutions

@@ -21,15 +21,17 @@ parcours, j'ai travaillé dans l'exploitation de réseaux télécoms (NOC), la
 sécurité publique, la sûreté aéroportuaire, les services financiers et les
 solutions de ville intelligente — des années à observer comment les systèmes
 se comportent sur le terrain, ce qui pose difficulté aux installateurs et aux
-exploitants, et ce que les clients demandent réellement. Cet ancrage façonne
+exploitants, et ce que les clients demandent réellement.
+
+Cet ancrage façonne
 ma façon de gérer les produits aujourd'hui : des exigences écrites pour le
-parc installé réel, des plans de cycle de vie qui respectent les obligations
-d'assistance, et une communication traitée comme une partie du produit.
+parc installé réel et des plans de cycle de vie qui respectent les obligations
+d'assistance, ainsi qu'une communication traitée comme une partie du produit.
 
 Aujourd'hui, je me concentre sur les portefeuilles d'équipements connectés et
 d'IoT — stratégie produit, tarification, mise sur le marché internationale et
 gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
-la zone EMEA, de l'Europe du Sud-Est et de l'APAC — en travaillant en
+la zone EMEA, de l'Europe du Sud-Est et de l'APAC, en travaillant en
 transversal avec les équipes d'ingénierie, de fabrication, de chaîne
 d'approvisionnement, de vente et de support.
 
@@ -53,9 +55,9 @@ d'offres · accompagnement des partenaires de distribution · lettres produit et
 
 ## Certifications et formation
 
-- Certification en gestion de produit — Pendo
-- Certification en intelligence artificielle pour la gestion de produit — Google Cloud × Pendo
-- ITIL v3 Foundation certifié — AXELOS
+- Certification en gestion de produit (Pendo)
+- Certification en intelligence artificielle pour la gestion de produit (Google Cloud × Pendo)
+- ITIL v3 Foundation certifié (AXELOS)
 - Microsoft Certified Solutions Associate (MCSA)
 - Formation en Technologies de l’Information et en Informatique Industrielle
 
@@ -69,8 +71,8 @@ d'offres · accompagnement des partenaires de distribution · lettres produit et
 
 ## Langues
 
-- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **Français** — langue maternelle
-- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **Anglais** — professionnel
+- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **Français** : langue maternelle
+- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **Anglais** : professionnel
 
 ## Contact
 

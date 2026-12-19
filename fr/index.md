@@ -11,10 +11,11 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
   <p class="hero-eyebrow">Chef de produit</p>
   <h1>Je transforme les arbitrages propres aux équipements connectés en <span class="hero-accent">produits durables.</span></h1>
   <p>Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
-  nombreux marchés. Mon travail consiste à aligner ces tensions en un produit,
-  un prix et un plan de cycle de vie qui restent pertinents des années après
+  nombreux marchés.</p>
+  <p>Mon travail consiste à aligner ces tensions en un produit et un prix,
+  ainsi qu'un plan de cycle de vie qui restent pertinents des années après
   l'installation.</p>
-  <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> — cycle de vie, tarification et
+  <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> : cycle de vie, tarification et
   mise sur le marché internationale.</p>
   <p>Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·
   Interopérabilité OMSv4 · Sécurité produit et conformité européenne</p>
@@ -36,10 +37,10 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
 
 ## Produits que je gère
 
-Du matériel réel, géré de bout en bout — de la validation au lancement, en
+Du matériel réel, géré de bout en bout : de la validation au lancement, en
 passant par les transitions de fin de vie et les marchés internationaux.
 
-**[Voir les produits]({{ "/fr/products/" | relative_url }})** — avec les liens
+**[Voir les produits]({{ "/fr/products/" | relative_url }})**, avec les liens
 vers les fiches techniques officielles.
 
 ## Domaines d'intervention
@@ -48,7 +49,7 @@ vers les fiches techniques officielles.
 
 <div class="focus-card" markdown="1">
 
-**Équipements connectés** — Exigences, choix de connectivité, et la discipline de
+**Équipements connectés** : Exigences, choix de connectivité, et la discipline de
 protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 
 </div>
@@ -63,7 +64,7 @@ sur la marge, pas seulement sur le volume.
 
 <div class="focus-card" markdown="1">
 
-**Cycle de vie et lancement** — Séquencement des lancements par marché, et
+**Cycle de vie et lancement** : Séquencement des lancements par marché, et
 transitions de fin de vie vécues par les clients comme une continuité.
 
 </div>

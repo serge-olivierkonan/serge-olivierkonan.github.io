@@ -28,8 +28,9 @@ Le module de communication de génération actuelle du portefeuille, qui
 succède au Cyble G3. J'ai participé à son cycle de développement produit,
 de la validation au lancement et à la mise sur le marché, en travaillant
 avec la R&D, la fabrication, la supply chain, les ventes et le support.
+
 C'est un produit résidentiel à fort volume, où les décisions de coût
-unitaire, d'autonomie et de fabricabilité se prennent à l'échelle de la
+unitaire et d'autonomie, ainsi que de fabricabilité, se prennent à l'échelle de la
 production. Sa conception radio agile prend en charge la relève mobile
 et la collecte en réseau fixe, avec configuration locale NFC, construction
 étanche IP68 et batterie longue durée pour les environnements de comptage
@@ -71,8 +72,8 @@ Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
 cycle de vie, y compris la planification de continuité à long terme pour
 un parc installé important aux longues durées de vie sur le terrain. Il prend en charge la collecte longue portée en réseau fixe et
-des fonctions de comptage intelligent telles que les alarmes, la supervision
-des débits et les profils de charge, avec communication sécurisée et
+des fonctions de comptage intelligent telles que les alarmes et la supervision
+des débits, ainsi que les profils de charge, avec communication sécurisée et
 construction étanche IP68 pour les environnements inondés.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/zh/products/cyble-lrfv2)
@@ -99,23 +100,23 @@ approche en entretien.*
   ventes et du support sur les arbitrages qui définissent un équipement connecté :
   autonomie, connectivité, cadence des données et coût unitaire ; préparation
   des lettres produit, guides d'installation et supports de lancement.
-- **Transition de fin de vie** — Gestion de l'arrêt d'un module historique et
+- **Transition de fin de vie** : Gestion de l'arrêt d'un module historique et
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
   et l'obsolescence tout en assurant la continuité d'approvisionnement des
   clients.
-- **Obsolescence de composants** — Construction continue de business cases et de feuilles
+- **Obsolescence de composants** : Construction continue de business cases et de feuilles
   de route transverses pour remplacer des modules confrontés à la fin de vie
   de composants critiques, en sécurisant la continuité des livraisons.
 - **Cycle de vie sécurisé des équipements** — Identité sécurisée des
   équipements et gestion des clés, dans le cadre des travaux de sécurité
   produit et d'interopérabilité pour une infrastructure de comptage
   multi-fournisseurs.
-- **Interopérabilité et standards ouverts** — Pilotage d'initiatives
+- **Interopérabilité et standards ouverts** : Pilotage d'initiatives
   d'interopérabilité LoRaWAN et OMSv4 pour le comptage connecté, en alignant
   les exigences radio, modèle de données, sécurité et gestion des clés pour
   une intégration dans des écosystèmes multi-fournisseurs, en réseau fixe
   comme en relève mobile.
-- **Sécurité produit et conformité réglementaire européenne** — Pilotage
+- **Sécurité produit et conformité réglementaire européenne** : Pilotage
   transverse de la préparation aux exigences RED en matière de cybersécurité
   et au Cyber Resilience Act pour des modules de communication connectés, en
   alignant sécurité produit, documentation technique, gestion des
@@ -126,23 +127,23 @@ approche en entretien.*
   spectre radio, CEM, sécurité produit, cybersécurité, substances, batteries
   et obligations de fin de vie.
 - **Décommissionnement et recyclage des équipements IoT** : Préparation du retrait sécurisé des équipements connectés : suppression des données et des clés, gestion des batteries, récupération des matériaux, filières DEEE/recyclage et communication client, pour une fin de vie qui protège les utilisateurs, les partenaires et l’environnement.
-- **Migration AMI/AMR** — Coordination des parcours de migration entre relève
+- **Migration AMI/AMR** : Coordination des parcours de migration entre relève
   mobile et collecte en réseau fixe, en équilibrant couverture, cadence des
   données, autonomie, continuité du parc installé et modèles d'exploitation
   des distributeurs.
-- **Cas d'usage données et alarmes** — Définition des exigences de données et
+- **Cas d'usage données et alarmes** : Définition des exigences de données et
   d'alarmes au-delà de la facturation, notamment profils de consommation,
   supervision des débits, reflux, fuites et événements de fraude, afin
   d'agir plus tôt sur les conditions terrain.
 - **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
-- **Prévisions, qualité et maintien en condition** — Alignement des prévisions
+- **Prévisions, qualité et maintien en condition** : Alignement des prévisions
   de demande, de la continuité d'approvisionnement, du risque lié aux
   stocks, des retours qualité terrain et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
-- **Tarification et gestion de portefeuille** — Décisions commerciales pour
+- **Tarification et gestion de portefeuille** : Décisions commerciales pour
   un portefeuille d'équipements connectés ; gestion quotidienne du
   portefeuille avec les équipes ventes, R&D et validation.
-- **Analyse concurrentielle** — Évaluation continue des offres concurrentes
+- **Analyse concurrentielle** : Évaluation continue des offres concurrentes
   sur la valeur client, le coût total de possession et le positionnement
   marché ; utilisation des résultats pour affiner le positionnement produit
   et les priorités de mise sur le marché.
