@@ -134,7 +134,24 @@ manufacturer's website and published datasheets. Product images © Itron.*
 <script>
   document.querySelectorAll('.product-gallery').forEach(function (g) {
     var track = g.querySelector('.gallery-track');
-    g.querySelector('.prev').addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
-    g.querySelector('.next').addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+    var imgs = track.querySelectorAll('img');
+    var idx = 0, timer = null;
+    function go(i) {
+      idx = Math.max(0, Math.min(i, imgs.length - 1));
+      track.scrollTo({ left: imgs[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+    }
+    g.querySelector('.prev').addEventListener('click', function () { go(idx - 1); });
+    g.querySelector('.next').addEventListener('click', function () { go(idx + 1); });
+    track.addEventListener('scroll', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var best = 0, bestDist = Infinity;
+        imgs.forEach(function (im, i) {
+          var d = Math.abs((im.offsetLeft - track.offsetLeft) - track.scrollLeft);
+          if (d < bestDist) { bestDist = d; best = i; }
+        });
+        idx = best;
+      }, 120);
+    });
   });
 </script>
