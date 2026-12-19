@@ -31,7 +31,7 @@ vie, la marge et la complexité ?*
 
 ## 3. Traiter la tarification comme une décision produit
 
-Le prix se construit à partir du coût total et de l'économie des routes de distribution,
+Le prix se construit à partir du coût total et de l'économie des canaux de distribution,
 puis se teste face au positionnement concurrentiel et à la disposition à
 payer — marché par marché. La question n'est jamais seulement « quelle marge
 voulons-nous ? », mais « quel prix gagne ici, face à cette alternative, tout
@@ -40,7 +40,7 @@ en laissant un portefeuille qui vaut la peine d'être géré ? »
 ## 4. Gérer tout le cycle de vie
 
 Le lancement est le milieu de l'histoire. Je planifie ensemble l'introduction
-et le retrait : préparation du successeur, exposition financière du stock,
+et le retrait : préparation du successeur, risque lié aux stocks,
 communication client et obligations d'assistance envers le parc installé.
 Une bonne fin de vie est vécue par le client comme une continuité.
 
@@ -86,7 +86,7 @@ exercices fictifs et des sources publiques.
 - Construction et évaluation de business cases pendant et après l'exécution
   des projets, avec rapports et revues de performance réguliers
 
-### Spécialiste support technique (L3) — comptage connecté et logiciels utilitaires
+### Spécialiste support technique (L3) — comptage connecté et logiciels pour les opérateurs de réseaux
 
 - Diagnostic et résolution de problèmes complexes de matériel, logiciel, bases
   de données et réseaux sur des déploiements mondiaux

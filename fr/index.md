@@ -56,7 +56,7 @@ protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 <div class="focus-card" markdown="1">
 
 **Tarification et portefeuille** — Des prix construits à partir des coûts, de
-l'économie des routes de distribution et du positionnement concurrentiel ; des décisions jugées
+l'économie des canaux de distribution et du positionnement concurrentiel ; des décisions jugées
 sur la marge, pas seulement sur le volume.
 
 </div>
@@ -72,7 +72,7 @@ transitions de fin de vie vécues par les clients comme une continuité.
 
 **Interopérabilité, sécurité et conformité** — Standards ouverts, cycle de vie
 sécurisé des appareils et préparation réglementaire régionale pour des produits
-connectés devant s'intégrer dans des écosystèmes utilitaires multi-fournisseurs.
+connectés devant s'intégrer dans des écosystèmes multi-fournisseurs des opérateurs de réseaux.
 
 </div>
 

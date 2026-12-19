@@ -93,7 +93,7 @@ l'ordre, aux questions suivantes :
 | Glissement de la qualification ou de la certification | Stock de transition dimensionné avec marge ; parcours de test parallèles ; revues de jalons hebdomadaires |
 | Pic de demande pendant la fenêtre de transition | Règles d'allocation convenues à l'avance avec les Ventes ; quantité du dernier achat revue à la date limite de commande, pas avant |
 | Livraison finale du fournisseur incomplète ou en retard | Allocation confirmée par écrit ; livraisons fractionnées ; stock de sécurité détenu séparément du stock de production |
-| Achats de panique ou perte de confiance des routes de distribution | Communication proactive : le plan de continuité d'abord, les dates ensuite, aucune surprise |
+| Achats de panique ou perte de confiance des canaux de distribution | Communication proactive : le plan de continuité d'abord, les dates ensuite, aucune surprise |
 
 ## Rythme d'exécution
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Guide de migration de fin de vie"
-description: "Un scénario fictif et un guide réutilisable pour retirer un appareil connecté pendant la montée en puissance de son successeur — planification de l'introduction et du retrait progressifs, exposition financière du stock et communication clients."
+description: "Un scénario fictif et un guide réutilisable pour retirer un appareil connecté pendant la montée en puissance de son successeur — planification de l'introduction et du retrait progressifs, risque lié aux stocks et communication clients."
 permalink: /fr/case-studies/end-of-life-migration-playbook/
 lang: fr
 ---
@@ -14,7 +14,7 @@ lang: fr
 > [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
 
 
-> **En bref** — **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, l'exposition du stock, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
+> **En bref** — **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
 
 **Scénario :** Le capteur fictif de qualité de l'air intérieur
 « AirSense One », présenté dans mon
@@ -26,7 +26,7 @@ question est de savoir comment retirer la première génération sans abandonner
 ni les clients, ni les installateurs, ni les stocks.
 
 > La fin de vie n'est pas un avis d'arrêt de commercialisation. C'est une
-> migration — des clients, des routes de distribution, des stocks et des obligations de
+> migration — des clients, des canaux de distribution, des stocks et des obligations de
 > support — et les clients doivent la vivre comme une continuité.
 
 ## Pourquoi les fins de vie tournent mal
@@ -64,7 +64,7 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 
 | Phase | Calendrier (relatif) | Actions clés |
 |---|---|---|
-| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer l'exposition financière du stock ; convenir de l'horizon de support pour le parc installé |
+| 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer le risque lié aux stocks ; convenir de l'horizon de support pour le parc installé |
 | 2. Préparer | T-9 | Segmenter les clients et les canaux ; rédiger les communications ; geler les modifications non essentielles du produit en fin de vie |
 | 3. Annoncer | T-6 | Lettre produit aux canaux et aux comptes clés ; parcours de migration et dates ; briefing des installateurs |
 | 4. Migrer | T-6 à T-1 | Montée en puissance du successeur par segment ; fenêtre de dernière commande ; revue hebdomadaire des stocks et des commandes |
@@ -77,12 +77,12 @@ successeur prend du retard, les étapes du retrait sont décalées —
 l'annonce déjà faite reste honnête, car elle promettait un parcours de
 migration, et pas seulement une date.
 
-## Gérer l'exposition financière du stock
+## Gérer le risque lié aux stocks
 
 Le risque d'excédents et d'obsolescence se gère par le calcul, pas par
 l'espoir :
 
-- **Exposition = stock disponible + commandes en cours − (demande prévisionnelle
+- **Risque stocks = stock disponible + commandes en cours − (demande prévisionnelle
   jusqu'à la dernière commande + réserve de pièces de rechange).** La revoir
   chaque semaine pendant la phase de migration, composant par composant.
 - Arrêter d'abord le réapprovisionnement des composants spécifiques à cette
@@ -97,7 +97,7 @@ l'espoir :
 
 Dans le scénario fictif, cette discipline limite les dépréciations à une
 petite réserve pré-approuvée, plutôt qu'à une mauvaise surprise en fin de
-trimestre. Les chiffres sont inventés ; la revue hebdomadaire de l'exposition
+trimestre. Les chiffres sont inventés ; la revue hebdomadaire du risque lié aux stocks
 est l'habitude transférable.
 
 ## Rythme de communication
@@ -116,7 +116,7 @@ est l'habitude transférable.
 ## Indicateurs que je suivrais
 
 Taux de migration par segment · couverture d'approvisionnement du successeur ·
-exposition financière du stock par composant · adoption de la dernière commande ·
+risque lié aux stocks par composant · adoption de la dernière commande ·
 tickets de support émanant du parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
 généralement de la communication ou de la préparation du successeur — rarement

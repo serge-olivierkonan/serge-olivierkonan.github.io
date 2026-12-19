@@ -12,7 +12,7 @@ lang: fr
 > d'aucun employeur.
 
 
-> **En bref** — **Problème :** lancer un équipement domestique sur batterie qui doit fonctionner des années, satisfaire deux routes de distribution et protéger la marge. **Mon rôle :** chef de produit du lancement. **Décisions clés :** arbitrer exigences, connectivité et autonomie, tarification et séquencement du lancement. **Pertinent pour :** produits connectés pour la maison et mise sur le marché.
+> **En bref** — **Problème :** lancer un équipement domestique sur batterie qui doit fonctionner des années, satisfaire deux canaux de distribution et protéger la marge. **Mon rôle :** chef de produit du lancement. **Décisions clés :** arbitrer exigences, connectivité et autonomie, tarification et séquencement du lancement. **Pertinent pour :** produits connectés pour la maison et mise sur le marché.
 
 **Scénario :** un fabricant fictif lance « AirSense One », un capteur de
 qualité de l'air intérieur et d'humidité fonctionnant sur batterie, destiné
@@ -43,8 +43,8 @@ deux canaux puissent y trouver leur compte.
    couverture Wi-Fi, les écosystèmes de passerelles et les habitudes des
    installateurs diffèrent ; l'appareil doit s'intégrer à l'infrastructure
    existante.
-3. **Deux routes de distribution, une seule architecture tarifaire.** Les marges des
-   installateurs et de la distribution doivent coexister sans conflit entre routes de distribution.
+3. **Deux canaux de distribution, une seule architecture tarifaire.** Les marges des
+   installateurs et de la distribution doivent coexister sans conflit entre canaux de distribution.
 
 ## Approche des exigences
 
@@ -72,7 +72,7 @@ ultérieure.
 ## Logique de tarification (chiffres inventés)
 
 Construire le prix à partir du coût total de fabrication, ajouter les marges
-des routes de distribution, puis vérifier la cohérence avec les prix publics d'appareils
+des canaux de distribution, puis vérifier la cohérence avec les prix publics d'appareils
 grand public comparables. Modéliser trois scénarios — prudent, de base,
 optimiste — avec des volumes inventés, et identifier le volume auquel les
 coûts d'outillage et de certification sont amortis. Tous les chiffres de la

@@ -136,7 +136,7 @@ approche en entretien.*
   d'agir plus tôt sur les conditions terrain.
 - **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
 - **Prévisions, qualité et maintien en condition** — Alignement des prévisions
-  de demande, de la continuité d'approvisionnement, de l'exposition des
+  de demande, de la continuité d'approvisionnement, du risque lié aux
   stocks, des retours qualité terrain et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** — Décisions commerciales pour
