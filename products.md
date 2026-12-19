@@ -16,7 +16,7 @@ datasheets, linked under each product.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Cyble VE4-ITR / Cyble SM4 module">
+    <img class="current" src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Cyble VE4-ITR / Cyble SM4 module">
     <img src="{{ "/assets/images/cyble-sm4-meter.jpg" | relative_url }}" alt="Cyble VE4-ITR / Cyble SM4 module mounted on a water meter">
   </div>
   <button class="gallery-btn next" type="button" aria-label="Next photo">›</button>
@@ -39,7 +39,7 @@ environments.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Cyble G3-ITR radio transmitter">
+    <img class="current" src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Cyble G3-ITR radio transmitter">
     <img src="{{ "/assets/images/cyble-g3-aquadis.jpg" | relative_url }}" alt="Cyble G3-ITR on an Aquadis+ water meter">
     <img src="{{ "/assets/images/cyble-g3-black.jpg" | relative_url }}" alt="Cyble G3-ITR on a black water meter">
   </div>
@@ -58,7 +58,7 @@ continuity for the installed base.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Cyble LRFv2 communication module">
+    <img class="current" src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Cyble LRFv2 communication module">
     <img src="{{ "/assets/images/cyble-lrfv2-meter.jpg" | relative_url }}" alt="Cyble LRFv2 module mounted on a water meter">
   </div>
   <button class="gallery-btn next" type="button" aria-label="Next photo">›</button>
@@ -133,32 +133,23 @@ manufacturer's website and published datasheets. Product images © Itron.*
 
 <script>
   document.querySelectorAll('.product-gallery').forEach(function (g) {
-    var track = g.querySelector('.gallery-track');
-    var imgs = track.querySelectorAll('img');
-    var idx = 0, timer = null;
-    function setH() { track.style.height = imgs[idx].clientHeight + 'px'; }
+    var imgs = g.querySelectorAll('.gallery-track img');
+    var idx = 0, startX = null;
     function go(i) {
+      imgs[idx].classList.remove('current');
       idx = Math.max(0, Math.min(i, imgs.length - 1));
-      track.scrollTo({ left: imgs[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
-      setH();
+      imgs[idx].classList.add('current');
     }
     g.querySelector('.prev').addEventListener('click', function () { go(idx - 1); });
     g.querySelector('.next').addEventListener('click', function () { go(idx + 1); });
-    imgs.forEach(function (im) { im.addEventListener('load', setH); });
-    window.addEventListener('resize', setH);
-    window.addEventListener('load', setH);
-    setH();
-    track.addEventListener('scroll', function () {
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        var best = 0, bestDist = Infinity;
-        imgs.forEach(function (im, i) {
-          var d = Math.abs((im.offsetLeft - track.offsetLeft) - track.scrollLeft);
-          if (d < bestDist) { bestDist = d; best = i; }
-        });
-        idx = best;
-        setH();
-      }, 120);
-    });
+    var track = g.querySelector('.gallery-track');
+    track.addEventListener('touchstart', function (e) { startX = e.changedTouches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      if (dx <= -40) go(idx + 1);
+      else if (dx >= 40) go(idx - 1);
+      startX = null;
+    }, { passive: true });
   });
 </script>

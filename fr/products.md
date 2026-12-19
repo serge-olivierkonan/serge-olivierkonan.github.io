@@ -18,7 +18,7 @@ par le fabricant, liées sous chaque produit.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Module Cyble VE4-ITR / Cyble SM4">
+    <img class="current" src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Module Cyble VE4-ITR / Cyble SM4">
     <img src="{{ "/assets/images/cyble-sm4-meter.jpg" | relative_url }}" alt="Module Cyble VE4-ITR / Cyble SM4 monté sur un compteur d'eau">
   </div>
   <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
@@ -42,7 +42,7 @@ difficiles.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Émetteur radio Cyble G3-ITR">
+    <img class="current" src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Émetteur radio Cyble G3-ITR">
     <img src="{{ "/assets/images/cyble-g3-aquadis.jpg" | relative_url }}" alt="Cyble G3-ITR sur un compteur d'eau Aquadis+">
     <img src="{{ "/assets/images/cyble-g3-black.jpg" | relative_url }}" alt="Cyble G3-ITR sur un compteur d'eau noir">
   </div>
@@ -61,7 +61,7 @@ introduction du successeur et continuité pour le parc installé.
 <div class="product-gallery">
   <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
   <div class="gallery-track">
-    <img src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Module de communication Cyble LRFv2">
+    <img class="current" src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Module de communication Cyble LRFv2">
     <img src="{{ "/assets/images/cyble-lrfv2-meter.jpg" | relative_url }}" alt="Module Cyble LRFv2 monté sur un compteur d'eau">
   </div>
   <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
@@ -149,32 +149,23 @@ approche en entretien.*
 
 <script>
   document.querySelectorAll('.product-gallery').forEach(function (g) {
-    var track = g.querySelector('.gallery-track');
-    var imgs = track.querySelectorAll('img');
-    var idx = 0, timer = null;
-    function setH() { track.style.height = imgs[idx].clientHeight + 'px'; }
+    var imgs = g.querySelectorAll('.gallery-track img');
+    var idx = 0, startX = null;
     function go(i) {
+      imgs[idx].classList.remove('current');
       idx = Math.max(0, Math.min(i, imgs.length - 1));
-      track.scrollTo({ left: imgs[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
-      setH();
+      imgs[idx].classList.add('current');
     }
     g.querySelector('.prev').addEventListener('click', function () { go(idx - 1); });
     g.querySelector('.next').addEventListener('click', function () { go(idx + 1); });
-    imgs.forEach(function (im) { im.addEventListener('load', setH); });
-    window.addEventListener('resize', setH);
-    window.addEventListener('load', setH);
-    setH();
-    track.addEventListener('scroll', function () {
-      clearTimeout(timer);
-      timer = setTimeout(function () {
-        var best = 0, bestDist = Infinity;
-        imgs.forEach(function (im, i) {
-          var d = Math.abs((im.offsetLeft - track.offsetLeft) - track.scrollLeft);
-          if (d < bestDist) { bestDist = d; best = i; }
-        });
-        idx = best;
-        setH();
-      }, 120);
-    });
+    var track = g.querySelector('.gallery-track');
+    track.addEventListener('touchstart', function (e) { startX = e.changedTouches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      if (dx <= -40) go(idx + 1);
+      else if (dx >= 40) go(idx - 1);
+      startX = null;
+    }, { passive: true });
   });
 </script>
