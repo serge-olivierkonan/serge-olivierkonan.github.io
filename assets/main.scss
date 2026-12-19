@@ -50,6 +50,7 @@ a:hover { color: $violet; }
 }
 .site-nav .page-link, .site-nav .page-link:visited { color: #ffffff; }
 .site-nav .page-link:hover { color: $cyan; text-decoration: none; }
+.site-nav .page-link.is-active { color: #ffffff; font-weight: 700; border-bottom: 3px solid $cyan; padding-bottom: 3px; }
 .site-nav .menu-icon > svg path { fill: #ffffff; }
 @media screen and (max-width: 600px) {
   .site-nav { background-color: transparent; border: none; }
@@ -86,6 +87,7 @@ a:hover { color: $violet; }
   }
   .site-nav .page-link:visited { color: #241d4d; }
   .site-nav .page-link:hover { background-color: #edeaf5; color: $violet; }
+  .site-nav .page-link.is-active { background-color: #edeaf5; color: $violet; border-bottom: none; padding-bottom: 11px; }
   .site-nav .page-link + .page-link { border-top: 1px solid #efeaf8; }
   .site-nav .lang-link { border-top: 1px solid #efeaf8; }
 }
