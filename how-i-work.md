@@ -8,7 +8,7 @@ Six habits that shape every product decision I make.
 
 <img src="{{ "/assets/images/continuous-discovery-en.webp" | relative_url }}" alt="Continuous discovery lifecycle loop" style="display:block;width:min(92vw,520px);height:auto;margin:18px auto;">
 
-**Continuous discovery, not a straight line.** Requirements are tested with customers, partners and field data before launch, then revisited through migration, sustaining and end of life. Each phase feeds evidence back into the next decision: what to build, what to price, what to retire, and what to learn next.
+**Continuous discovery, not a straight line.** Requirements are tested with customers, partners and field data before launch, then revisited through migration, sustaining and end of life. Each phase feeds evidence back into the next decision: what to build, what to price, what to retire. And what to learn next.
 
 ## 1. Start from the installed reality
 
@@ -28,7 +28,7 @@ margin, and complexity?*
 ## 3. Treat pricing as a product decision
 
 Price is built from total cost and channel economics, then tested against
-competitive position and willingness to pay — market by market. The question
+competitive position and willingness to pay, market by market. The question
 is never only "what margin do we want?" but "what price wins here, against
 this alternative, and still leaves a portfolio worth running?"
 
@@ -49,9 +49,11 @@ audience that actually has to act on them.
 ## 6. Design for interoperability, security and compliance
 
 A connected module succeeds when it can be integrated, secured and sold across
-markets over a long field life. I treat open standards, product security and
-regional regulatory requirements as product requirements from the start, not as
-checks at the end: interoperability with multi-vendor ecosystems, secure key
+markets over a long field life.
+
+I treat open standards and product security, together with regional regulatory
+requirements, as product requirements from the start, not as checks at the end:
+interoperability with multi-vendor ecosystems, secure key
 and vulnerability management, technical documentation, and lifecycle support
 that matches how long devices remain installed.
 
@@ -63,7 +65,7 @@ exercises and public sources.
 
 ## Experience at a glance
 
-### Product Manager — smart metering products and communication modules
+### Product Manager: smart metering products and communication modules
 
 - Owning end-to-end product lifecycles, roadmaps and business strategy, from
   requirements and development through end-of-life
@@ -74,10 +76,10 @@ exercises and public sources.
 - Coordinating interoperability, product-security and regional compliance
   requirements, including LoRaWAN, OMSv4, RED cybersecurity and Cyber
   Resilience Act readiness
-- Building and evaluating business cases during and after project execution,
-  with regular portfolio reporting and performance reviews
+- I build and evaluate business cases during and after project execution, with
+  regular portfolio reporting and performance reviews.
 
-### Technical Support Specialist (L3) — connected metering and utility software
+### Technical Support Specialist (L3): connected metering and utility software
 
 - Troubleshot and resolved complex hardware, software, database and networking
   problems across global deployments
@@ -87,5 +89,5 @@ exercises and public sources.
   took part in beta-phase product development
 - Prepared briefings, reports and system-efficiency evaluations; created and
   maintained product and training documentation
-- Trained customers in product configuration, troubleshooting and system
-  usage; acted as a technical escalation point
+- Customer training in product configuration, troubleshooting and system usage,
+  and work as a technical escalation point.

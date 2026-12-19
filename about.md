@@ -16,15 +16,16 @@ My path into product management runs through technical support and sustaining
 engineering for connected products, across Côte d'Ivoire, India and Hungary,
 where I'm now based. Along the way I've worked in telecom network operations
 (NOC), public safety, aviation security, financial services and smart city
-solutions — years spent seeing how systems behave in the field, what
-installers and operators struggle with, and what customers actually ask for.
-That grounding shapes how I manage products today: requirements written for
-the real installed base, lifecycle plans that respect support obligations, and
-communication treated as part of the product.
+solutions — years spent seeing how systems behave in the field and what
+installers and operators struggle with, together with what customers actually ask for.
 
-Today I focus on connected devices and IoT portfolios — product strategy,
+That grounding shapes how I manage products today: requirements written for
+the real installed base and lifecycle plans that respect support obligations, together
+with communication treated as part of the product.
+
+Today I focus on connected devices and IoT portfolios: product strategy,
 pricing, international go-to-market and lifecycle management across Africa,
-North America, EMEA, South-East Europe and APAC — working cross-functionally
+North America, EMEA, South-East Europe and APAC, working cross-functionally
 with engineering, manufacturing, supply chain, sales and support teams.
 
 ## Skills and standards
@@ -47,9 +48,9 @@ channel enablement · product letters and training
 
 ## Credentials
 
-- Product Management certification — Pendo
-- AI for Product Management certification — Google Cloud × Pendo
-- ITIL v3 Foundation certified — AXELOS
+- Product Management certification: Pendo
+- AI for Product Management certification (Google Cloud × Pendo)
+- ITIL v3 Foundation certified: AXELOS
 - Microsoft Certified Solutions Associate (MCSA)
 - Background in Information Technology and Industrial Computer Science
 
@@ -63,8 +64,8 @@ channel enablement · product letters and training
 
 ## Languages
 
-- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **French** — native
-- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **English** — professional
+- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **French**: native
+- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **English**: professional
 
 ## Contact
 
