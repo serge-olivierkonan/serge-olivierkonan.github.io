@@ -11,9 +11,9 @@ lang: fr
 > product management. Il ne décrit ni les produits ni les plans d'un employeur.
 
 
-> **En bref** — **Problème :** les équipements sur le terrain tombent en panne en silence et le support n'a aucune vue du parc. **Mon rôle :** chef de produit plateforme. **Décisions clés :** définir personas, cas d'usage, exigences fonctionnelles et non fonctionnelles, indicateurs de succès et déploiement par phases. **Pertinent pour :** plateformes IoT et gestion des équipements.
+> **En bref :** **Problème :** les équipements sur le terrain tombent en panne en silence et le support n'a aucune vue du parc. **Mon rôle :** chef de produit plateforme. **Décisions clés :** définir personas, cas d'usage, exigences fonctionnelles et non fonctionnelles, indicateurs de succès et déploiement par phases. **Pertinent pour :** plateformes IoT et gestion des équipements.
 
-**Produit :** « FleetLink » — une plateforme fictive de gestion des équipements pour
+**Produit :** « FleetLink », une plateforme fictive de gestion des équipements pour
 la famille de capteurs AirSense de mes études de cas précédentes, utilisée par
 les installateurs, les équipes support et les gestionnaires de portefeuille pour
 mettre en service les appareils, surveiller la santé du parc et gérer le firmware et
@@ -79,7 +79,7 @@ s'en aperçoivent.
    des appareils concernés et confirmation de l'état appliqué pour chaque
    appareil.
 5. **Rapports du cycle de vie.** Vision du portefeuille des appareils par
-   génération, firmware, santé de la batterie et horizon de support — la donnée
+   génération, firmware, santé de la batterie et horizon de support, la donnée
    d'entrée de la planification de fin de vie.
 
 ## 5. Exigences fonctionnelles (extrait)
@@ -108,7 +108,7 @@ s'en aperçoivent.
   et révocation des identifiants, rôles au moindre privilège, piste d'audit. La
   revue de sécurité est une condition de lancement, pas un suivi ultérieur.
 - **Fiabilité :** objectif de disponibilité de la plateforme défini avec les
-  opérations ; les services tournés vers les appareils se dégradent en douceur —
+  opérations ; les services tournés vers les appareils se dégradent en douceur :
   les appareils continuent de mesurer et de mettre en mémoire tampon quand la
   plateforme est injoignable.
 - **Échelle :** conçue pour un parc installé d'un ordre de grandeur supérieur
@@ -117,9 +117,10 @@ s'en aperçoivent.
   sites nécessaire aux cas d'usage ci-dessus ; durées de conservation définies
   par type de données ; données client isolées, exportables et supprimables sur
   demande.
-- **Interopérabilité :** API documentées et protocoles standard préférés aux
-  raccourcis propriétaires, afin que les systèmes partenaires puissent
-  s'intégrer sans développement sur mesure.
+
+Côté interopérabilité, les API documentées et les protocoles standard sont
+préférés aux raccourcis propriétaires, afin que les systèmes partenaires
+puissent s'intégrer sans développement sur mesure.
 
 ## 7. Indicateurs de succès
 
@@ -172,8 +173,10 @@ preuves, et non de l'optimisme de la feuille de route initiale.
 
 Un PRD de plateforme est le point de rencontre du product management matériel et
 logiciel : budgets de batterie, comportement radio et réalité des installateurs
-d'un côté ; identité, sécurité, API et données de l'autre. La discipline est la
-même que dans mes cas matériel — des arbitrages explicites, des objectifs
+d'un côté ; identité, sécurité, API et données de l'autre.
+
+La discipline est la même que dans mes cas matériel — des arbitrages
+explicites, des objectifs
 mesurables et un hors-périmètre écrit avant que le périmètre ne l'écrive pour
 vous.
 

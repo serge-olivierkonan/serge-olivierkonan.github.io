@@ -12,7 +12,7 @@ lang: fr
 > d'aucun employeur.
 
 
-> **En bref** — **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer achat de couverture finale, reconception et requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
+> **En bref :** **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer achat de couverture finale, reconception et requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
 
 **Scénario :** le capteur fictif « AirSense Two » de mes études de cas
 précédentes dépend d'un élément de mesure de la qualité de l'air en source
@@ -58,9 +58,9 @@ maîtrisée d'une crise.
 
 ## Recommandation dans le scénario : E, avec C comme objectif de conception
 
-Acheter un stock de transition pour environ trois mois supplémentaires —
-assez pour couvrir la fenêtre de reconception avec une marge de sécurité,
-pas assez pour devenir un problème d'entrepôt — et reconcevoir vers le
+Acheter un stock de transition pour environ trois mois supplémentaires
+(assez pour couvrir la fenêtre de reconception avec une marge de sécurité,
+pas assez pour devenir un problème d'entrepôt) et reconcevoir vers le
 capteur de remplacement, en disposant la carte de sorte qu'une seconde
 source puisse être qualifiée plus tard sans nouvelle reconception. L'option D
 est rejetée : accélérer un successeur sous la contrainte échange un problème
@@ -73,16 +73,16 @@ fondé sur une prévision de demande.
 Un dossier prêt pour la direction tient en quelques pages s'il répond, dans
 l'ordre, aux questions suivantes :
 
-1. **Problème et échéance** — ce qui prend fin, quand, et ce qu'une rupture
+1. **Problème et échéance** : ce qui prend fin, quand, et ce qu'une rupture
    coûterait par mois (chiffres inventés, clairement identifiés comme tels
    dans l'exercice).
-2. **Options comparées** — coût ponctuel, impact sur le coût unitaire,
+2. **Options comparées** : coût ponctuel, impact sur le coût unitaire,
    planning, risque et effet sur les clients pour chaque option du tableau
    ci-dessus.
-3. **Recommandation et plan de transition** — quantités, dates relatives à
+3. **Recommandation et plan de transition** : quantités, dates relatives à
    la date limite de dernière commande et jalons de décision.
 4. **Risques et mesures d'atténuation** — le registre ci-dessous.
-5. **Ce qui doit être décidé, et pour quand** — parce que la date limite de
+5. **Ce qui doit être décidé, et pour quand** : parce que la date limite de
    dernière commande fait de « décider plus tard » une décision par défaut.
 
 ## Registre des risques (extrait)
@@ -100,8 +100,9 @@ l'ordre, aux questions suivantes :
 Revue transversale hebdomadaire (ingénierie, supply chain, opérations,
 ventes, support) autour de trois chiffres : la couverture du stock de
 transition en semaines, l'état des jalons de reconception et la demande
-prévisionnelle. Escalader sur les écarts, pas sur le calendrier. La
-communication client suit la même règle qu'en fin de vie : le plan de
+prévisionnelle. Escalader sur les écarts, pas sur le calendrier.
+
+La communication client suit la même règle qu'en fin de vie : le plan de
 continuité d'abord, pour que le marché entende une solution avant d'entendre
 un problème.
 

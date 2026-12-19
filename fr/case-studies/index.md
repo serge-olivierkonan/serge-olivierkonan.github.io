@@ -62,7 +62,7 @@ européennes de sécurité produit et à la collecte ouverte en réseau fixe, sa
 *Exercice sur sources publiques · ~6 min de lecture · Analyse · Tarification · Concurrence*
 
 IKEA, Xiaomi et Levoit comparés sur leurs
-seules spécifications publiées — normalisation du CADR, économie des filtres,
+seules spécifications publiées : normalisation du CADR, économie des filtres,
 connectivité, et les décisions que l'analyse éclairerait.
 
 </div>

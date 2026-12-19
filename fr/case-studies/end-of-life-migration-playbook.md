@@ -14,7 +14,7 @@ lang: fr
 > [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
 
 
-> **En bref** — **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
+> **En bref :** **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
 
 **Scénario :** Le capteur fictif de qualité de l'air intérieur
 « AirSense One », présenté dans mon
@@ -51,14 +51,15 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
   gagner la confiance.
 - **La préparation du successeur conditionne le calendrier.** Aucune étape du
   retrait n'est figée tant que le successeur ne peut pas réellement absorber
-  la demande — approvisionnement, certification, formation des installateurs
-  et support compris.
+  la demande (approvisionnement, certification, formation des installateurs
+  et support compris).
 - **Segmenter la migration.** Les comptes à fort volume, les canaux de
   distribution et les clients de la longue traîne migrent à des rythmes
   différents et ont besoin de messages différents.
-- **Tarifer la transition, ne pas brader dans la panique.** Des incitations à
-  la migration planifiées tôt coûtent moins cher que des remises de
-  déstockage imposées tardivement.
+
+Dernier principe : tarifer la transition, ne pas brader dans la panique. Des
+incitations à la migration planifiées tôt coûtent moins cher que des remises
+de déstockage imposées tardivement.
 
 ## Le guide, phase par phase
 
@@ -73,8 +74,8 @@ Le guide ci-dessous est conçu pour contrer ces trois échecs, dans cet ordre.
 
 Ces délais sont illustratifs ; c'est la logique d'enchaînement qui compte.
 Chaque phase comporte un point de décision : si l'approvisionnement du
-successeur prend du retard, les étapes du retrait sont décalées —
-l'annonce déjà faite reste honnête, car elle promettait un parcours de
+successeur prend du retard, les étapes du retrait sont décalées.
+L'annonce déjà faite reste honnête, car elle promettait un parcours de
 migration, et pas seulement une date.
 
 ## Gérer le risque lié aux stocks
@@ -89,7 +90,7 @@ l'espoir :
   génération ; les composants partagés avec le successeur ne présentent aucun
   risque lié au retrait.
 - Proposer une fenêtre de dernière commande bien définie, afin que les
-  clients aux cycles de projet longs puissent se couvrir — ce qui transforme
+  clients aux cycles de projet longs puissent se couvrir, ce qui transforme
   aussi une demande future incertaine en commandes confirmées.
 - Dimensionner la dernière série de production selon les commandes confirmées,
   plus une réserve de pièces de rechange, et non selon une prévision. L'unité
@@ -103,15 +104,16 @@ est l'habitude transférable.
 ## Rythme de communication
 
 - **Les canaux et les comptes clés d'abord**, sous embargo si nécessaire, pour
-  qu'ils l'apprennent de nous — et non d'un client.
+  qu'ils l'apprennent de nous, et non d'un client.
 - **Une seule lettre produit** qui répond à cinq questions : ce qui est
   retiré, ce qui le remplace, quelles sont les dates, ce qu'il advient du
   support, et qui appeler.
 - **Préparer les installateurs et le support** avant l'annonce, pas après :
   guides de migration, notes de compatibilité et FAQ pour les questions que
   les clients poseront réellement.
-- **Des rappels à chaque étape** (dernière commande, dernière livraison,
-  horizon de support), car une annonce unique est oubliée en un trimestre.
+- **Des rappels à chaque étape** (dernière commande et dernière livraison,
+  ainsi que l'horizon de support), car une annonce unique est oubliée en un
+  trimestre.
 
 ## Indicateurs que je suivrais
 
@@ -119,16 +121,17 @@ Taux de migration par segment · couverture d'approvisionnement du successeur ·
 risque lié aux stocks par composant · adoption de la dernière commande ·
 tickets de support émanant du parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
-généralement de la communication ou de la préparation du successeur — rarement
+généralement de la communication ou de la préparation du successeur, rarement
 du prix.
 
 ## Résultat du scénario
 
 Dans le cas de base fictif, la première génération est retirée dans les
 délais, les canaux migrent sans rupture de stock ni vente de déstockage, et
-le parc installé conserve un horizon de support publié. Le véritable produit
-de l'exercice est la checklist : chaque étape ci-dessus, dans l'ordre,
-avec ses responsables — disponible en
+le parc installé conserve un horizon de support publié.
+
+Le véritable produit de l'exercice est la checklist : chaque étape
+ci-dessus, dans l'ordre, avec ses responsables, disponible en
 [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}) et réutilisable.
 
 ## Réflexion

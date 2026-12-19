@@ -12,7 +12,7 @@ lang: fr
 > d'aucun employeur.
 
 
-> **En bref** — **Problème :** lancer un équipement domestique sur batterie qui doit fonctionner des années, satisfaire deux canaux de distribution et protéger la marge. **Mon rôle :** chef de produit du lancement. **Décisions clés :** arbitrer exigences, connectivité et autonomie, tarification et séquencement du lancement. **Pertinent pour :** produits connectés pour la maison et mise sur le marché.
+> **En bref :** **Problème :** lancer un équipement domestique sur batterie qui doit fonctionner des années, satisfaire deux canaux de distribution et protéger la marge. **Mon rôle :** chef de produit du lancement. **Décisions clés :** arbitrer exigences, connectivité et autonomie, tarification et séquencement du lancement. **Pertinent pour :** produits connectés pour la maison et mise sur le marché.
 
 **Scénario :** un fabricant fictif lance « AirSense One », un capteur de
 qualité de l'air intérieur et d'humidité fonctionnant sur batterie, destiné
@@ -21,7 +21,7 @@ de la distribution, sur plusieurs marchés européens.
 
 > Comment lancer un appareil connecté fonctionnant sur batterie, qui doit
 > fonctionner pendant des années sans intervention, satisfaire à la fois les
-> installateurs et les occupants, et préserver la marge — sans déclencher de
+> installateurs et les occupants, et préserver la marge, sans déclencher de
 > guerre des prix ?
 
 ## Le problème (fictif)
@@ -73,8 +73,8 @@ ultérieure.
 
 Construire le prix à partir du coût total de fabrication, ajouter les marges
 des canaux de distribution, puis vérifier la cohérence avec les prix publics d'appareils
-grand public comparables. Modéliser trois scénarios — prudent, de base,
-optimiste — avec des volumes inventés, et identifier le volume auquel les
+grand public comparables. Modéliser trois scénarios (prudent, de base et
+optimiste) avec des volumes inventés, et identifier le volume auquel les
 coûts d'outillage et de certification sont amortis. Tous les chiffres de la
 version publiée sont étiquetés comme illustratifs.
 
@@ -82,9 +82,10 @@ version publiée sont étiquetés comme illustratifs.
 
 Lancer d'abord là où les réseaux d'installateurs sont les plus solides et où
 le cas d'usage est le plus clair ; utiliser les premiers marchés pour
-fiabiliser l'appairage et les processus de support ; puis s'étendre. Préparer
-les guides d'installation, l'intégration des occupants et les FAQ de support
-comme partie intégrante du produit, et non après coup.
+fiabiliser l'appairage et les processus de support ; puis s'étendre.
+
+Préparer les guides d'installation, l'intégration des occupants et les FAQ
+de support comme partie intégrante du produit, et non après coup.
 
 ## Résultat du scénario
 
@@ -92,7 +93,7 @@ Dans le scénario de base fictif, le produit atteint son volume de rentabilité
 inventé en deuxième année et gagne une feuille de route de deuxième
 génération. L'objet de l'exercice est le processus de décision : quels
 arbitrages ont été faits, quelles preuves les feraient évoluer, et ce qui
-serait mesuré dès le premier jour — taux d'activation, réussite de
+serait mesuré dès le premier jour : taux d'activation, réussite de
 l'appairage, taux de rappels, distribution de l'autonomie sur le terrain et
 marge partenaire.
 
