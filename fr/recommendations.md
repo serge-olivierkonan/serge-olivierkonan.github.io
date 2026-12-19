@@ -40,10 +40,10 @@ lettres de recommandation complètes sont disponibles sur demande.
 
 ## Distinctions
 
-**Star Employee Award (2022)** — reconnaissance interne pour des contributions
+**Star Employee Award (2022)** : reconnaissance interne pour des contributions
 exceptionnelles et un sens aigu du client. *Itron (Budapest, Hongrie)*
 
-**ACE Excellence Award (2015)** — reconnaissance interne pour des contributions
+**ACE Excellence Award (2015)** : reconnaissance interne pour des contributions
 exceptionnelles en équipe. *Tata Consultancy Services (New Delhi, Inde)*
 
 ## Autres recommandations

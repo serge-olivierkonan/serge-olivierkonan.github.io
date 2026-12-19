@@ -37,10 +37,10 @@ letters are available on request.
 
 ## Awards
 
-**Star Employee Award (2022)** — internal recognition for exceptional
+**Star Employee Award (2022)**: internal recognition for exceptional
 contributions and a customer-first mindset. *Itron (Budapest, Hungary)*
 
-**ACE Excellence Award (2015)** — internal recognition for exceptional team
+**ACE Excellence Award (2015)**: internal recognition for exceptional team
 contributions. *Tata Consultancy Services (New Delhi, India)*
 
 ## More recommendations
