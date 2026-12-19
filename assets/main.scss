@@ -62,6 +62,7 @@ a:hover { color: $violet; }
 .lang-option:hover { background-color: #edeaf5; text-decoration: none; }
 .lang-option[aria-current="true"] { background-color: #edeaf5; font-weight: 700; }
 .lang-check { margin-left: auto; color: $violet; }
+img[src$="cyble-sm4.jpg"], img[src$="cyble-g3-itr.jpg"], img[src$="cyble-lrfv2.jpg"] { display: block; width: 100%; max-width: 520px; height: auto; border-radius: 12px; }
 .site-nav .menu-icon > svg path { fill: #ffffff; }
 @media screen and (max-width: 600px) {
   .site-nav { background-color: transparent; border: none; }

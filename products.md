@@ -52,6 +52,10 @@ IP68 construction for flooded environments.
 
 [Official product page and datasheet](https://emea.itron.com/zh/products/cyble-lrfv2)
 
+The work behind these products, pricing, lifecycle, interoperability and
+security, transfers across connected devices. The case studies show that
+method applied beyond metering.
+
 ---
 
 *Product names, descriptions and images are public information from the

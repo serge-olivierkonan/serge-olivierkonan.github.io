@@ -55,6 +55,11 @@ construction étanche IP68 pour les environnements inondés.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/zh/products/cyble-lrfv2)
 
+Le travail derrière ces produits, tarification, cycle de vie,
+interopérabilité et sécurité, se transpose à l'ensemble des équipements
+connectés. Les études de cas montrent cette méthode appliquée au-delà du
+comptage.
+
 ---
 
 *Les noms, descriptions et images des produits sont des informations
