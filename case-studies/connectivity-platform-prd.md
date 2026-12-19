@@ -13,7 +13,7 @@ lang: en
 
 > **At a glance** — **Problem:** field devices fail silently and support has no fleet view. **My role:** platform product manager. **Key decisions:** define personas, use cases, functional and non-functional requirements, success metrics and phased rollout. **Best fit for:** IoT platforms and device management.
 
-**Product:** "FleetLink" — a fictional device-management platform for the
+**Product:** "FleetLink" is a fictional device-management platform for the
 AirSense sensor family from my earlier case studies, used by installers,
 support teams, and portfolio managers to provision devices, monitor fleet
 health, and manage firmware and configuration over the air.
@@ -26,7 +26,9 @@ health, and manage firmware and configuration over the air.
 Devices in the field fail silently: batteries fade, connectivity drops,
 firmware ages, configurations drift. Without a platform view, every problem
 is discovered by a customer complaint or an installer visit — the two most
-expensive discovery mechanisms available. FleetLink exists to make fleet
+expensive discovery mechanisms available.
+
+FleetLink exists to make fleet
 health visible and actionable before customers notice.
 
 ## 2. Goals and non-goals
@@ -72,8 +74,8 @@ health visible and actionable before customers notice.
 4. **Configuration change.** Push a reporting-interval change to a defined
    segment (by model, region, or customer), with preview of affected devices
    and confirmation of applied state per device.
-5. **Lifecycle reporting.** Portfolio view of devices by generation, firmware,
-   battery health, and support horizon — the input to end-of-life planning.
+5. **Lifecycle reporting:** Portfolio view of devices by generation, firmware,
+   battery health, and support horizon, the input to end-of-life planning.
 
 ## 5. Functional requirements (extract)
 
@@ -99,7 +101,7 @@ health visible and actionable before customers notice.
   rotation and revocation, least-privilege roles, audit trail. Security
   review is a launch gate, not a follow-up.
 - **Reliability:** platform availability target set with operations;
-  device-facing services degrade gracefully — devices keep sensing and
+  device-facing services degrade gracefully: devices keep sensing and
   buffering when the platform is unreachable.
 - **Scale:** designed for an installed base an order of magnitude above the
   fictional launch fleet, without re-architecture.
@@ -151,9 +153,9 @@ phase is re-planned from evidence, not from the original roadmap's optimism.
 ## 10. Reflection
 
 A platform PRD is where hardware and software product management meet:
-battery budgets, radio behaviour, and installer reality on one side;
+battery budgets and radio behaviour, together with installer reality, on one side;
 identity, security, APIs, and data on the other. The discipline is the same
-as in my hardware cases — explicit trade-offs, measurable goals, and
+as in my hardware cases: explicit trade-offs, measurable goals, and
 non-goals written down before scope writes them for you.
 
 ## Skills demonstrated

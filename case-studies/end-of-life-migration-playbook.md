@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "End-of-life migration playbook"
-description: "A fictional scenario and reusable playbook for retiring a connected device while its successor ramps — phase-in/phase-out planning, inventory exposure, and customer communication."
+description: "A fictional scenario and reusable playbook for retiring a connected device while its successor ramps: phase-in/phase-out planning, inventory exposure, and customer communication."
 permalink: /case-studies/end-of-life-migration-playbook/
 lang: en
 ---
@@ -34,7 +34,7 @@ Three failure modes account for most painful retirements:
    plan budgets, tenders, or installations.
 2. **Stranded inventory.** Components and finished goods bought for the old
    product have no home once demand switches to the successor.
-3. **Abandoned installed base.** Support, spares, and software maintenance end
+3. **Abandoned installed base.** Support and spares, together with software maintenance, end
    on the manufacturer's schedule rather than the customer's.
 
 The playbook below is designed against those three failures, in that order.
@@ -44,9 +44,9 @@ The playbook below is designed against those three failures, in that order.
 - **Announce early, retire gradually.** The announcement date and the last
   order date are different decisions; separating them buys trust.
 - **Successor readiness gates the schedule.** No retirement milestone is fixed
-  until the successor can actually absorb the demand — supply, certification,
-  installer training, and support included.
-- **Segment the migration.** High-volume accounts, retail channels, and
+  until the successor can actually absorb the demand (supply, certification,
+  installer training, and support included).
+- **Segment the migration:** High-volume accounts, retail channels, and
   long-tail customers migrate at different speeds and need different messages.
 - **Price the transition, don't discount the panic.** Migration incentives
   planned early cost less than clearance discounts forced late.
@@ -63,8 +63,8 @@ The playbook below is designed against those three failures, in that order.
 | 6. Support | T to T+36 | Spares, repairs, and software maintenance per the published horizon; annual reminder before each support milestone ends |
 
 Timings are illustrative; the sequencing logic is the point. Each phase has a
-decision gate: if successor supply slips, the retirement milestones move —
-the announcement already made stays honest because it promised a migration
+decision gate: if successor supply slips, the retirement milestones move.
+The announcement already made stays honest because it promised a migration
 path, not just a date.
 
 ## Managing inventory exposure
@@ -76,7 +76,7 @@ Excess-and-obsolescence risk is managed with arithmetic, not hope:
 - Stop replenishment of generation-specific components first; shared
   components with the successor carry no retirement risk.
 - Offer a defined last-time-buy window so customers with long project cycles
-  can cover themselves — which also converts uncertain future demand into
+  can cover themselves, which also converts uncertain future demand into
   confirmed orders.
 - Size the final production run to confirmed orders plus a spares reserve,
   not to a forecast. The cheapest unit to dispose of is the one never built.
@@ -88,7 +88,7 @@ invented; the weekly exposure review is the transferable habit.
 ## Communication cadence
 
 - **Channels and key accounts first**, under embargo if needed, so they hear
-  it from us — not from a customer.
+  it from us, not from a customer.
 - **One product letter** that answers five questions: what is retiring, what
   replaces it, what the dates are, what happens to support, and who to call.
 - **Installer and support enablement** before the announcement, not after:
@@ -102,14 +102,16 @@ invented; the weekly exposure review is the transferable habit.
 Migration rate by segment · successor supply coverage · inventory exposure by
 component · last-time-buy uptake · support tickets from the installed base ·
 channel inventory weeks. If migration lags in a segment, the answer is
-usually communication or successor readiness — rarely price.
+usually communication or successor readiness, rarely price.
 
 ## Scenario outcome
 
 In the fictional base case, generation one retires on schedule, channels
 migrate without a stock-out or a clearance sale, and the installed base keeps
-a published support horizon. The exercise's real output is the checklist:
-every step above, in order, with owners — available to
+a published support horizon.
+
+The exercise's real output is the checklist:
+every step above, in order, with owners, available to
 [download]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }})
 and reuse.
 

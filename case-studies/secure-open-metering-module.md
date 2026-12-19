@@ -81,8 +81,8 @@ seams, not inside one supplier's lab.
 ## Step 4: protect the battery budget
 
 Data richness is a product choice with an energy price. The fictional design
-uses cadence tiers: routine consumption data at a sustainable rhythm,
-prioritised alarms when field conditions matter, and strict retry limits so a
+uses cadence tiers: routine consumption data at a sustainable rhythm and
+prioritised alarms when field conditions matter, with strict retry limits so a
 coverage problem cannot silently consume years of battery.
 
 The battery model is treated as a living forecast. Field trials measure frame

@@ -42,8 +42,9 @@ simple, reliable, and priced so both channels can make money.
 
 I would gather requirements separately from installers (installation time,
 pairing, diagnostics), homeowners (what action a reading should trigger), and
-internal teams (manufacturing cost, component availability, support burden),
-then force every requirement to answer: *which user problem, in which segment,
+internal teams (manufacturing cost, component availability, support burden).
+
+Then force every requirement to answer: *which user problem, in which segment,
 at what cost to battery life, unit cost, and complexity?* Requirements that
 cannot answer are deferred to a later generation.
 
@@ -60,7 +61,7 @@ cannot answer are deferred to a later generation.
 
 Build price from total manufacturing cost, add channel margins, then sanity-
 check against public retail prices of comparable consumer devices. Model three
-scenarios — conservative, base, upside — with invented volumes, and identify
+scenarios (conservative, base, upside) with invented volumes, and identify
 the volume at which tooling and certification costs are recovered. All figures
 in the published version are labelled as illustrative.
 
@@ -76,7 +77,7 @@ part of the product, not after it.
 In the fictional base case, the product reaches its invented break-even volume
 in year two and earns a second-generation roadmap. The point of the exercise
 is the decision process: which trade-offs were made, what evidence would
-change them, and what would be measured from day one — activation rate,
+change them. It also shows what would be measured from day one: activation rate,
 pairing success, callback rate, battery-life distribution in the field, and
 channel-level margin.
 
@@ -84,8 +85,8 @@ channel-level margin.
 
 The hardest part of connected-hardware launches is rarely the technology; it
 is aligning battery, cost, channel, and user comprehension into one product
-that still makes sense three years after installation. That alignment — and
-the discipline to say no to requirements that break it — is the product
+that still makes sense three years after installation. That alignment, and
+the discipline to say no to requirements that break it, is the product
 manager's real job.
 
 ## Skills demonstrated

@@ -52,10 +52,12 @@ separates a managed transition from a crisis.
 
 ## Recommendation in the scenario: E, with C as the design goal
 
-Buy bridge stock for roughly three extra months — enough to cover the
-redesign window with contingency, not enough to become a warehouse problem —
+Buy bridge stock for roughly three extra months, enough to cover the
+redesign window with contingency, not enough to become a warehouse problem,
 and redesign to the replacement sensor, laying out the board so a second
-source can be qualified later without another redesign. Option D is rejected:
+source can be qualified later without another redesign.
+
+Option D is rejected:
 accelerating a successor under duress trades a component problem for a
 product problem. Option A alone is rejected because it converts a supply risk
 into an inventory bet on a demand forecast.
@@ -64,14 +66,14 @@ into an inventory bet on a demand forecast.
 
 A leadership-ready case fits on a few pages if it answers, in order:
 
-1. **Problem and clock** — what ends, when, and what stock-out would cost per
+1. **Problem and clock:** what ends, when, and what stock-out would cost per
    month (invented figures, clearly labelled in the exercise).
-2. **Options compared** — one-off cost, unit-cost impact, schedule, risk,
+2. **Options compared:** one-off cost, unit-cost impact, schedule, risk,
    and effect on customers for each option in the table above.
-3. **Recommendation and bridge plan** — quantities, dates relative to the
+3. **Recommendation and bridge plan:** quantities, dates relative to the
    last-order deadline, and decision gates.
-4. **Risks and mitigations** — the register below.
-5. **What we need decided, by when** — because the last-order deadline makes
+4. **Risks and mitigations.** The register below.
+5. **What we need decided, by when:** because the last-order deadline makes
    "decide later" a decision by default.
 
 ## Risk register (extract)
@@ -87,8 +89,8 @@ A leadership-ready case fits on a few pages if it answers, in order:
 ## Execution rhythm
 
 Weekly cross-functional review (engineering, supply chain, operations, sales,
-support) against three numbers: bridge-stock coverage in weeks, redesign
-milestone status, and forecast demand. Escalate on variance, not on
+support) against three numbers: bridge-stock coverage in weeks and redesign
+milestone status, tracked alongside forecast demand. Escalate on variance, not on
 schedule. Customer communication follows the same rule as end-of-life:
 continuity plan first, so the market hears a solution before it hears a
 problem.

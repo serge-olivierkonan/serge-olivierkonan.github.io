@@ -38,20 +38,20 @@ purifiers — IKEA STARKVIND, Xiaomi Smart Air Purifier 4 Lite, and Levoit Core
 
 Sources are listed at the end. Two cautions before reading anything into the
 table: CADR test standards differ by maker and region, and "room size" is
-calculated on different air-change assumptions — which is itself a finding.
+calculated on different air-change assumptions. That is itself a finding.
 
 ## Finding 1: Room-size claims are not comparable — CADR is
 
-Normalise the three to the same room — 20 m² with a 2.5 m ceiling (50 m³) —
+Normalise the three to the same room, 20 m² with a 2.5 m ceiling (50 m³),
 and maximum CADR translates to roughly **5.4 air changes per hour (IKEA),
 7.2 (Xiaomi), and 5.2 (Levoit)**. Yet the makers' headline room guidance
 spans 20 m² to 54 m², because each assumes a different air-change rate.
 Levoit at least states its assumption (2 per hour); IKEA's conservative
 20 m² is arguably the most honest number on the shelf.
 
-*Decision this informs:* publish CADR and the air-change assumption behind
+**Decision this informs:** publish CADR and the air-change assumption behind
 any room-size claim. In a category where competitors inflate, verifiable
-honesty is a positioning asset — and it protects against returns from
+honesty is a positioning asset, and it protects against returns from
 customers who bought for a room the product cannot serve.
 
 ## Finding 2: The filter is the business model
@@ -59,7 +59,7 @@ customers who bought for a room the product cannot serve.
 All three sell replacement filters on a 6–12 month cadence, but they package
 the choice differently. IKEA makes the gas (carbon) filter optional and
 discloses that fitting it reduces max CADR from 270 to 240 m³/h. Xiaomi and
-Levoit include carbon in a single cartridge — simpler for the customer,
+Levoit include carbon in a single cartridge. Simpler for the customer,
 but the whole cartridge is replaced even if only one layer is exhausted.
 
 *Decision this informs:* decide explicitly whether filtration is modular or
@@ -70,8 +70,9 @@ whether they discover them from you or from a review.
 ## Finding 3: Connectivity has a hidden price tag
 
 Xiaomi and Levoit connect directly to their apps and voice assistants. IKEA's
-app control requires a separate hub — a rational ecosystem play for IKEA,
+app control requires a separate hub, a rational ecosystem play for IKEA,
 but an extra purchase and setup step for anyone outside that ecosystem.
+
 Meanwhile the quietest published low settings (24 dB for IKEA and Levoit
 versus 33.4 dB(A) night mode for Xiaomi) matter more in a bedroom than any
 app feature.
@@ -83,13 +84,13 @@ products live.
 
 ## Finding 4: Spec-sheet consistency is a trust signal
 
-Even within one maker's regional pages, published figures can drift — power
+Even within one maker's regional pages, published figures can drift: power
 and noise values for the same model are not identical everywhere I checked.
 A product manager who cannot keep the spec sheet consistent across markets
 will not be believed on the numbers that matter.
 
 *Decision this informs:* one controlled source of truth for specifications,
-with regional pages generated from it, and test standards named next to
+with regional pages generated from it and test standards named next to
 every performance figure.
 
 ## What I would do with this
@@ -98,8 +99,8 @@ Positioning a fictional entrant against this shelf, I would: (1) compete on
 verified CADR per euro at a stated air-change rate, not on room-size claims;
 (2) include carbon filtration but publish annual running cost transparently;
 (3) connect directly, no hub, and protect a genuinely quiet sleep mode;
-(4) launch where the incumbent spec sheets are weakest — consistency and
-honesty — rather than starting a price war against the cheapest CADR.
+(4) launch where the incumbent spec sheets are weakest, consistency and
+honesty, rather than starting a price war against the cheapest CADR.
 
 ## Method note
 
@@ -111,16 +112,16 @@ indicative at access date and vary by country and promotion.
 ## Sources (accessed 14 December 2026)
 
 - IKEA STARKVIND product page (NL): CADR 55–270 m³/h particle / 50–240 with
-  gas filter, 20 m² guidance, EPA 12 filter, €119 —
+  gas filter, 20 m² guidance, EPA 12 filter, €119:
   <https://www.ikea.com/nl/en/p/starkvind-air-purifier-white-smart-50461942/>
 - Xiaomi Smart Air Purifier 4 Lite product page: 360 m³/h particle CADR,
-  25–43 m² coverage, 33.4 dB(A) night mode, 33 W, triple-layer filtration —
+  25–43 m² coverage, 33.4 dB(A) night mode, 33 W, triple-layer filtration:
   <https://www.mi.com/in/product/xiaomi-smart-air-purifier-4-lite/>
 - Xiaomi 4 Lite EU price indication (~€105 typical): public price-comparison
-  listing — <https://www.hoteudeals.com/p/xiaomi-smart-air-purifier-4-lite-755297>
+  listing: <https://www.hoteudeals.com/p/xiaomi-smart-air-purifier-4-lite-755297>
 - Levoit Core 300S product page (SG): 258 m³/h CADR, 54 m² at 2 air
   changes/h, 24–56 dB, 39 W rated, 3-stage True HEPA + carbon, filter
-  change 6–8 months —
+  change 6–8 months:
   <https://levoit.sg/products/levoit-core-300s-smart-air-purifier?variant=43223740710990>
 
 ## Skills demonstrated
