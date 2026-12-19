@@ -136,12 +136,18 @@ manufacturer's website and published datasheets. Product images © Itron.*
     var track = g.querySelector('.gallery-track');
     var imgs = track.querySelectorAll('img');
     var idx = 0, timer = null;
+    function setH() { track.style.height = imgs[idx].clientHeight + 'px'; }
     function go(i) {
       idx = Math.max(0, Math.min(i, imgs.length - 1));
       track.scrollTo({ left: imgs[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+      setH();
     }
     g.querySelector('.prev').addEventListener('click', function () { go(idx - 1); });
     g.querySelector('.next').addEventListener('click', function () { go(idx + 1); });
+    imgs.forEach(function (im) { im.addEventListener('load', setH); });
+    window.addEventListener('resize', setH);
+    window.addEventListener('load', setH);
+    setH();
     track.addEventListener('scroll', function () {
       clearTimeout(timer);
       timer = setTimeout(function () {
@@ -151,6 +157,7 @@ manufacturer's website and published datasheets. Product images © Itron.*
           if (d < bestDist) { bestDist = d; best = i; }
         });
         idx = best;
+        setH();
       }, 120);
     });
   });
