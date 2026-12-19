@@ -71,6 +71,10 @@ img[src$="cyble-sm4.jpg"], img[src$="cyble-g3-itr.jpg"], img[src$="cyble-lrfv2.j
 .gallery-btn.prev { left: 8px; }
 .gallery-btn.next { right: 8px; }
 .gallery-btn:hover { background-color: #edeaf5; }
+@media (min-width: 601px) {
+  .product-gallery { max-width: 460px; }
+  .gallery-track img { max-width: 460px; }
+}
 .site-nav .menu-icon > svg path { fill: #ffffff; }
 @media screen and (max-width: 600px) {
   .site-nav { background-color: transparent; border: none; }
