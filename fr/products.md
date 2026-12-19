@@ -15,7 +15,14 @@ par le fabricant, liées sous chaque produit.
 
 ## Cyble VE4-ITR / Cyble SM4
 
-![Module Cyble VE4-ITR / Cyble SM4 sur un compteur d'eau]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Module Cyble VE4-ITR / Cyble SM4">
+    <img src="{{ "/assets/images/cyble-sm4-meter.jpg" | relative_url }}" alt="Module Cyble VE4-ITR / Cyble SM4 monté sur un compteur d'eau">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
+</div>
 
 Le module de communication de génération actuelle du portefeuille, qui
 succède au Cyble G3. J'ai participé à son cycle de développement produit,
@@ -32,7 +39,15 @@ difficiles.
 
 ## Cyble G3-ITR / Cyble 4IoT
 
-![Émetteur radio Cyble G3-ITR]({{ "/assets/images/cyble-g3-itr.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Émetteur radio Cyble G3-ITR">
+    <img src="{{ "/assets/images/cyble-g3-aquadis.jpg" | relative_url }}" alt="Cyble G3-ITR sur un compteur d'eau Aquadis+">
+    <img src="{{ "/assets/images/cyble-g3-black.jpg" | relative_url }}" alt="Cyble G3-ITR sur un compteur d'eau noir">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
+</div>
 
 Un émetteur radio compact pour compteurs d'eau, prenant en charge la
 relève à distance et la collecte de données IoT. J'ai géré ce produit
@@ -43,7 +58,14 @@ introduction du successeur et continuité pour le parc installé.
 
 ## Cyble LRFv2
 
-![Module de communication Cyble LRFv2]({{ "/assets/images/cyble-lrfv2.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Photo précédente">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Module de communication Cyble LRFv2">
+    <img src="{{ "/assets/images/cyble-lrfv2-meter.jpg" | relative_url }}" alt="Module Cyble LRFv2 monté sur un compteur d'eau">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
+</div>
 
 Un module de communication compatible avec la gamme de compteurs d'eau
 froide et chaude du fabricant pré-équipés d'une cible Cyble. Je gère son
@@ -124,3 +146,11 @@ approche en entretien.*
   sur la valeur client, le coût total de possession et le positionnement
   marché ; utilisation des résultats pour affiner le positionnement produit
   et les priorités de mise sur le marché.
+
+<script>
+  document.querySelectorAll('.product-gallery').forEach(function (g) {
+    var track = g.querySelector('.gallery-track');
+    g.querySelector('.prev').addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
+    g.querySelector('.next').addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+  });
+</script>

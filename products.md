@@ -13,7 +13,14 @@ datasheets, linked under each product.
 
 ## Cyble VE4-ITR / Cyble SM4
 
-![Cyble VE4-ITR / Cyble SM4 module on a water meter]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-sm4.jpg" | relative_url }}" alt="Cyble VE4-ITR / Cyble SM4 module">
+    <img src="{{ "/assets/images/cyble-sm4-meter.jpg" | relative_url }}" alt="Cyble VE4-ITR / Cyble SM4 module mounted on a water meter">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Next photo">›</button>
+</div>
 
 The current-generation communication module in the portfolio, succeeding
 the Cyble G3. I participated in its product development lifecycle from
@@ -29,7 +36,15 @@ environments.
 
 ## Cyble G3-ITR / Cyble 4IoT
 
-![Cyble G3-ITR radio transmitter]({{ "/assets/images/cyble-g3-itr.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-g3-itr.jpg" | relative_url }}" alt="Cyble G3-ITR radio transmitter">
+    <img src="{{ "/assets/images/cyble-g3-aquadis.jpg" | relative_url }}" alt="Cyble G3-ITR on an Aquadis+ water meter">
+    <img src="{{ "/assets/images/cyble-g3-black.jpg" | relative_url }}" alt="Cyble G3-ITR on a black water meter">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Next photo">›</button>
+</div>
 
 A compact radio transmitter for water meters, supporting drive-by reading
 and IoT data collection. I managed this established product through its
@@ -40,7 +55,14 @@ continuity for the installed base.
 
 ## Cyble LRFv2
 
-![Cyble LRFv2 communication module]({{ "/assets/images/cyble-lrfv2.jpg" | relative_url }})
+<div class="product-gallery">
+  <button class="gallery-btn prev" type="button" aria-label="Previous photo">‹</button>
+  <div class="gallery-track">
+    <img src="{{ "/assets/images/cyble-lrfv2.jpg" | relative_url }}" alt="Cyble LRFv2 communication module">
+    <img src="{{ "/assets/images/cyble-lrfv2-meter.jpg" | relative_url }}" alt="Cyble LRFv2 module mounted on a water meter">
+  </div>
+  <button class="gallery-btn next" type="button" aria-label="Next photo">›</button>
+</div>
 
 A communication module compatible with the manufacturer's range of cold
 and hot water meters pre-equipped with a Cyble target. I manage its
@@ -108,3 +130,11 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **Competitive analysis** — Continuously assessing competing offerings on
   customer value, total cost of ownership and market positioning; using the
   findings to refine product positioning and go-to-market priorities.
+
+<script>
+  document.querySelectorAll('.product-gallery').forEach(function (g) {
+    var track = g.querySelector('.gallery-track');
+    g.querySelector('.prev').addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
+    g.querySelector('.next').addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+  });
+</script>
