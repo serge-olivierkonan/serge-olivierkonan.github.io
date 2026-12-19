@@ -11,9 +11,9 @@ water meters into connected data points for utilities. The products below
 are public; descriptions are drawn from the manufacturer's published
 datasheets, linked under each product.
 
-## Cyble SM4
+## Cyble VE4-ITR / Cyble SM4
 
-![Cyble SM4 module on a water meter]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
+![Cyble VE4-ITR / Cyble SM4 module on a water meter]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
 
 The current-generation communication module in the portfolio, succeeding
 the Cyble G3. I participated in its product development lifecycle from

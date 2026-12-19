@@ -13,9 +13,9 @@ données connectés pour les distributeurs d'eau. Les produits ci-dessous
 sont publics ; les descriptions proviennent des fiches techniques publiées
 par le fabricant, liées sous chaque produit.
 
-## Cyble SM4
+## Cyble VE4-ITR / Cyble SM4
 
-![Module Cyble SM4 sur un compteur d'eau]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
+![Module Cyble VE4-ITR / Cyble SM4 sur un compteur d'eau]({{ "/assets/images/cyble-sm4.jpg" | relative_url }})
 
 Le module de communication de génération actuelle du portefeuille, qui
 succède au Cyble G3. J'ai participé à son cycle de développement produit,
