@@ -23,7 +23,7 @@ datasheets, linked under each product.
 </div>
 
 The current-generation communication module in the portfolio, succeeding
-the Cyble G3. I participated in its product development lifecycle from
+the Cyble G3-ITR. I participated in its product development lifecycle from
 validation through launch and go-to-market, working across R&D,
 manufacturing, supply chain, sales and support.
 

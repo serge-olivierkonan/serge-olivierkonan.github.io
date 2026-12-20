@@ -25,7 +25,7 @@ par le fabricant, liées sous chaque produit.
 </div>
 
 Le module de communication de génération actuelle du portefeuille, qui
-succède au Cyble G3. J'ai participé à son cycle de développement produit,
+succède au Cyble G3-ITR. J'ai participé à son cycle de développement produit,
 de la validation au lancement et à la mise sur le marché, en travaillant
 avec la R&D, la fabrication, la supply chain, les ventes et le support.
 
