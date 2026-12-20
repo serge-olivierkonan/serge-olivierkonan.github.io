@@ -215,3 +215,13 @@ a:visited { color: #5b4a8a; }
 .page-content p a:not(.btn-primary):not(.btn-secondary):not(.hero-link),
 .page-content li a:not(.btn-primary):not(.btn-secondary):not(.hero-link) { text-decoration: underline; }
 
+/* Wide tables scroll inside their own box on phones instead of stretching
+   the page wider than the screen (Dec 2026) */
+@media screen and (max-width: 600px) {
+  .page-content table, .post-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
