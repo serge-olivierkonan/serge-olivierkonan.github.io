@@ -42,3 +42,26 @@
     </p>
   </div>
 </footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var keepSameTab = ['www.ikea.com', 'www.mi.com', 'levoit.sg', 'www.hoteudeals.com'];
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (!href) { return; }
+    if (href.indexOf('/assets/downloads/') !== -1 || /\.pdf($|\?)/i.test(href)) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+      return;
+    }
+    if (/^https?:\/\//i.test(href)) {
+      try {
+        var url = new URL(href);
+        if (url.hostname !== window.location.hostname && keepSameTab.indexOf(url.hostname) === -1) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener noreferrer');
+        }
+      } catch (e) {}
+    }
+  });
+});
+</script>
