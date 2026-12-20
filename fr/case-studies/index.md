@@ -56,6 +56,18 @@ européennes de sécurité produit et à la collecte ouverte en réseau fixe, sa
 
 </div>
 
+<div class="case-card" data-tags="platform" markdown="1">
+
+### [Les données dès la conception]({{ "/fr/case-studies/data-by-design/" | relative_url }})
+*Exercice illustratif · ~6 min de lecture · Qualité des données · Événements · Analyse · Exigences*
+
+Spécifier ce qu'un module de comptage fictif doit enregistrer
+(niveaux de granularité, événements locaux, indicateurs de qualité,
+rattrapage) pour que les analyses de l'opérateur transforment les relèves
+en recherches de fuites et en décisions de maintenance.
+
+</div>
+
 <div class="case-card" data-tags="competitive pricing" markdown="1">
 
 ### [Analyse comparative publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})

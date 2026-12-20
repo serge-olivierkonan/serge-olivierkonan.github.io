@@ -52,6 +52,17 @@ spending its battery budget.
 
 </div>
 
+<div class="case-card" data-tags="platform" markdown="1">
+
+### [Data by design]({{ "/case-studies/data-by-design/" | relative_url }})
+*Illustrative exercise · ~5 min read · Data quality · Events · Analytics · Requirements*
+
+Specifying what a fictional meter module must record (granularity
+tiers, on-device events, quality flags, backfill) so a utility's analytics
+can turn readings into leak investigations and maintenance decisions.
+
+</div>
+
 <div class="case-card" data-tags="competitive pricing" markdown="1">
 
 ### [Public teardown: three air purifiers, three strategies]({{ "/case-studies/public-teardown-air-purifiers/" | relative_url }})
