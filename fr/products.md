@@ -89,7 +89,7 @@ comptage.
 publiques issues du site et des fiches techniques publiées du fabricant.
 Images des produits © Itron.*
 
-* Aucun chiffre interne, plan ou détail client
+*Aucun chiffre interne, plan ou détail client
 n'est partagé ici ; je serai heureux d'échanger sur mon expérience et mon
 approche en entretien.*
 
