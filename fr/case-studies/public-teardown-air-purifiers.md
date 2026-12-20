@@ -104,15 +104,17 @@ mentionnée à côté de chaque chiffre de performance.
 
 ## Ce que j'en ferais
 
-Pour positionner un nouvel entrant fictif face à ce rayon, je : (1)
-concurrencerais sur le CADR vérifié par euro, à un taux de renouvellement
-d'air annoncé, plutôt que sur les surfaces revendiquées ; (2) inclurais la
-filtration au charbon, mais publierais le coût d'utilisation annuel en toute
-transparence ; (3) proposerais une connexion directe, sans hub, en
-protégeant un mode nuit réellement silencieux ; (4) lancerais le produit là
-où les fiches techniques des acteurs en place sont les plus faibles (la
-cohérence et l'honnêteté) plutôt que de déclencher une guerre des prix
-contre le CADR le moins cher.
+Pour positionner un nouvel entrant fictif face à ce rayon, je :
+
+1. **Concurrencerais sur le CADR vérifié par euro,** à un taux de
+   renouvellement d'air annoncé, plutôt que sur les surfaces revendiquées.
+2. **Inclurais la filtration au charbon,** mais publierais le coût
+   d'utilisation annuel en toute transparence.
+3. **Proposerais une connexion directe, sans hub,** en protégeant un mode
+   nuit réellement silencieux.
+4. **Lancerais le produit là où les fiches techniques des acteurs en place
+   sont les plus faibles** (la cohérence et l'honnêteté) plutôt que de
+   déclencher une guerre des prix contre le CADR le moins cher.
 
 ## Note méthodologique
 

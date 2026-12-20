@@ -95,12 +95,15 @@ every performance figure.
 
 ## What I would do with this
 
-Positioning a fictional entrant against this shelf, I would: (1) compete on
-verified CADR per euro at a stated air-change rate, not on room-size claims;
-(2) include carbon filtration but publish annual running cost transparently;
-(3) connect directly, no hub, and protect a genuinely quiet sleep mode;
-(4) launch where the incumbent spec sheets are weakest, consistency and
-honesty, rather than starting a price war against the cheapest CADR.
+Positioning a fictional entrant against this shelf, I would:
+
+1. **Compete on verified CADR per euro** at a stated air-change rate, not on
+   room-size claims.
+2. **Include carbon filtration,** but publish annual running cost
+   transparently.
+3. **Connect directly, no hub,** and protect a genuinely quiet sleep mode.
+4. **Launch where the incumbent spec sheets are weakest,** consistency and
+   honesty, rather than starting a price war against the cheapest CADR.
 
 ## Method note
 
