@@ -18,6 +18,9 @@ where I'm now based. Along the way I've worked in telecom network operations
 (NOC), public safety, aviation security, financial services and smart city
 solutions — years spent seeing how systems behave in the field and what
 installers and operators struggle with, together with what customers actually ask for.
+At Itron, that meant L3 support for head-end, meter data management and
+smart-city platforms (Saturne, DiVA, UtilityIQ, Streetlight.Vision), serving
+utility customers across EMEA, NAM and APAC.
 
 That grounding shapes how I manage products today: requirements written for
 the real installed base and lifecycle plans that respect support obligations, together

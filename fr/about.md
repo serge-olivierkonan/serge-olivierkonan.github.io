@@ -22,6 +22,10 @@ sécurité publique, la sûreté aéroportuaire, les services financiers et les
 solutions de ville intelligente — des années à observer comment les systèmes
 se comportent sur le terrain, ce qui pose difficulté aux installateurs et aux
 exploitants, et ce que les clients demandent réellement.
+Chez Itron, cela signifiait un support de niveau 3 pour des plateformes de
+tête de réseau, de gestion des données de comptage et de ville intelligente
+(Saturne, DiVA, UtilityIQ, Streetlight.Vision), au service d'opérateurs en
+EMEA, NAM et APAC.
 
 Cet ancrage façonne
 ma façon de gérer les produits aujourd'hui : des exigences écrites pour le
