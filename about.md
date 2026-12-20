@@ -30,21 +30,48 @@ with engineering, manufacturing, supply chain, sales and support teams.
 
 ## Skills and standards
 
-**Connectivity and interoperability:** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
-WiZE · OMSv4 · NFC configuration · AMI/AMR · fixed-network and
-walk-by/drive-by collection · hybrid AMR/AMI · non-revenue water use cases
+<div class="focus-grid">
 
-**Product security and compliance:** RED cybersecurity · Cyber Resilience Act
-readiness · secure key management · vulnerability lifecycle · technical
-documentation · regional market access
+<div class="focus-card skills-card" markdown="1">
 
-**Hardware lifecycle:** battery-life/data-cadence trade-offs ·
-IP68/environmental design · manufacturability/DFM · validation and field
-trials · quality/RMA and sustaining
+**Connectivity and interoperability**
 
-**Commercial and operations:** P&L · pricing and currency effects ·
-forecasting/S&OP · inventory and excess/obsolescence · tender/RFP support ·
-channel enablement · product letters and training
+LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · NFC configuration ·
+AMI/AMR · Fixed-network and walk-by/drive-by collection · Hybrid AMR/AMI ·
+Non-revenue water use cases
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Product security and compliance**
+
+RED cybersecurity · Cyber Resilience Act readiness · Secure key management ·
+Vulnerability lifecycle · Technical documentation · Regional market access
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Hardware lifecycle**
+
+Battery-life/data-cadence trade-offs · IP68/environmental design ·
+Manufacturability/DFM · Validation and field trials · Quality/RMA and
+sustaining
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Commercial and operations**
+
+P&L · Pricing and currency effects · Forecasting/S&OP · Inventory and
+excess/obsolescence · Tender/RFP support · Channel enablement · Product
+letters and training
+
+</div>
+
+</div>
 
 ## Credentials
 

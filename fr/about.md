@@ -37,21 +37,49 @@ d'approvisionnement, de vente et de support.
 
 ## Compétences et standards
 
-**Connectivité et interopérabilité :** LoRaWAN · Sigfox · wM-Bus / EN 13757 ·
-WiZE · OMSv4 · configuration NFC · AMI/AMR · collecte en réseau fixe et
-relève mobile · AMR/AMI hybride · cas d'usage eau non facturée
+<div class="focus-grid">
 
-**Sécurité produit et conformité :** cybersécurité RED · préparation au Cyber
-Resilience Act · gestion sécurisée des clés · cycle de vie des vulnérabilités ·
-documentation technique · accès régional aux marchés
+<div class="focus-card skills-card" markdown="1">
 
-**Cycle de vie matériel :** arbitrages autonomie/cadence des données ·
-conception IP68/environnementale · fabricabilité/DFM · validation et essais
-terrain · qualité/RMA et maintien en condition
+**Connectivité et interopérabilité**
 
-**Commercial et opérations :** P&L · tarification et effets de change ·
-prévisions/S&OP · stocks et excédents/obsolescence · support aux appels
-d'offres · accompagnement des partenaires de distribution · lettres produit et formation
+LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · Configuration NFC ·
+AMI/AMR · Collecte en réseau fixe et relève mobile · AMR/AMI hybride ·
+Cas d'usage eau non facturée
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Sécurité produit et conformité**
+
+Cybersécurité RED · Préparation au Cyber Resilience Act · Gestion sécurisée
+des clés · Cycle de vie des vulnérabilités · Documentation technique ·
+Accès régional aux marchés
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Cycle de vie matériel**
+
+Arbitrages autonomie/cadence des données · Conception IP68/environnementale ·
+Fabricabilité/DFM · Validation et essais terrain · Qualité/RMA et maintien
+en condition
+
+</div>
+
+<div class="focus-card skills-card" markdown="1">
+
+**Commercial et opérations**
+
+P&L · Tarification et effets de change · Prévisions/S&OP · Stocks et
+excédents/obsolescence · Support aux appels d'offres · Accompagnement des
+partenaires de distribution · Lettres produit et formation
+
+</div>
+
+</div>
 
 ## Certifications et formation
 

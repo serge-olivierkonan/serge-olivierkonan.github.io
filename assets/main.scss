@@ -194,6 +194,11 @@ a.btn-secondary:hover { border-color: $cyan; color: $cyan; text-decoration: none
 .focus-card p { margin: 0; color: $body-grey; line-height: 1.55; }
 .focus-card strong { color: $ink; }
 
+/* ---------- Skills cards (about pages, dark variant) ---------- */
+.skills-card { background: #2E2458; border-color: #2E2458; }
+.skills-card p { color: #EDEAF5; }
+.skills-card strong { color: #ffffff; }
+
 /* ---------- Case-study filter pills ---------- */
 .case-filter { border-color: $violet-mid; color: $violet; }
 .case-filter.is-active { background: $violet; border-color: $violet; color: #ffffff; }
