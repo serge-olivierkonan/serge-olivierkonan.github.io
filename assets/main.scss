@@ -225,3 +225,11 @@ a:visited { color: #5b4a8a; }
   }
 }
 
+/* Tablet band: with seven menu items the desktop nav wraps here; keep each
+   label whole and tighten spacing so it wraps between items, never inside
+   a label (Dec 2026) */
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+  .site-nav .page-link { white-space: nowrap; }
+  .site-nav .page-link:not(:last-child) { margin-right: 12px; }
+}
+
