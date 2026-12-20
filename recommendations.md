@@ -12,13 +12,13 @@ letters are available on request.
 > undertakes. His bilingual fluency in English and French, combined with
 > strong presentation skills, made him a trusted representative in customer
 > engagements and channel partner discussions."
-> — **L.D.**, former manager (2026)
+> — **L.D.** (former manager, 2026)
 
 > "He consistently stood out for his analytical rigor, calm ownership of
 > critical escalations, and ability to work independently with minimal
 > supervision. A dedicated, resourceful, and technically versatile
 > professional with great business acumen, who elevates every team he joins."
-> — **D.T.**, former manager (2022)
+> — **D.T.** (former manager, 2022)
 
 ## LinkedIn recommendations
 
