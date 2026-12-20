@@ -122,7 +122,7 @@ requirements apply from 1 August 2025; Cyber Resilience Act vulnerability and
 incident reporting applies from 11 September 2026; main CRA obligations apply
 from 11 December 2027.
 
-[Download the readiness checklist]({{ "/assets/downloads/security-interoperability-readiness-checklist.md" | relative_url }})
+[Download the readiness checklist]({{ "/assets/downloads/security-interoperability-readiness-checklist.pdf" | relative_url }})
 
 ## Lessons
 

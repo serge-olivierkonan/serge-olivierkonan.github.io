@@ -10,7 +10,7 @@ lang: en
 > case study are fictional, created to demonstrate product-management method.
 > It does not describe any employer's work. A reusable checklist from this
 > playbook is available to
-> [download]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }}).
+> [download]({{ "/assets/downloads/eol-migration-checklist.pdf" | relative_url }}).
 
 
 > **At a glance** — **Problem:** retire a first-generation device while its successor ramps, without stranding customers or inventory. **My role:** product manager for the transition. **Key decisions:** plan phase-in/phase-out, inventory exposure, support obligations and customer communication. **Best fit for:** lifecycle and end-of-life migration.
@@ -112,7 +112,7 @@ a published support horizon.
 
 The exercise's real output is the checklist:
 every step above, in order, with owners, available to
-[download]({{ "/assets/downloads/eol-migration-checklist.md" | relative_url }})
+[download]({{ "/assets/downloads/eol-migration-checklist.pdf" | relative_url }})
 and reuse.
 
 ## Reflection

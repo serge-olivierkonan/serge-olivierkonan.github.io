@@ -11,7 +11,7 @@ lang: fr
 > créés pour illustrer une méthode de gestion de produit. Elle ne décrit le
 > travail d'aucun employeur. Une checklist réutilisable tirée de ce
 > guide est disponible en
-> [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}).
+> [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.pdf" | relative_url }}).
 
 
 > **En bref :** **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
@@ -132,7 +132,7 @@ le parc installé conserve un horizon de support publié.
 
 Le véritable produit de l'exercice est la checklist : chaque étape
 ci-dessus, dans l'ordre, avec ses responsables, disponible en
-[téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.md" | relative_url }}) et réutilisable.
+[téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.pdf" | relative_url }}) et réutilisable.
 
 ## Réflexion
 
