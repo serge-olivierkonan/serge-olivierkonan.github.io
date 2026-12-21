@@ -96,7 +96,7 @@ manufacturer's website and published datasheets. Product images © Itron.*
 - **New-generation module launch** — Gathering market requirements and aligning
   R&D, manufacturing, supply chain, sales and support on the trade-offs that
   define a connected device: battery life, connectivity, data cadence and unit
-  cost; preparing product letters, installation guides and launch materials.
+  cost; preparing product information letters, installation guides and launch materials.
 - **End-of-life transition**: Managed the phase-out of a legacy module and
   phase-in of its successor, controlling excess and obsolescence while keeping
   customers supplied and informed.

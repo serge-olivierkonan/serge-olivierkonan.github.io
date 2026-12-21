@@ -44,8 +44,7 @@ Une bonne fin de vie est vécue par le client comme une continuité.
 
 ## 5. Communiquer comme si cela faisait partie du produit
 
-Lettres produit, guides d'installation et supports de formation ne sont pas
-de la paperasse après coup ; c'est ainsi que le produit réussit sur le
+Lettres d'information produit, guides d'installation, supports de formation et documents destinés aux clients ne sont pas de la paperasse après coup ; c'est ainsi que le produit réussit sur le
 terrain.
 
 Je les écris avec le même soin que les exigences, en français ou en

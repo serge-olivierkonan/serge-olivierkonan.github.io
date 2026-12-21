@@ -41,7 +41,7 @@ to the customer.
 
 ## 5. Communicate like it is part of the product
 
-Product letters, installation guides, and training material are not paperwork
+Product information letters, installation guides, and training/customer-facing materials are not paperwork
 after the fact; they are how the product succeeds in the field. I write them
 with the same care as the requirements — in French or English, for the
 audience that actually has to act on them.

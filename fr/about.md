@@ -34,8 +34,7 @@ d'assistance, ainsi qu'une communication traitée comme une partie du produit.
 Aujourd'hui, je me concentre sur les portefeuilles d'équipements connectés et
 d'IoT — stratégie produit, tarification, mise sur le marché internationale et
 gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
-la zone EMEA, de l'Europe du Sud-Est et de l'APAC, en collaboration transversale avec les équipes d'ingénierie, de fabrication, de chaîne
-d'approvisionnement, de vente et de support.
+la zone EMEA, de l'Europe du Sud-Est et de l'APAC, en collaboration transversale avec les équipes d'ingénierie, de fabrication, de chaîne d'approvisionnement, de vente, du marketing produit, des opérations commerciales et de support.
 
 ## Compétences et normes
 

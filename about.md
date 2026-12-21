@@ -29,7 +29,7 @@ with communication treated as part of the product.
 Today I focus on connected devices and IoT portfolios: product strategy,
 pricing, international go-to-market and lifecycle management across Africa,
 North America, EMEA, South-East Europe and APAC, working cross-functionally
-with engineering, manufacturing, supply chain, sales and support teams.
+with engineering, manufacturing, supply chain, sales, product marketing, business operations and support teams.
 
 ## Skills and standards
 
