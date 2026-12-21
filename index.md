@@ -58,7 +58,7 @@ competitive position; portfolio decisions judged on margin, not just volume.
 
 <div class="focus-card" markdown="1">
 
-**Lifecycle & go-to-market** — Launch sequencing across markets, and
+**Lifecycle & go-to-market**: Launch sequencing across markets, and
 end-of-life transitions customers experience as continuity, not disruption.
 
 </div>
