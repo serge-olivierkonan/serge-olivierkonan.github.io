@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution"
-description: "Exercice fictif de tarification matérielle : coûts, prix par paliers, cascade des marges partenaires, analyse concurrentielle et règles de protection de la marge."
+description: "Exercice fictif de tarification d'un équipement connecté : coûts, prix par paliers, cascade des marges partenaires, analyse concurrentielle et règles de protection de la marge."
 permalink: /fr/case-studies/product-pricing-connected-hardware/
 lang: fr
 ---
@@ -12,7 +12,7 @@ lang: fr
 > d'aucun employeur.
 
 
-> **En bref :** **Problème :** fixer un prix matériel qui gagne les appels d'offres, protège la marge et rémunère chaque partenaire de distribution. **Mon rôle :** chef de produit responsable de la décision tarifaire. **Décisions clés :** décomposer le coût de revient, concevoir les paliers de volume et de fonctionnalités, fixer les garde-fous de remise et tester le résultat. **Pertinent pour :** tarification, économie des partenaires de distribution et stratégie de portefeuille.
+> **En bref :** **Problème :** fixer le prix d'un équipement qui remporte les appels d'offres, protège la marge et rémunère chaque partenaire de distribution. **Mon rôle :** chef de produit responsable de la décision tarifaire. **Décisions clés :** décomposer le coût de revient, concevoir les paliers de volume et de fonctionnalités, fixer les garde-fous de remise et tester le résultat. **Pertinent pour :** tarification, économie des partenaires de distribution et stratégie de portefeuille.
 
 **Scénario :** « AquaSense Mini » est un capteur fictif sur batterie, vendu
 aux opérateurs de réseaux et gestionnaires d'installations, en direct et via des
@@ -20,8 +20,9 @@ distributeurs et installateurs. L'ingénierie peut le construire. La question
 difficile est commerciale : quel prix gagne les appels d'offres, protège la
 marge brute et laisse à chaque partenaire une marge suffisante pour le vendre ?
 
-> Un prix matériel n'est pas un chiffre. C'est un système : coût, volume,
-> partenaires, devise, garantie et discipline de remise.
+> Le prix d'un équipement connecté n'est pas un simple chiffre. C'est un
+> système : coûts, volumes, partenaires, devises, garanties et règles de
+> remise.
 
 ## Partir du coût, pas de l'espoir
 
@@ -41,7 +42,7 @@ seulement au plan de lancement.
 
 ## L'analyse concurrentielle fixe le plafond
 
-Une analyse de type public compare autonomie, options radio, protection,
+Une analyse comparative basée sur les données publiques compare l'autonomie, options radio, protection,
 temps d'installation et garantie. Si les concurrents se situent entre 49 €
 et 69 € en prix client final, un prix de 79 € exige une raison visible :
 batterie plus longue, installation plus rapide, meilleures données ou coût
@@ -78,10 +79,11 @@ distributeur ayant créé la demande.
 | Palier | Offre | Logique de prix |
 |---|---|---|
 | Essentiel | Relève mobile, batterie standard | Prix d'entrée appel d'offres |
-| Standard | Prêt réseau fixe, alarmes | Palier principal en volume |
+| Standard | Compatible réseau fixe, alarmes | Palier principal en volume |
 | Premium | Batterie étendue, analyses avancées | Marge et différenciation |
 
-Essentiel, standard, premium permet aux achats de comparer la valeur au lieu
+La segmentation Essentiel, Standard et Premium permet aux équipes achats
+de comparer la valeur au lieu
 de forcer un seul produit dans tous les budgets.
 
 ## Tester le prix sous stress
@@ -89,7 +91,7 @@ de forcer un seul produit dans tous les budgets.
 Trois scénarios sont modélisés avant lancement : coût composant +10 %, euro
 plus faible face au dollar, et mix glissant vers le palier essentiel. Si la
 marge passe sous le plancher, la réponse n'est pas la remise automatique.
-Les options sont un déclencheur de révision de prix, une retarification de
+Les options sont un déclencheur de révision de prix, une révision du prix de
 l'option batterie, une quantité minimale, ou le retrait d'une fonctionnalité
 à faible valeur du palier essentiel.
 
@@ -97,18 +99,19 @@ l'option batterie, une quantité minimale, ou le retrait d'une fonctionnalité
 
 - Plancher de marge brute par partenaire.
 - Remise maximale sans validation gestion de produit.
-- Déclencheur de révision devise au-delà d'une bande convenue.
+- Déclencheur de révision devise au-delà d'une plage de fluctuation convenue.
 - Révision annuelle des prix, communiquée tôt aux partenaires.
 - Pas de garantie étendue gratuite sans offre de service tarifée.
 
 ## Décision et indicateurs
 
-Lancer avec Standard comme palier héros, Essentiel pour les appels d'offres
+Lancer avec Standard comme offre phare, Essentiel pour les appels d'offres
 sensibles au prix, et Premium pour les clients valorisant autonomie et
-analyses. Suivre prix net réalisé, marge brute par partenaire, taux de gain
-par palier, fréquence des remises, taux d'attache des services et précision
-des prévisions par palier de volume.
+analyses. Suivre le prix net réalisé, la marge brute par partenaire, le
+taux de gain par palier, la fréquence des remises, le taux d'adoption des
+services et la précision des prévisions par palier de volume.
 
-**Leçon :** une bonne tarification matérielle protège trois choses à la fois :
+**Leçon :** bien fixer le prix d'un équipement connecté protège trois
+équilibres à la fois :
 la valeur client, la marge partenaire et la marge produit. Perdez-en une, et
 le produit peut se vendre pendant que l'activité échoue silencieusement.
