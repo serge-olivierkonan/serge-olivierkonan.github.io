@@ -108,8 +108,7 @@ approche en entretien.*
   de route transverses pour remplacer des modules confrontés à la fin de vie
   de composants critiques, en sécurisant la continuité des livraisons.
 - **Cycle de vie sécurisé des équipements** — Identité sécurisée des
-  équipements et gestion des clés, dans le cadre des travaux de sécurité
-  produit et d'interopérabilité pour une infrastructure de comptage
+  équipements et gestion des clés, dans le cadre des travaux de sécurité des produits et d'interopérabilité pour une infrastructure de comptage
   multi-fournisseurs.
 - **Interopérabilité et standards ouverts** : Pilotage d'initiatives
   d'interopérabilité LoRaWAN et OMSv4 pour le comptage connecté, en alignant
@@ -143,7 +142,7 @@ approche en entretien.*
 - **Tarification et gestion de portefeuille** : Décisions commerciales pour
   un portefeuille d'équipements connectés ; gestion quotidienne du
   portefeuille avec les équipes des ventes, de la R&D et de la validation.
-- **Analyse concurrentielle** : Évaluation continue des offres concurrentes
+- **Analyse comparative** : Évaluation continue des offres concurrentes
   sur la valeur client, le coût total de possession et le positionnement
   marché ; utilisation des résultats pour affiner le positionnement produit
   et les priorités de mise sur le marché.

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Analyse concurrentielle publique : trois purificateurs d'air, trois stratégies"
-description: "Analyse concurrentielle de trois purificateurs d'air grand public, réalisée uniquement à partir des spécifications publiées — et les décisions relatives aux produits qu'elle permettrait d'éclairer."
+title: "Analyse comparative publique : trois purificateurs d'air, trois stratégies"
+description: "Analyse comparative de trois purificateurs d'air grand public, réalisée uniquement à partir des spécifications publiées — et les décisions relatives aux produits qu'elle permettrait d'éclairer."
 permalink: /fr/case-studies/public-teardown-air-purifiers/
 lang: fr
 ---
@@ -14,7 +14,7 @@ lang: fr
 > les projets d'aucun employeur.
 
 
-> **En bref :** **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies de distribution bien établies. **Mon rôle :** chef de produit réalisant l'analyse concurrentielle. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse concurrentielle et positionnement produit.
+> **En bref :** **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies de distribution bien établies. **Mon rôle :** chef de produit réalisant l'analyse comparative. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse comparative et positionnement produit.
 
 **Question :** si je devais positionner un nouveau produit connecté dédié à
 la qualité de l'air, que m'apprendrait l'offre actuellement en rayon ?
@@ -23,7 +23,7 @@ J'ai comparé trois purificateurs d'air largement commercialisés, IKEA
 STARKVIND, Xiaomi Smart Air Purifier 4 Lite et Levoit Core 300S, en
 m'appuyant uniquement sur les informations publiées par leurs fabricants.
 
-> Une analyse concurrentielle n'a d'intérêt que si elle modifie une décision.
+> Une analyse comparative n'a d'intérêt que si elle modifie une décision.
 > Celle-ci se termine donc par des décisions, et pas seulement par un tableau.
 
 ## Les chiffres publiés
@@ -143,5 +143,5 @@ promotions.
 
 ## Compétences démontrées
 
-Analyse concurrentielle · Normalisation des spécifications · Analyse des prix
+Analyse comparative · Normalisation des spécifications · Analyse des prix
 et du coût d'utilisation · Positionnement · Cadrage de décisions fondé sur les faits

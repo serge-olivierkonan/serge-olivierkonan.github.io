@@ -136,7 +136,7 @@ Part des fuites confirmées signalées d'abord par les événements du module,
 fausses alarmes par millier de compteurs et par mois, complétude des données
 après coupure (part des manques récupérés par le rattrapage), temps
 d'intégration du flux de données par un nouvel opérateur, écart du modèle
-d'autonomie lors des essais terrain, et part du parc qui remonte des données
+d'autonomie lors des essais sur le terrain, et part du parc qui remonte des données
 sous la version courante du contrat.
 
 ## Leçons

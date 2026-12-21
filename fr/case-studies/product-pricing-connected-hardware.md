@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution"
-description: "Exercice fictif de tarification d'un équipement connecté : coûts, prix par paliers, cascade des marges partenaires, analyse concurrentielle et règles de protection de la marge."
+description: "Exercice fictif de tarification d'un équipement connecté : coûts, prix par paliers, cascade des marges partenaires, analyse comparative et règles de protection de la marge."
 permalink: /fr/case-studies/product-pricing-connected-hardware/
 lang: fr
 ---
@@ -40,7 +40,7 @@ jusqu'à l'application simultanée des remises partenaires, d'un mouvement de de
 et d'une hausse de composant. Le prix doit survivre au mauvais trimestre, pas
 seulement au plan de lancement.
 
-## L'analyse concurrentielle fixe le plafond
+## L'analyse comparative fixe le plafond
 
 Une analyse comparative basée sur les données publiques compare l'autonomie, options radio, protection,
 temps d'installation et garantie. Si les concurrents se situent entre 49 €

@@ -95,7 +95,7 @@ Conception fictive en niveaux de cadence : données de consommation de routine
 comptent, limites strictes de réémission pour qu'un problème de couverture ne
 consomme pas silencieusement des années de batterie.
 
-Le modèle d'autonomie est une prévision vivante. Les essais terrain mesurent
+Le modèle d'autonomie est une prévision vivante. Les essais sur le terrain mesurent
 nombre de trames, taux de réémission, exposition thermique et fréquence des
 alarmes par rapport au modèle ; le chef de produit pilote l'examen des écarts avant l'écriture des promesses de lancement.
 
@@ -120,8 +120,7 @@ d'installation et formulation de fin de support. Assemblées après coup, les pr
 ## Indicateurs de succès dans le scénario
 
 Taux de réussite de la conformité et de l'intégration, délai d'intégration d'un nouveau
-système central, latence des alarmes, écart du modèle d'autonomie en essais
-terrain, délai de tri des vulnérabilités, exhaustivité de la documentation, et part des
+système central, latence des alarmes, écart du modèle d'autonomie en essais sur le terrain, délai de tri des vulnérabilités, exhaustivité de la documentation, et part des
 compteurs encore lisibles en relève mobile pendant les coupures du réseau
 fixe.
 
