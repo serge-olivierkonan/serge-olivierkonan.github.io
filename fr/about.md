@@ -47,7 +47,7 @@ d'approvisionnement, de vente et de support.
 
 **Connectivité et interopérabilité**
 
-LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · Configuration NFC ·
+LPWAN · LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · Configuration NFC ·
 AMI/AMR · Collecte en réseau fixe et relève mobile · AMR/AMI hybride ·
 Cas d'usage eau non facturée
 

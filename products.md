@@ -11,6 +11,10 @@ water meters into connected data points for utilities. The products below
 are public; descriptions are drawn from the manufacturer's published
 datasheets, linked under each product.
 
+My scope is the device itself: everything that happens in the module, up
+to the point where the data leaves it. What happens after that belongs to
+the platform teams I partner with.
+
 ## Cyble VE4-ITR / Cyble SM4
 
 <div class="product-gallery">

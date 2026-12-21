@@ -16,7 +16,7 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
   plan de cycle de vie qui restent pertinents des années après l'installation.</p>
   <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> : cycle de vie, tarification et
   mise sur le marché internationale.</p>
-  <p>Comptage intelligent et opérateurs de réseaux · LoRaWAN, Sigfox, wM-Bus et WiZE ·
+  <p>Comptage intelligent et opérateurs de réseaux · LPWAN (LoRaWAN, Sigfox, wM-Bus et WiZE) ·
   Interopérabilité OMSv4 · Sécurité produit et conformité européenne</p>
   <p class="hero-actions">
     <a class="btn-primary" href="{{ "/fr/case-studies/" | relative_url }}">Voir les études de cas ↗</a>

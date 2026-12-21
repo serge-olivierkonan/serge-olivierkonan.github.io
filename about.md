@@ -39,7 +39,7 @@ with engineering, manufacturing, supply chain, sales and support teams.
 
 **Connectivity and interoperability**
 
-LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · NFC configuration ·
+LPWAN · LoRaWAN · Sigfox · wM-Bus / EN 13757 · WiZE · OMSv4 · NFC configuration ·
 AMI/AMR · Fixed-network and walk-by/drive-by collection · Hybrid AMR/AMI ·
 Non-revenue water use cases
 

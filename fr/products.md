@@ -13,6 +13,10 @@ données connectés pour les distributeurs d'eau. Les produits ci-dessous
 sont publics ; les descriptions proviennent des fiches techniques publiées
 par le fabricant, liées sous chaque produit.
 
+Mon périmètre, c'est l'équipement lui-même : tout ce qui se passe dans le
+module, jusqu'au point où les données le quittent. Ce qui se passe ensuite
+relève des équipes plateforme avec lesquelles je travaille.
+
 ## Cyble VE4-ITR / Cyble SM4
 
 <div class="product-gallery">

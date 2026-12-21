@@ -12,7 +12,7 @@ title: Home
   that still make sense years after installation.</p>
   <p class="hero-role"><strong>Product Manager · Connected devices &amp; IoT</strong>: lifecycle and pricing, together with
   international go-to-market.</p>
-  <p>Smart metering and utilities · LoRaWAN, Sigfox, wM-Bus and WiZE ·
+  <p>Smart metering and utilities · LPWAN (LoRaWAN, Sigfox, wM-Bus and WiZE) ·
   OMSv4 interoperability · Product security and EU compliance</p>
   <p class="hero-actions">
     <a class="btn-primary" href="{{ "/case-studies/" | relative_url }}">Read the case studies ↗</a>
