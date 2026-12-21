@@ -16,9 +16,8 @@ Six habitudes qui guident chacune de mes décisions produit.
 
 Les équipements connectés vivent dans des regards, des sous-sols, des locaux
 techniques et des logements — pas dans des présentations. Je pars de
-l'endroit où le produit fonctionnera réellement, de qui l'installe, de qui
-l'assiste, et de ce qui se passe quand il tombe en panne. Des exigences qui
-ignorent cette réalité deviennent des rappels et des retours.
+l'endroit où le produit fonctionnera réellement, de qui l'installe, de qui assure son assistance, et de ce qui se passe quand il tombe en panne. Des exigences qui
+ignorent cette réalité se traduisent par de nouvelles interventions et des retours de produits.
 
 ## 2. Rendre les arbitrages explicites
 
@@ -32,8 +31,7 @@ vie, la marge et la complexité ?*
 ## 3. Traiter la tarification comme une décision produit
 
 Le prix se construit à partir du coût total et de l'économie des canaux de distribution,
-puis se teste face au positionnement concurrentiel et à la disposition à
-payer, marché par marché. La question n'est jamais seulement « quelle marge
+puis se teste face au positionnement concurrentiel et au consentement à payer, marché par marché. La question n'est jamais seulement « quelle marge
 voulons-nous ? », mais « quel prix gagne ici, face à cette alternative, tout
 en laissant un portefeuille qui vaut la peine d'être géré ? »
 
@@ -85,7 +83,7 @@ exercices fictifs et des sources publiques.
 - Coordination des exigences d'interopérabilité, de sécurité produit et de
   conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
   préparation au Cyber Resilience Act
-- Je construis et j'évalue les business cases pendant et après l'exécution
+- J'élabore et j'évalue les business cases pendant et après l'exécution
   des projets, avec des rapports et des revues de performance réguliers.
 
 ### Spécialiste support technique (L3) : comptage connecté et logiciels pour les opérateurs de réseaux
@@ -94,9 +92,9 @@ exercices fictifs et des sources publiques.
   bases de données et réseaux sur des déploiements mondiaux.
 - Installation, maintenance et administration de systèmes, applications et
   infrastructures, y compris bases SQL et environnements Windows/Azure
-- Investigation des problèmes produit et processus, développement de solutions
+- Analyse des problèmes liés aux produits et aux processus, développement de solutions
   techniques et participation aux phases bêta
 - Préparation de briefings, rapports et évaluations d'efficacité ; création et
   maintenance de la documentation produit et de formation
 - Formation des clients à la configuration, au diagnostic et à l'utilisation
-  des systèmes ; point d'escalade technique
+  des systèmes ; interlocuteur technique en cas d'escalade

@@ -10,8 +10,7 @@ Dans mon poste actuel, je gère un portefeuille de modules de communication
 pour compteurs d'eau résidentiels intelligents : des dispositifs radio sur
 batterie qui transforment les compteurs d'eau mécaniques en points de
 données connectés pour les distributeurs d'eau. Les produits ci-dessous
-sont publics ; les descriptions proviennent des fiches techniques publiées
-par le fabricant, liées sous chaque produit.
+sont publics ; les descriptions proviennent des fiches techniques publiées par le fabricant, dont les liens figurent sous chaque produit.
 
 Mon périmètre, c'est l'équipement lui-même : tout ce qui se passe dans le
 module, jusqu'au point où les données le quittent. Ce qui se passe ensuite
@@ -35,8 +34,7 @@ avec la R&D, la fabrication, la supply chain, les ventes et le support.
 
 C'est un produit résidentiel à fort volume, où les décisions de coût
 unitaire et d'autonomie, ainsi que de fabricabilité, se prennent à l'échelle de la
-production. Sa conception radio agile prend en charge la relève mobile
-et la collecte en réseau fixe, avec configuration locale NFC, construction
+production. Sa conception radio polyvalente permet aussi bien la relève mobile que la collecte en réseau fixe, avec configuration locale NFC, construction
 étanche IP68 et batterie longue durée pour les environnements de comptage
 difficiles.
 
@@ -54,9 +52,7 @@ difficiles.
   <button class="gallery-btn next" type="button" aria-label="Photo suivante">›</button>
 </div>
 
-Un émetteur radio compact pour compteurs d'eau, prenant en charge la
-relève à distance et la collecte de données IoT. J'ai géré ce produit
-établi jusqu'à sa transition de fin de vie : planification du retrait,
+Un émetteur radio compact pour compteurs d'eau, permettant la relève mobile (drive-by) et la collecte de données IoT. J'ai géré ce produit mature jusqu'à sa transition de fin de vie : planification du retrait,
 introduction du successeur et continuité pour le parc installé.
 
 [Page produit et fiche technique officielles](https://emea.itron.com/de/products/cyble-g3-itr)
@@ -104,7 +100,7 @@ approche en entretien.*
   ventes et du support sur les arbitrages qui définissent un équipement connecté :
   autonomie, connectivité, cadence des données et coût unitaire ; préparation
   des lettres produit, guides d'installation et supports de lancement.
-- **Transition de fin de vie** : Gestion de l'arrêt d'un module historique et
+- **Transition de fin de vie** : Gestion du retrait progressif d'un module d'ancienne génération et
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
   et l'obsolescence tout en assurant la continuité d'approvisionnement des
   clients.
@@ -135,14 +131,14 @@ approche en entretien.*
   mobile et collecte en réseau fixe, en équilibrant couverture, cadence des
   données, autonomie, continuité du parc installé et modèles d'exploitation
   des distributeurs.
-- **Cas d'usage données et alarmes** : Définition des exigences de données et
+- **Cas d'usage liés aux données et aux alarmes** : Définition des exigences de données et
   d'alarmes au-delà de la facturation, notamment profils de consommation,
   supervision des débits, reflux, fuites et événements de fraude, afin
   d'agir plus tôt sur les conditions terrain.
-- **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences module : alarmes fuite, reflux, manipulation et consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
+- **Eau non facturée et AMR/AMI hybride** — Traduction des cas d’usage des opérateurs de réseaux en exigences pour le module : alarmes de fuite, de reflux, de manipulation et de consommation anormale, granularité des données arbitrée avec l’autonomie, et relève mobile en secours du réseau fixe AMI pour migrer sans abandonner le parc installé.
 - **Prévisions, qualité et maintien en condition** : Alignement des prévisions
   de demande, de la continuité d'approvisionnement, du risque lié aux
-  stocks, des retours qualité terrain et des actions de maintien avec la
+  stocks, des retours du terrain sur la qualité et des actions de maintien avec la
   fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** : Décisions commerciales pour
   un portefeuille d'équipements connectés ; gestion quotidienne du

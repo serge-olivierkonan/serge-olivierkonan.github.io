@@ -12,8 +12,7 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
   <h1>Je transforme les arbitrages propres aux équipements connectés en <span class="hero-accent">produits durables.</span></h1>
   <p>Autonomie ou richesse des données. Coût ou fiabilité. Une plateforme ou de
   nombreux marchés.</p>
-  <p>Mon travail consiste à aligner ces tensions en un produit, un prix et un
-  plan de cycle de vie qui restent pertinents des années après l'installation.</p>
+  <p>Mon travail consiste à réconcilier ces tensions dans un produit, un prix et un plan de cycle de vie qui restent pertinents des années après l'installation.</p>
   <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> : cycle de vie, tarification et
   mise sur le marché internationale.</p>
   <p>Comptage intelligent et opérateurs de réseaux · LPWAN (LoRaWAN, Sigfox, wM-Bus et WiZE) ·
@@ -30,7 +29,7 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
 **Postes visés :** Chef de produit / Chef de projet / Analyste d'entreprise.<br>
 **Basé à :** Budapest, Hongrie.<br>
 **Langues :** français (langue maternelle), anglais (professionnel).<br>
-**Autorisation de travail :** titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou aide à la relocalisation requis pour les postes hors UE.<br>
+**Autorisation de travail :** titulaire d'une carte bleue européenne en Hongrie ; parrainage par l'employeur ou aide à l'installation requis pour les postes hors UE.<br>
 **Références :** références complètes disponibles sur demande.
 
 
@@ -70,8 +69,7 @@ transitions de fin de vie vécues par les clients comme une continuité.
 
 <div class="focus-card" markdown="1">
 
-**Interopérabilité, sécurité et conformité** — Standards ouverts, cycle de vie
-sécurisé des appareils et préparation réglementaire régionale pour des produits
+**Interopérabilité, sécurité et conformité** — Normes ouvertes, sécurisation des appareils tout au long de leur cycle de vie et préparation aux réglementations régionales pour des produits
 connectés devant s'intégrer dans des écosystèmes multi-fournisseurs des opérateurs de réseaux.
 
 </div>

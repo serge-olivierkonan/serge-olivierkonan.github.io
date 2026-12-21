@@ -10,7 +10,7 @@ description: "À propos de Serge-Olivier Konan, chef de produit équipements con
 
 ## Pour les recruteurs
 
-Chef de produit pour les équipements connectés et l'IoT, basé à Budapest. Français (langue maternelle) et anglais (professionnel). Titulaire d'une carte bleue européenne en Hongrie ; parrainage employeur ou aide à la relocalisation requis hors UE. Références complètes disponibles sur demande.
+Chef de produit pour les équipements connectés et l'IoT, basé à Budapest. Français (langue maternelle) et anglais (professionnel). Titulaire d'une carte bleue européenne en Hongrie ; parrainage par l'employeur ou aide à l'installation requis hors UE. Références complètes disponibles sur demande.
 
 ## La gestion de produit, du support technique au portefeuille
 
@@ -20,8 +20,7 @@ d'Ivoire, l'Inde et la Hongrie, où je suis aujourd'hui basé. Au fil de ce
 parcours, j'ai travaillé dans l'exploitation de réseaux télécoms (NOC), la
 sécurité publique, la sûreté aéroportuaire, les services financiers et les
 solutions de ville intelligente — des années à observer comment les systèmes
-se comportent sur le terrain, ce qui pose difficulté aux installateurs et aux
-exploitants, et ce que les clients demandent réellement.
+se comportent sur le terrain, les difficultés que rencontrent les installateurs et les exploitants, et ce que les clients demandent réellement.
 Chez Itron, cela signifiait un support de niveau 3 pour des plateformes de
 tête de réseau, de gestion des données de comptage et de ville intelligente
 (Saturne, DiVA, UtilityIQ, Streetlight.Vision), au service d'opérateurs en
@@ -35,11 +34,10 @@ d'assistance, ainsi qu'une communication traitée comme une partie du produit.
 Aujourd'hui, je me concentre sur les portefeuilles d'équipements connectés et
 d'IoT — stratégie produit, tarification, mise sur le marché internationale et
 gestion du cycle de vie, à l'échelle de l'Afrique, de l'Amérique du Nord, de
-la zone EMEA, de l'Europe du Sud-Est et de l'APAC, en travaillant en
-transversal avec les équipes d'ingénierie, de fabrication, de chaîne
+la zone EMEA, de l'Europe du Sud-Est et de l'APAC, en collaboration transversale avec les équipes d'ingénierie, de fabrication, de chaîne
 d'approvisionnement, de vente et de support.
 
-## Compétences et standards
+## Compétences et normes
 
 <div class="focus-grid">
 
@@ -65,7 +63,7 @@ Accès régional aux marchés
 
 <div class="focus-card skills-card" markdown="1">
 
-**Cycle de vie matériel**
+**Cycle de vie des équipements**
 
 Arbitrages autonomie/cadence des données · Conception IP68/environnementale ·
 Fabricabilité/DFM · Validation et essais terrain · Qualité/RMA et maintien

@@ -19,7 +19,7 @@ décrivent, ne renomment ni ne déguisent jamais de projets réels.
 <button type="button" class="case-filter" data-filter="lifecycle">Cycle de vie</button>
 <button type="button" class="case-filter" data-filter="platform">Plateforme / PRD</button>
 <button type="button" class="case-filter" data-filter="security">Sécurité et conformité</button>
-<button type="button" class="case-filter" data-filter="competitive">Analyse concurrentielle</button>
+<button type="button" class="case-filter" data-filter="competitive">Analyse comparative</button>
 </div>
 
 <div class="case-card" data-tags="platform" markdown="1">
@@ -39,9 +39,7 @@ questions ouvertes.
 ### [Fixer le prix d'un appareil connecté sans fragiliser les partenaires de distribution]({{ "/fr/case-studies/product-pricing-connected-hardware/" | relative_url }})
 *Exercice illustratif · ~5 min de lecture · Tarification · Paliers · Marge · Partenaires*
 
-Exercice fictif de tarification matérielle : coûts,
-paliers volume, partenaires et fonctionnalités, plafond concurrentiel, tests de
-stress et garde-fous de remise.
+Exercice fictif de tarification d'un équipement connecté : structure des coûts, paliers selon le volume, les partenaires et les fonctionnalités, prix plafond imposé par la concurrence, simulations de scénarios extrêmes et règles encadrant les remises.
 
 </div>
 
@@ -106,7 +104,7 @@ de migration téléchargeable.
 ### [Quand un composant critique disparaît]({{ "/fr/case-studies/component-obsolescence-response/" | relative_url }})
 *Exercice illustratif · ~6 min de lecture · Obsolescence · Business case · Risque*
 
-Un capteur fictif en source unique est arrêté :
+La production d'un capteur fictif approvisionné par un fournisseur unique s'arrête :
 mesurer le temps disponible, comparer cinq options de réponse, structurer le
 business case, et concevoir le prochain produit sans obsolescence subie.
 
