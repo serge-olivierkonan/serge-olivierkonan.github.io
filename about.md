@@ -69,8 +69,7 @@ sustaining
 **Commercial and operations**
 
 P&L · Pricing and currency effects · Forecasting/S&OP · Inventory and
-excess/obsolescence · Tender/RFP support · Channel enablement · Product
-letters and training
+excess/obsolescence · Tender/RFP support · Channel enablement · Product information letters and training/customer-facing materials
 
 </div>
 
