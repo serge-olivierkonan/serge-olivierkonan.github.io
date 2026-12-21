@@ -3,7 +3,7 @@ layout: page
 title: Produits
 permalink: /fr/products/
 lang: fr
-description: "Les équipements connectés que je gère, avec les liens vers les fiches techniques officielles : comptage intelligent, interopérabilité et sécurité produit."
+description: "Les équipements connectés que je gère, avec les liens vers les fiches techniques officielles : comptage intelligent, interopérabilité et sécurité des produits."
 ---
 
 Dans mon poste actuel, je gère un portefeuille de modules de communication
@@ -99,7 +99,7 @@ approche en entretien.*
   marché et alignement de la R&D, de la fabrication, de la supply chain, des
   ventes et du support sur les arbitrages qui définissent un équipement connecté :
   autonomie, connectivité, cadence des données et coût unitaire ; préparation
-  des lettres produit, guides d'installation et supports de lancement.
+  des lettres d'information produit, guides d'installation et supports de lancement.
 - **Transition de fin de vie** : Gestion du retrait progressif d'un module d'ancienne génération et
   de l'introduction de son successeur, en maîtrisant les stocks excédentaires
   et l'obsolescence tout en assurant la continuité d'approvisionnement des
@@ -116,15 +116,15 @@ approche en entretien.*
   les exigences radio, modèle de données, sécurité et gestion des clés pour
   une intégration dans des écosystèmes multi-fournisseurs, en réseau fixe
   comme en relève mobile.
-- **Sécurité produit et conformité réglementaire européenne** : Pilotage
+- **Sécurité des produits et conformité réglementaire européenne** : Pilotage
   transverse de la préparation aux exigences RED en matière de cybersécurité
   et au Cyber Resilience Act pour des modules de communication connectés, en
-  alignant sécurité produit, documentation technique, gestion des
+  alignant sécurité des produits, documentation technique, gestion des
   vulnérabilités et support du cycle de vie avec les équipes ingénierie,
   qualité, affaires réglementaires et support.
 - **Conformité régionale et accès aux marchés** — Coordination des exigences
   produit dans les cadres réglementaires européens et Asie-Pacifique :
-  spectre radio, CEM, sécurité produit, cybersécurité, substances, batteries
+  spectre radio, CEM, sécurité des produits, cybersécurité, substances, batteries
   et obligations de fin de vie.
 - **Décommissionnement et recyclage des équipements IoT** : Préparation du retrait sécurisé des équipements connectés : suppression des données et des clés, gestion des batteries, récupération des matériaux, filières DEEE/recyclage et communication client, pour une fin de vie qui protège les utilisateurs, les partenaires et l’environnement.
 - **Migration AMI/AMR** : Coordination des parcours de migration entre relève
@@ -142,7 +142,7 @@ approche en entretien.*
   fabrication, la supply chain, la qualité, les ventes et le support.
 - **Tarification et gestion de portefeuille** : Décisions commerciales pour
   un portefeuille d'équipements connectés ; gestion quotidienne du
-  portefeuille avec les équipes ventes, R&D et validation.
+  portefeuille avec les équipes des ventes, de la R&D et de la validation.
 - **Analyse concurrentielle** : Évaluation continue des offres concurrentes
   sur la valeur client, le coût total de possession et le positionnement
   marché ; utilisation des résultats pour affiner le positionnement produit

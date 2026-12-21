@@ -16,7 +16,7 @@ description: "Chef de produit pour les équipements connectés et l'IoT : cycle 
   <p class="hero-role"><strong>Chef de produit · Équipements connectés et IoT</strong> : cycle de vie, tarification et
   mise sur le marché internationale.</p>
   <p>Comptage intelligent et opérateurs de réseaux · LPWAN (LoRaWAN, Sigfox, wM-Bus et WiZE) ·
-  Interopérabilité OMSv4 · Sécurité produit et conformité européenne</p>
+  Interopérabilité OMSv4 · Sécurité des produits et conformité européenne</p>
   <p class="hero-actions">
     <a class="btn-primary" href="{{ "/fr/case-studies/" | relative_url }}">Voir les études de cas ↗</a>
     <a class="btn-secondary" href="{{ "/fr/about/" | relative_url }}">À propos et contact</a>
@@ -89,7 +89,7 @@ connectés devant s'intégrer dans des écosystèmes multi-fournisseurs des opé
 ### [Sécurisé dès la conception, ouvert par défaut]({{ "/fr/case-studies/secure-open-metering-module/" | relative_url }})
 
 *Exercice illustratif.* Un module fictif de comptage d'eau préparé aux exigences
-européennes de sécurité produit et à l'interopérabilité OMS sur LoRaWAN, sans
+européennes de sécurité des produits et à l'interopérabilité OMS sur LoRaWAN, sans
 épuiser son budget d'autonomie.
 
 > **Pourquoi des exercices illustratifs ?** Mes projets professionnels sont

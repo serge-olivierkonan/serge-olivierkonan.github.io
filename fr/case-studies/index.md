@@ -3,7 +3,7 @@ layout: page
 title: Études de cas
 permalink: /fr/case-studies/
 lang: fr
-description: "Études de cas illustratives et analyses fondées sur des sources publiques : tarification, sécurité produit, interopérabilité et fin de vie d'équipements connectés."
+description: "Études de cas illustratives et analyses fondées sur des sources publiques : tarification, sécurité des produits, interopérabilité et fin de vie d'équipements connectés."
 ---
 
 Mon travail de projet est couvert par un accord de confidentialité : ces
@@ -49,7 +49,7 @@ Exercice fictif de tarification d'un équipement connecté : structure des coût
 *Exercice illustratif · ~6 min de lecture · Cybersécurité RED · CRA · OMS/LoRaWAN · Interopérabilité*
 
 Un module fictif de comptage d'eau préparé aux exigences
-européennes de sécurité produit et à la collecte ouverte en réseau fixe, sans
+européennes de sécurité des produits et à la collecte ouverte en réseau fixe, sans
 épuiser son budget d'autonomie.
 
 </div>

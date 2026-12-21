@@ -12,7 +12,7 @@ lang: fr
 > le travail d'aucun employeur.
 
 
-> **En bref :** **Problème :** combiner interopérabilité ouverte, exigences européennes de sécurité produit et longue autonomie dans un seul module. **Mon rôle :** chef de produit du module. **Décisions clés :** traiter sécurité, interopérabilité et autonomie comme une seule décision de conception précoce, avec une checklist de préparation. **Pertinent pour :** sécurité produit, conformité européenne et comptage intelligent.
+> **En bref :** **Problème :** combiner interopérabilité ouverte, exigences européennes de sécurité des produits et longue autonomie dans un seul module. **Mon rôle :** chef de produit du module. **Décisions clés :** traiter sécurité, interopérabilité et autonomie comme une seule décision de conception précoce, avec une checklist de préparation. **Pertinent pour :** sécurité des produits, conformité européenne et comptage intelligent.
 
 **Scénario :** l'« AquaLink One » fictif est un module clipsable étanche, sur
 batterie, qui transforme un compteur d'eau mécanique en point de données
@@ -20,11 +20,11 @@ connecté. Vendu aux opérateurs de réseaux d'eau par l'intermédiaire d'un ré
   distributeurs. Trois exigences
 en tension : passer d'une relève mobile propriétaire à une collecte en réseau
 fixe ouverte, répondre à des attentes européennes croissantes en matière de
-sécurité produit, et protéger une longue durée de vie sur le terrain avec une
+sécurité des produits, et protéger une longue durée de vie sur le terrain avec une
 seule batterie.
 
 > La conformité n'est pas un test de fin de parcours. Pour un module connecté,
-> sécurité, interopérabilité et autonomie forment une seule décision produit,
+> sécurité, interopérabilité et autonomie forment une seule décision de conception,
 > prise tôt ou payée tard.
 
 ## Trois horloges

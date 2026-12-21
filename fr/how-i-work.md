@@ -6,7 +6,7 @@ lang: fr
 description: "Ma méthode de chef de produit : découverte continue, arbitrages explicites, tarification et gestion du cycle de vie des équipements connectés."
 ---
 
-Six habitudes qui guident chacune de mes décisions produit.
+Six habitudes qui guident chacune de mes décisions relatives aux produits.
 
 <img src="{{ "/assets/images/continuous-discovery-fr.webp" | relative_url }}" alt="Boucle de découverte continue du cycle de vie" style="display:block;width:min(92vw,520px);height:auto;margin:18px auto;">
 
@@ -55,7 +55,7 @@ anglais, pour le public qui doit réellement agir à partir d'eux.
 
 Un module connecté réussit lorsqu'il peut être intégré, sécurisé et
 commercialisé sur différents marchés pendant une longue durée de vie sur le
-terrain. Je traite les standards ouverts et la sécurité produit, ainsi que les
+terrain. Je traite les standards ouverts et la sécurité des produits, ainsi que les
 exigences réglementaires régionales, comme des exigences produit dès le départ, et non
 comme des contrôles de fin de parcours : interopérabilité avec des écosystèmes
 multi-fournisseurs, gestion sécurisée des clés et des vulnérabilités,
@@ -74,14 +74,12 @@ exercices fictifs et des sources publiques.
 
 - Pilotage du cycle de vie complet des produits, des feuilles de route et de
   la stratégie, des exigences et du développement jusqu'à la fin de vie
-- Collaboration transverse avec les équipes ventes, offres, ingénierie et
-  services professionnels pour aligner les développements sur les exigences
+- Collaboration transverse avec les équipes des ventes, des offres, de l'ingénierie et des services professionnels pour aligner les développements sur les exigences
   du marché
 - Communication interne et externe sur le portefeuille ; présentation des
   produits aux clients potentiels et représentation lors d'événements du
   secteur
-- Coordination des exigences d'interopérabilité, de sécurité produit et de
-  conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
+- Coordination des exigences d'interopérabilité, de sécurité des produits et de conformité régionale, notamment LoRaWAN, OMSv4, cybersécurité RED et
   préparation au Cyber Resilience Act
 - J'élabore et j'évalue les business cases pendant et après l'exécution
   des projets, avec des rapports et des revues de performance réguliers.

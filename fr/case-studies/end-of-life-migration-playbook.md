@@ -67,7 +67,7 @@ de déstockage imposées tardivement.
 |---|---|---|
 | 1. Décider | T-12 mois | Confirmer les critères de préparation du successeur ; évaluer le risque lié aux stocks ; convenir de l'horizon de support pour le parc installé |
 | 2. Préparer | T-9 | Segmenter les clients et les canaux ; rédiger les communications ; geler les modifications non essentielles du produit en fin de vie |
-| 3. Annoncer | T-6 | Lettre produit aux canaux et aux comptes clés ; parcours de migration et dates ; briefing des installateurs |
+| 3. Annoncer | T-6 | Lettre d'information produit aux canaux et aux comptes clés ; parcours de migration et dates ; briefing des installateurs |
 | 4. Migrer | T-6 à T-1 | Montée en puissance du successeur par segment ; fenêtre de dernière commande ; revue hebdomadaire des stocks et des commandes |
 | 5. Retirer | T | Clôture des dernières commandes ; dernière série de production dimensionnée selon la demande confirmée, plus les pièces de rechange |
 | 6. Assurer le support | T à T+36 | Pièces de rechange, réparations et maintenance logicielle selon l'horizon publié ; rappel annuel avant la fin de chaque étape de support |

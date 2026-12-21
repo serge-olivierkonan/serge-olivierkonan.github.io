@@ -53,7 +53,7 @@ Cas d'usage eau non facturée
 
 <div class="focus-card skills-card" markdown="1">
 
-**Sécurité produit et conformité**
+**Sécurité des produits et conformité**
 
 Cybersécurité RED · Préparation au Cyber Resilience Act · Gestion sécurisée
 des clés · Cycle de vie des vulnérabilités · Documentation technique ·
