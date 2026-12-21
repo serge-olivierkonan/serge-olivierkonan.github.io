@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Analyse comparative publique : trois purificateurs d'air, trois stratégies"
+title: "Analyse comparative : trois purificateurs d'air, trois stratégies"
 description: "Analyse comparative de trois purificateurs d'air grand public, réalisée uniquement à partir des spécifications publiées — et les décisions relatives aux produits qu'elle permettrait d'éclairer."
 permalink: /fr/case-studies/public-teardown-air-purifiers/
 lang: fr

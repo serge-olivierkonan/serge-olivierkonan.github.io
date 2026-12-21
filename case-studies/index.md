@@ -65,7 +65,7 @@ can turn readings into leak investigations and maintenance decisions.
 
 <div class="case-card" data-tags="competitive pricing" markdown="1">
 
-### [Public teardown: three air purifiers, three strategies]({{ "/case-studies/public-teardown-air-purifiers/" | relative_url }})
+### [Product teardown: three air purifiers, three strategies]({{ "/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Public-source exercise · ~5 min read · Teardown · Pricing · Competitive analysis*
 
 IKEA, Xiaomi, and Levoit compared on published

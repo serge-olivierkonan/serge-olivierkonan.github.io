@@ -68,7 +68,7 @@ en recherches de fuites et en décisions de maintenance.
 
 <div class="case-card" data-tags="competitive pricing" markdown="1">
 
-### [Analyse comparative publique : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
+### [Analyse comparative : trois purificateurs d'air, trois stratégies]({{ "/fr/case-studies/public-teardown-air-purifiers/" | relative_url }})
 *Exercice sur sources publiques · ~6 min de lecture · Analyse · Tarification · Concurrence*
 
 IKEA, Xiaomi et Levoit comparés sur leurs

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Public teardown: three air purifiers, three strategies"
+title: "Product teardown: three air purifiers, three strategies"
 description: "A competitive teardown of three retail air purifiers using only published specifications — and the product decisions the analysis would inform."
 permalink: /case-studies/public-teardown-air-purifiers/
 lang: en
