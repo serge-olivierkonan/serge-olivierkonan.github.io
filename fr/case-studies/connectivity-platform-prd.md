@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "PRD : plateforme de connectivité"
-description: "Un document d'exigences produit fictif pour une plateforme de gestion des équipements : personas, cas d'usage, exigences, indicateurs et déploiement."
+description: "Exemple fictif de document d'exigences produit (PRD) pour une plateforme de gestion des équipements : personas, cas d'usage, exigences, indicateurs et déploiement."
 permalink: /fr/case-studies/connectivity-platform-prd/
 lang: fr
 ---

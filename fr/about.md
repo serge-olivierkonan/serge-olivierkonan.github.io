@@ -66,7 +66,7 @@ Accès régional aux marchés
 **Cycle de vie des équipements**
 
 Arbitrages autonomie/cadence des données · Conception IP68/environnementale ·
-Fabricabilité/DFM · Validation et essais terrain · Qualité/RMA et maintien
+Conception pour la fabrication (DFM) · Validation et essais sur le terrain · Qualité/RMA et maintien
 en condition
 
 </div>
@@ -101,8 +101,8 @@ partenaires de distribution · Lettres produit et formation
 
 ## Langues
 
-- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="French flag" width="20" height="13" style="vertical-align:-2px;"> **Français** : langue maternelle
-- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="UK flag" width="20" height="13" style="vertical-align:-2px;"> **Anglais** : professionnel
+- <img src="{{ "/assets/images/flag-fr.png" | relative_url }}" alt="Drapeau français" width="20" height="13" style="vertical-align:-2px;"> **Français** : langue maternelle
+- <img src="{{ "/assets/images/flag-gb.png" | relative_url }}" alt="Drapeau britannique" width="20" height="13" style="vertical-align:-2px;"> **Anglais** : professionnel
 
 ## Contact
 
