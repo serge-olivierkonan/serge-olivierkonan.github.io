@@ -225,6 +225,18 @@ a:visited { color: #5b4a8a; }
   }
 }
 
+/* Footer share row (Dec 2026): hand-written share links, no third-party widget */
+.share-row { text-align: center; margin: 26px 0 6px; }
+.share-label { color: #cfc9e8; font-size: 15px; letter-spacing: 0.04em; margin: 0 0 12px; }
+.share-buttons { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.share-btn { width: 46px; height: 46px; padding: 0; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.45); background: transparent; display: inline-flex; align-items: center; justify-content: center; color: #ffffff; text-decoration: none; cursor: pointer; }
+.share-btn:hover { border-color: $cyan; color: $cyan; text-decoration: none; }
+.share-btn svg { width: 21px; height: 21px; fill: currentColor; }
+.share-btn .icon-check { display: none; }
+.share-btn.copied { border-color: $cyan; color: $cyan; }
+.share-btn.copied .icon-check { display: block; }
+.share-btn.copied .icon-link { display: none; }
+
 /* Tablet band: with seven menu items the desktop nav wraps here; keep each
    label whole and tighten spacing so it wraps between items, never inside
    a label (Dec 2026) */

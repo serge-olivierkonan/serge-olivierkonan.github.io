@@ -35,6 +35,23 @@
       <strong><a href="{{ "/privacy/" | relative_url }}">Privacy</a></strong>
       {%- endif -%}
     </p>
+    {%- assign share_url = page.url | absolute_url -%}
+    {%- assign share_title = page.title | default: site.title -%}
+    {%- if is_fr -%}
+    {%- assign share_body = "À découvrir : " | append: share_url -%}
+    {%- else -%}
+    {%- assign share_body = "Check this out: " | append: share_url -%}
+    {%- endif -%}
+    <div class="share-row">
+      <p class="share-label">{%- if is_fr -%}Partager cette page{%- else -%}Share this page{%- endif -%}</p>
+      <div class="share-buttons">
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" aria-label="{%- if is_fr -%}Partager sur LinkedIn{%- else -%}Share on LinkedIn{%- endif -%}"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22V8.09zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09z"/></svg></a>
+        <a class="share-btn" href="https://wa.me/?text={{ share_title | append: ' ' | append: share_url | url_encode }}" aria-label="{%- if is_fr -%}Partager sur WhatsApp{%- else -%}Share on WhatsApp{%- endif -%}"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg></a>
+        <a class="share-btn" href="https://www.threads.net/intent/post?text={{ share_title | append: ' ' | append: share_url | url_encode }}" aria-label="{%- if is_fr -%}Partager sur Threads{%- else -%}Share on Threads{%- endif -%}"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+        <a class="share-btn" href="mailto:?subject={{ share_title | url_encode }}&amp;body={{ share_body | url_encode }}" aria-label="{%- if is_fr -%}Partager par e-mail{%- else -%}Share by email{%- endif -%}"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.35L3.1 6h17.8L12 12.35zM21 8.24l-9 6.43-9-6.43V18h18V8.24z"/></svg></a>
+        <button class="share-btn share-copy" type="button" aria-label="{%- if is_fr -%}Copier le lien{%- else -%}Copy link{%- endif -%}"><svg class="icon-link" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.59 13.41a1 1 0 0 0 1.41 1.41l4.24-4.24a5 5 0 1 0-7.07-7.07L7.4 5.28a1 1 0 1 0 1.42 1.42l1.77-1.77a3 3 0 1 1 4.24 4.24l-4.24 4.24zM13.41 10.59a1 1 0 0 0-1.41-1.41L7.76 13.42a5 5 0 1 0 7.07 7.07l1.77-1.77a1 1 0 1 0-1.42-1.42l-1.77 1.77a3 3 0 1 1-4.24-4.24l4.24-4.24z"/></svg><svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.55 15.89l-3.4-3.4a1 1 0 0 0-1.41 1.41l4.1 4.1a1 1 0 0 0 1.42 0l9.7-9.7a1 1 0 1 0-1.42-1.41l-9 9z"/></svg></button>
+      </div>
+    </div>
     <p style="text-align:center; font-size:0.85em; opacity:0.75;">
       {%- if is_fr -%}
       © {{ site.time | date: '%Y' }} Serge-Olivier Konan. Tous droits réservés.
@@ -66,4 +83,13 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 });
+  var copyBtn = document.querySelector('.share-copy');
+  if (copyBtn && navigator.clipboard) {
+    copyBtn.addEventListener('click', function () {
+      navigator.clipboard.writeText(window.location.href).then(function () {
+        copyBtn.classList.add('copied');
+        setTimeout(function () { copyBtn.classList.remove('copied'); }, 1600);
+      }).catch(function () {});
+    });
+  }
 </script>
