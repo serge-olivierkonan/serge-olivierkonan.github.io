@@ -16,7 +16,8 @@ lang: fr
 
 **Scénario :** l'« AquaLink One » fictif est un module clipsable étanche, sur
 batterie, qui transforme un compteur d'eau mécanique en point de données
-connecté. Vente aux distributeurs d'eau via des distributeurs. Trois exigences
+connecté. Vendu aux opérateurs de réseaux d'eau par l'intermédiaire d'un réseau de
+  distributeurs. Trois exigences
 en tension : passer d'une relève mobile propriétaire à une collecte en réseau
 fixe ouverte, répondre à des attentes européennes croissantes en matière de
 sécurité produit, et protéger une longue durée de vie sur le terrain avec une
@@ -49,8 +50,8 @@ d'autonomie.
 Premier artefact : un tableau de traçabilité, pas une présentation. Chaque
 obligation publique devient une exigence produit avec un responsable et un
 type de preuve : spectre radio, CEM et sécurité ; protection du réseau ;
-protection des données personnelles ; protection contre la fraude ; processus
-de réception et de divulgation des vulnérabilités ; processus d'inventaire des
+protection des données personnelles ; protection contre la fraude ; processus de réception des signalements et de divulgation des
+  vulnérabilités ; processus d'inventaire des
 composants et logiciels ; documentation technique ; période de support et
 communication de fin de support.
 
@@ -66,7 +67,7 @@ vers le distributeur ou son prestataire, installation et activation,
 fonctionnement normal, gestion des alarmes, changement de configuration,
 transfert de propriété, désinstallation et élimination.
 
-À chaque étape : quel actif est en risque, qui pourrait l'attaquer, quel impact
+À chaque étape : quel actif est exposé, qui pourrait l'attaquer, quel impact
 sur la facturation, la vie privée, la confiance réseau ou les opérations
 terrain, et quel contrôle est proportionné pour un appareil basse
 consommation ? La dépense de sécurité reste ainsi concentrée là où se trouve
@@ -76,10 +77,10 @@ réellement le risque.
 
 Les standards ouverts échouent dans les détails. Le contrat
 d'interopérabilité fictif définit les points de données OMS et leurs unités,
-la sémantique des alarmes, le comportement d'horloge, les rôles de gestion des
+la sémantique des alarmes, le comportement de l'horloge, les rôles de gestion des
 clés, l'adhésion et la réadhésion au réseau, le comportement en relève mobile
 de secours, et ce qu'un système central tiers doit recevoir pour facturer et
-exploiter sans couche de traduction fournisseur.
+exploiter sans couche de traduction du fournisseur.
 
 Les tests de conformité sont nécessaires, pas suffisants. Le plan inclut aussi
 des tests d'intégration multi-fournisseurs : autre serveur réseau, autre
@@ -96,16 +97,14 @@ consomme pas silencieusement des années de batterie.
 
 Le modèle d'autonomie est une prévision vivante. Les essais terrain mesurent
 nombre de trames, taux de réémission, exposition thermique et fréquence des
-alarmes par rapport au modèle ; le chef de produit porte la discussion sur les
-écarts avant l'écriture des promesses de lancement.
+alarmes par rapport au modèle ; le chef de produit pilote l'examen des écarts avant l'écriture des promesses de lancement.
 
 ## Étape 5 : concevoir les preuves
 
 Preuves planifiées avant le début des tests : traçabilité des exigences,
 rapports de test, processus d'inventaire des composants et logiciels,
 registres de tri des vulnérabilités, documentation de sécurité client, guides
-d'installation et formulation de fin de support. Assemblées après coup, les
-preuves transforment les lacunes en risque de calendrier.
+d'installation et formulation de fin de support. Assemblées après coup, les preuves transforment les lacunes en risque de retard.
 
 ## Arbitrages
 
@@ -113,15 +112,16 @@ preuves transforment les lacunes en risque de calendrier.
 |---|---|---|
 | Protocole propriétaire ou standards ouverts | Standards ouverts d'abord, AMR/AMI hybride | Les distributeurs achètent des écosystèmes et des options de sortie, pas seulement des appareils |
 | Données fréquentes ou autonomie | Niveaux de cadence et alarmes priorisées | Valeur facturation et fuite sans dépenser la durée de vie en trames de routine |
-| Capacité de sécurité ou coût unitaire | Sécurité dans les exigences, contrôles proportionnés | Rénover la confiance coûte plus cher que la concevoir |
+| Capacité de sécurité ou coût unitaire | Sécurité dans les exigences, contrôles proportionnés | Restaurer la confiance après coup coûte plus cher que la concevoir dès le
+  départ |
 | Conception mondiale unique ou variantes régionales | Socle commun, variantes seulement si le spectre ou l'approbation l'impose | La complexité est un coût de cycle de vie, pas seulement de lancement |
 | Périmètre de certification ou calendrier | Plan de preuves avant réservation des tests | Les preuves tardives déplacent les dates plus que l'ingénierie tardive |
 
 ## Indicateurs de succès dans le scénario
 
-Taux de réussite conformité et intégration, délai d'intégration d'un nouveau
+Taux de réussite de la conformité et de l'intégration, délai d'intégration d'un nouveau
 système central, latence des alarmes, écart du modèle d'autonomie en essais
-terrain, délai de tri des vulnérabilités, complétude documentaire, et part des
+terrain, délai de tri des vulnérabilités, exhaustivité de la documentation, et part des
 compteurs encore lisibles en relève mobile pendant les coupures du réseau
 fixe.
 

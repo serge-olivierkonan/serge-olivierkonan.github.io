@@ -14,7 +14,7 @@ lang: fr
 > les projets d'aucun employeur.
 
 
-> **En bref :** **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies retail établies. **Mon rôle :** chef de produit réalisant l'analyse concurrentielle. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse concurrentielle et positionnement produit.
+> **En bref :** **Problème :** positionner un nouveau produit connecté de qualité de l'air face à trois stratégies de distribution bien établies. **Mon rôle :** chef de produit réalisant l'analyse concurrentielle. **Décisions clés :** comparer uniquement les spécifications et prix publiés, puis transformer les constats en décisions de positionnement. **Pertinent pour :** analyse concurrentielle et positionnement produit.
 
 **Question :** si je devais positionner un nouveau produit connecté dédié à
 la qualité de l'air, que m'apprendrait l'offre actuellement en rayon ?
@@ -80,14 +80,13 @@ Xiaomi et Levoit se connectent directement à leurs applications et aux
 assistants vocaux. Le pilotage par application d'IKEA nécessite un hub
 séparé — un choix d'écosystème rationnel pour IKEA, mais un achat et une
 étape d'installation supplémentaires pour quiconque est extérieur à cet
-écosystème. Par ailleurs, les réglages bas les plus silencieux publiés
+écosystème. Par ailleurs, les niveaux sonores minimaux publiés
 (24 dB pour IKEA et Levoit, contre 33,4 dB(A) en mode nuit pour Xiaomi)
 comptent davantage dans une chambre que n'importe quelle fonction
 d'application.
 
 *Décision éclairée :* si le produit nécessite un hub, l'indiquer sur
-l'emballage et tarifer l'ensemble ; s'il se connecte directement, le dire
-plus fort. Et ne jamais sacrifier le silence du mode nuit au profit des
+l'emballage et tarifer l'ensemble ; s'il se connecte directement, le mettre bien plus en avant. Et ne jamais sacrifier le silence du mode nuit au profit des
 fonctions de connectivité — c'est dans les chambres que vivent ces produits.
 
 ## Enseignement 4 : la cohérence des fiches techniques est un signal de confiance
@@ -104,15 +103,15 @@ mentionnée à côté de chaque chiffre de performance.
 
 ## Ce que j'en ferais
 
-Pour positionner un nouvel entrant fictif face à ce rayon, je :
+Pour positionner un nouvel entrant fictif face à ce rayon :
 
-1. **Concurrencerais sur le CADR vérifié par euro,** à un taux de
+1. **Miser sur le CADR vérifié par euro,** à un taux de
    renouvellement d'air annoncé, plutôt que sur les surfaces revendiquées.
-2. **Inclurais la filtration au charbon,** mais publierais le coût
+2. **Inclure la filtration au charbon,** mais publier le coût
    d'utilisation annuel en toute transparence.
-3. **Proposerais une connexion directe, sans hub,** en protégeant un mode
+3. **Proposer une connexion directe, sans hub,** en protégeant un mode
    nuit réellement silencieux.
-4. **Lancerais le produit là où les fiches techniques des acteurs en place
+4. **Lancer le produit là où les fiches techniques des acteurs en place
    sont les plus faibles** (la cohérence et l'honnêteté) plutôt que de
    déclencher une guerre des prix contre le CADR le moins cher.
 
@@ -145,5 +144,4 @@ promotions.
 ## Compétences démontrées
 
 Analyse concurrentielle · Normalisation des spécifications · Analyse des prix
-et du coût d'utilisation · Positionnement · Cadrage de décisions fondé sur
-les preuves
+et du coût d'utilisation · Positionnement · Cadrage de décisions fondé sur les faits

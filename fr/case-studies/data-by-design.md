@@ -38,7 +38,7 @@ données requises et le coût d'une donnée reçue trop tard, ou jamais :
   sur plusieurs nuits, et quels secteurs affichent un débit de nuit minimal
   en hausse ?
 - **Planification de la maintenance.** Quels équipements signalent une
-  batterie qui faiblit, des répétitions radio répétées ou une dérive de
+  batterie qui faiblit, des réémissions radio répétées ou une dérive de
   capteur, regroupés pour qu'une tournée traite une rue, pas un compteur ?
 - **Confiance dans la facturation.** L'opérateur peut-il prouver ce que le
   compteur a mesuré, quand il l'a mesuré, et si la valeur a été mesurée,
@@ -85,8 +85,7 @@ simple code d'alarme.
 
 Le volume d'alarmes est un indicateur produit, pas un accident. Un parc qui
 lève des milliers d'alarmes de mauvaise qualité apprend aux opérateurs à
-toutes les ignorer. La conception budgète donc les alarmes par millier de
-compteurs et suit le taux de fausses alarmes avec l'opérateur comme n'importe
+toutes les ignorer. La conception plafonne donc les alarmes par millier de compteurs et suit le taux de fausses alarmes avec l'opérateur comme n'importe
 quel autre indicateur de qualité.
 
 ## Étape 4 : faire de la qualité des données une partie des données
@@ -113,7 +112,7 @@ outils d'analyse s'accordent sur un contrat écrit unique : points de données
 et unités, résolution, codes d'événements et leur sémantique, indicateurs de
 qualité, et ce que chaque consommateur peut supposer. Le contrat est
 versionné, parce qu'un parc vit plus longtemps que n'importe quel modèle de
-données. Les équipements successeurs peuvent enregistrer davantage, mais le
+données. Les équipements de la génération suivante peuvent enregistrer davantage, mais le
 contrat énonce ce que les générations plus anciennes garantissent, et les
 analyses savent quelle génération a produit quelles données.
 
@@ -125,7 +124,7 @@ récent est une spécification pour un parc qui n'existe pas.
 
 | Tension | Décision fictive | Pourquoi |
 |---|---|---|
-| Granularité contre autonomie | Niveaux de cadence, salves événementielles | L'analyse du réseau sans dépenser la durée de vie sur des trames de routine |
+| Granularité contre autonomie | Niveaux de cadence, salves événementielles | L'analyse du réseau sans sacrifier la durée de vie sur des trames de routine |
 | Détection locale contre fausses alarmes | Ensemble d'événements restreint, preuves jointes, budget d'alarmes | Les opérateurs agissent sur les alarmes auxquelles ils font confiance |
 | Profondeur de rattrapage contre mémoire et coût unitaire | Conservation définie, ordre de récupération explicite | Les coupures créent des arriérés, pas des trous définitifs |
 | Modèle de données riche contre interopérabilité ouverte | Contrat aligné sur la sémantique des standards ouverts | Les opérateurs gardent le choix multi-fournisseurs et la possibilité de sortie |

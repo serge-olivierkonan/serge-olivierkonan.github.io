@@ -29,7 +29,7 @@ de la distribution, sur plusieurs marchés européens.
 Les occupants souhaitent un air intérieur plus sain, mais agissent rarement
 sur la base de données qu'ils ne savent pas interpréter. Les installateurs
 veulent un appareil qui s'appaire du premier coup, à chaque fois, et qui ne
-génère pas de rappels. L'entreprise souhaite une gamme de produits capable de
+génère pas de retours sur site. L'entreprise souhaite une gamme de produits capable de
 s'étendre à des catégories de capteurs adjacentes. Le produit de première
 génération doit donc être simple, fiable et tarifé de manière à ce que les
 deux canaux puissent y trouver leur compte.
@@ -57,7 +57,7 @@ quel segment, à quel coût en autonomie, en coût unitaire et en complexité ?*
 Les exigences incapables d'y répondre sont reportées à une génération
 ultérieure.
 
-## Arbitrages que je travaillerais
+## Arbitrages que j'examinerais
 
 - **Richesse des données contre autonomie :** échantillonner fréquemment,
   transmettre des synthèses ; n'alerter immédiatement qu'en cas de
@@ -90,12 +90,11 @@ de support comme partie intégrante du produit, et non après coup.
 ## Résultat du scénario
 
 Dans le scénario de base fictif, le produit atteint son volume de rentabilité
-inventé en deuxième année et gagne une feuille de route de deuxième
-génération. L'objet de l'exercice est le processus de décision : quels
+inventé en deuxième année et ouvre la voie à une feuille de route de deuxième génération. L'objet de l'exercice est le processus de décision : quels
 arbitrages ont été faits, quelles preuves les feraient évoluer, et ce qui
 serait mesuré dès le premier jour : taux d'activation, réussite de
-l'appairage, taux de rappels, distribution de l'autonomie sur le terrain et
-marge partenaire.
+l'appairage, taux de retours sur site, distribution de l'autonomie sur le terrain et
+marge par canal de distribution.
 
 ## Réflexion
 
@@ -109,4 +108,4 @@ aux exigences qui le brisent — est le vrai travail du chef de produit.
 
 Stratégie produit matériel · Gestion des exigences et des arbitrages ·
 Logique de tarification · Stratégie partenaires · Séquencement du lancement ·
-Réflexion cycle de vie
+Réflexion sur le cycle de vie

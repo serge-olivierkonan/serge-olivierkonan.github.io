@@ -8,7 +8,7 @@ lang: fr
 
 > **Exercice illustratif.** La plateforme, l'entreprise, les utilisateurs et les
 > chiffres de ce document sont fictifs, créés pour illustrer une méthode de
-> product management. Il ne décrit ni les produits ni les plans d'un employeur.
+> gestion de produit. Il ne décrit ni les produits ni les plans d'un employeur.
 
 
 > **En bref :** **Problème :** les équipements sur le terrain tombent en panne en silence et le support n'a aucune vue du parc. **Mon rôle :** chef de produit plateforme. **Décisions clés :** définir personas, cas d'usage, exigences fonctionnelles et non fonctionnelles, indicateurs de succès et déploiement par phases. **Pertinent pour :** plateformes IoT et gestion des équipements.
@@ -27,8 +27,7 @@ la configuration à distance.
 Les appareils sur le terrain tombent en panne silencieusement : les batteries
 s'épuisent, la connectivité se perd, le firmware vieillit, les configurations
 dérivent. Sans vision d'ensemble offerte par une plateforme, chaque problème
-est découvert par une réclamation client ou une visite d'installateur — les
-deux mécanismes de découverte les plus coûteux qui soient. FleetLink existe
+est découvert par une réclamation client ou une visite d'installateur — les deux modes de détection les plus coûteux qui soient. FleetLink existe
 pour rendre la santé du parc visible et exploitable avant que les clients ne
 s'en aperçoivent.
 
@@ -53,13 +52,13 @@ s'en aperçoivent.
 
 ## 3. Personas
 
-| Persona | Tâche à accomplir | À quoi ressemble le succès |
+| Persona | Tâche à accomplir | Résultat attendu |
 |---|---|---|
 | Installateur | Mettre les appareils en service rapidement sur site | L'appairage réussit du premier coup ; des messages d'erreur clairs quand ce n'est pas le cas |
 | Agent support | Diagnostiquer un appareil sans se déplacer sur site | Un seul écran : dernier contact, batterie, firmware, configuration, historique |
 | Responsable des opérations | Maintenir le parc en bonne santé à grande échelle | Une file d'exceptions, pas des données brutes ; des actions en masse avec garde-fous |
 | Gestionnaire de portefeuille | Planifier le cycle de vie et les migrations | Une vision du parc installé par version, âge et santé |
-| Réviseur sécurité | Faire confiance à la plateforme pour les identifiants des appareils | Accès au moindre privilège, piste d'audit, rotation des identifiants |
+| Responsable sécurité | Faire confiance à la plateforme pour les identifiants des appareils | Accès au moindre privilège, piste d'audit, rotation des identifiants |
 
 ## 4. Cas d'usage clés
 
@@ -79,8 +78,8 @@ s'en aperçoivent.
    des appareils concernés et confirmation de l'état appliqué pour chaque
    appareil.
 5. **Rapports du cycle de vie.** Vision du portefeuille des appareils par
-   génération, firmware, santé de la batterie et horizon de support, la donnée
-   d'entrée de la planification de fin de vie.
+   génération, firmware, santé de la batterie et horizon de support, qui sert de base à la
+   planification de fin de vie.
 
 ## 5. Exigences fonctionnelles (extrait)
 
@@ -111,7 +110,7 @@ s'en aperçoivent.
   opérations ; les services tournés vers les appareils se dégradent en douceur :
   les appareils continuent de mesurer et de mettre en mémoire tampon quand la
   plateforme est injoignable.
-- **Échelle :** conçue pour un parc installé d'un ordre de grandeur supérieur
+- **Passage à l'échelle :** conçue pour un parc installé d'un ordre de grandeur supérieur
   au parc fictif de lancement, sans refonte de l'architecture.
 - **Confidentialité :** ne collecter que le minimum de données d'appareils et de
   sites nécessaire aux cas d'usage ci-dessus ; durées de conservation définies
@@ -128,9 +127,9 @@ puissent s'intégrer sans développement sur mesure.
 |---|---|
 | Taux de réussite de la mise en service et temps médian | L'expérience installateur est la porte d'entrée de l'adoption |
 | Temps moyen de détection des pannes silencieuses | La promesse centrale de la plateforme |
-| Taux de réussite / de retour arrière des déploiements firmware | La sécurité du changement à grande échelle |
+| Taux de réussite / de retour arrière des déploiements de firmware | La sécurité du changement à grande échelle |
 | % du parc sous firmware supporté | Hygiène du cycle de vie et de la sécurité |
-| Tickets support résolus sans visite sur site | Impact sur les coûts et l'expérience client |
+| Tickets de support résolus sans visite sur site | Impact sur les coûts et l'expérience client |
 | Âge de la file d'exceptions par niveau de gravité | La capacité des opérations à suivre le rythme |
 
 Indicateurs garde-fous : taux d'erreur de mise en service par cohorte
@@ -149,7 +148,7 @@ coût de la plateforme par appareil et par mois.
 4. **Optimisation :** alertes prédictives de batterie et de santé, une fois
    l'historique suffisant pour être honnête sur la précision.
 
-Chaque phase fait l'objet d'une revue de sortie au regard des indicateurs
+Chaque phase fait l'objet d'une revue de fin de phase au regard des indicateurs
 ci-dessus ; le périmètre de la phase suivante est replanifié à partir des
 preuves, et non de l'optimisme de la feuille de route initiale.
 
@@ -171,8 +170,8 @@ preuves, et non de l'optimisme de la feuille de route initiale.
 
 ## 10. Réflexion
 
-Un PRD de plateforme est le point de rencontre du product management matériel et
-logiciel : budgets de batterie, comportement radio et réalité des installateurs
+Un PRD de plateforme est le point de rencontre de la gestion de produit
+matérielle et logicielle : budgets de batterie, comportement radio et réalité des installateurs
 d'un côté ; identité, sécurité, API et données de l'autre.
 
 La discipline est la même que dans mes cas matériel — des arbitrages
@@ -182,6 +181,6 @@ vous.
 
 ## Compétences démontrées
 
-Réflexion produit plateforme · Rédaction de PRD · Définition des personas et cas
+Réflexion sur les produits de plateforme · Rédaction de PRD · Définition des personas et cas
 d'usage · Conception d'indicateurs et de garde-fous · Exigences de sécurité et
 de confidentialité · Planification de déploiement progressif

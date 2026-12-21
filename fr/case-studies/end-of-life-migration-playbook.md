@@ -14,7 +14,7 @@ lang: fr
 > [téléchargement]({{ "/assets/downloads/eol-migration-checklist-fr.pdf" | relative_url }}).
 
 
-> **En bref :** **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner clients ni stock. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
+> **En bref :** **Problème :** retirer un équipement de première génération pendant la montée en charge de son successeur, sans abandonner les clients ni les stocks. **Mon rôle :** chef de produit de la transition. **Décisions clés :** planifier l'introduction et le retrait progressifs, le risque lié aux stocks, les obligations de support et la communication client. **Pertinent pour :** cycle de vie et migration de fin de vie.
 
 **Scénario :** Le capteur fictif de qualité de l'air intérieur
 « AirSense One », présenté dans mon
@@ -35,7 +35,7 @@ Trois modes d'échec expliquent la plupart des retraits douloureux :
 
 1. **La surprise.** Les clients ou les canaux apprennent le retrait trop tard
    pour planifier leurs budgets, leurs appels d'offres ou leurs installations.
-2. **Les stocks orphelins.** Les composants et les produits finis achetés pour
+2. **Les stocks sans débouché.** Les composants et les produits finis achetés pour
    l'ancien produit n'ont plus de débouché une fois la demande basculée vers
    le successeur.
 3. **Le parc installé abandonné.** Le support, les pièces de rechange et la
@@ -83,7 +83,7 @@ migration, et pas seulement une date.
 Le risque d'excédents et d'obsolescence se gère par le calcul, pas par
 l'espoir :
 
-- **Risque stocks = stock disponible + commandes en cours − (demande prévisionnelle
+- **Risque lié aux stocks = stock disponible + commandes en cours − (demande prévisionnelle
   jusqu'à la dernière commande + réserve de pièces de rechange).** La revoir
   chaque semaine pendant la phase de migration, composant par composant.
 - Arrêter d'abord le réapprovisionnement des composants spécifiques à cette
@@ -118,7 +118,7 @@ est l'habitude transférable.
 ## Indicateurs que je suivrais
 
 Taux de migration par segment · couverture d'approvisionnement du successeur ·
-risque lié aux stocks par composant · adoption de la dernière commande ·
+risque lié aux stocks par composant · taux de recours à la fenêtre de dernière commande ·
 tickets de support émanant du parc installé · semaines de stock dans les
 canaux. Si la migration prend du retard dans un segment, la réponse relève
 généralement de la communication ou de la préparation du successeur, rarement

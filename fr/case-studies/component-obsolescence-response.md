@@ -12,7 +12,7 @@ lang: fr
 > d'aucun employeur.
 
 
-> **En bref :** **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer achat de couverture finale, reconception et requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
+> **En bref :** **Problème :** un composant critique à source unique est abandonné et le stock s'épuise en quelques mois. **Mon rôle :** chef de produit responsable de la réponse. **Décisions clés :** comparer le dernier achat, la reconception et la requalification, et construire un plan de transition. **Pertinent pour :** gestion du cycle de vie, risque d'approvisionnement et continuité du portefeuille.
 
 **Scénario :** le capteur fictif « AirSense Two » de mes études de cas
 précédentes dépend d'un élément de mesure de la qualité de l'air en source
@@ -20,7 +20,7 @@ unique. Le fournisseur fictif annonce sa fin de vie : dernières commandes
 dans 90 jours, livraison finale six mois plus tard. Le stock actuel et les
 commandes confirmées couvrent environ cinq mois de la demande inventée de
 8 000 unités par mois. Un capteur de remplacement existe, mais il nécessite
-des modifications de la carte, un travail de calibration du firmware et une
+des modifications de la carte, un travail d'étalonnage du firmware et une
 requalification.
 
 > L'obsolescence d'un composant peut tuer une ligne de produits en bonne
@@ -42,8 +42,7 @@ Avant de débattre des solutions, établir trois faits :
 
 Dans ce scénario, le calcul est sans appel : un parcours de reconception et
 de qualification estimé à sept mois ne peut pas aboutir dans une fenêtre de
-cinq mois. Quelle que soit la réponse à long terme, un **pont** est donc
-nécessaire. Identifier cet écart tôt, c'est ce qui distingue une transition
+cinq mois. Quelle que soit la réponse à long terme, une **solution relais** est donc nécessaire. Identifier cet écart tôt, c'est ce qui distingue une transition
 maîtrisée d'une crise.
 
 ## Analyse des options
@@ -54,15 +53,15 @@ maîtrisée d'une crise.
 | B. Reconception vers le capteur de remplacement | Carte + firmware + requalification | Coût ponctuel d'ingénierie et de qualification ; évolution possible du coût unitaire | Dérive du planning ; différences de performance perceptibles par les clients |
 | C. Reconception en double source | Qualifier deux capteurs de remplacement de fournisseurs différents | Coût ponctuel le plus élevé ; deux parcours de qualification | Complexité ; volumes partagés qui affaiblissent les prix |
 | D. Accélérer la génération suivante | Avancer le produit successeur et retirer celui-ci plus tôt | Perturbation maximale ; migration des partenaires et des clients sous pression temporelle | Successeur pas prêt ; le problème se répète à plus grande échelle |
-| E. Pont + reconception (A allégé + B) | Dernier achat modeste pour couvrir la fenêtre de reconception, puis bascule | Équilibré : stock limité, un seul programme d'ingénierie | Exige une exécution disciplinée sur les deux volets |
+| E. Relais + reconception (A allégé + B) | Dernier achat modeste pour couvrir la fenêtre de reconception, puis bascule | Équilibré : stock limité, un seul programme d'ingénierie | Exige une exécution disciplinée sur les deux volets |
 
 ## Recommandation dans le scénario : E, avec C comme objectif de conception
 
 Acheter un stock de transition pour environ trois mois supplémentaires
 (assez pour couvrir la fenêtre de reconception avec une marge de sécurité,
 pas assez pour devenir un problème d'entrepôt) et reconcevoir vers le
-capteur de remplacement, en disposant la carte de sorte qu'une seconde
-source puisse être qualifiée plus tard sans nouvelle reconception. L'option D
+capteur de remplacement, en concevant la carte de sorte qu'une seconde source puisse être qualifiée
+  plus tard sans nouvelle reconception. L'option D
 est rejetée : accélérer un successeur sous la contrainte échange un problème
 de composant contre un problème de produit. L'option A seule est rejetée
 parce qu'elle convertit un risque d'approvisionnement en pari sur les stocks
@@ -89,7 +88,7 @@ l'ordre, aux questions suivantes :
 
 | Risque | Mesure d'atténuation |
 |---|---|
-| Performance du capteur de remplacement différente (précision, dérive, temps de chauffe) | Comparaison précoce sur banc par rapport à l'ancien composant ; plan de calibration dans le firmware ; revue des spécifications côté client avant engagement |
+| Performance du capteur de remplacement différente (précision, dérive, temps de chauffe) | Comparaison précoce sur banc par rapport à l'ancien composant ; plan d'étalonnage dans le firmware ; revue des spécifications côté client avant engagement |
 | Glissement de la qualification ou de la certification | Stock de transition dimensionné avec marge ; parcours de test parallèles ; revues de jalons hebdomadaires |
 | Pic de demande pendant la fenêtre de transition | Règles d'allocation convenues à l'avance avec les Ventes ; quantité du dernier achat revue à la date limite de commande, pas avant |
 | Livraison finale du fournisseur incomplète ou en retard | Allocation confirmée par écrit ; livraisons fractionnées ; stock de sécurité détenu séparément du stock de production |
@@ -100,7 +99,7 @@ l'ordre, aux questions suivantes :
 Revue transversale hebdomadaire (ingénierie, supply chain, opérations,
 ventes, support) autour de trois chiffres : la couverture du stock de
 transition en semaines, l'état des jalons de reconception et la demande
-prévisionnelle. Escalader sur les écarts, pas sur le calendrier.
+prévisionnelle. Faire remonter les écarts, pas le calendrier.
 
 La communication client suit la même règle qu'en fin de vie : le plan de
 continuité d'abord, pour que le marché entende une solution avant d'entendre
@@ -113,11 +112,10 @@ La réponse à l'obsolescence la moins chère est celle conçue à l'avance :
 - **Double source pour les composants critiques** dès la conception, ou au
   minimum une conception permettant une seconde source (empreinte,
   abstraction dans le firmware).
-- **Suivi du cycle de vie** de la nomenclature : revues du statut des
-  fournisseurs à cadence fixe, avec vérification des années
-  d'approvisionnement pour les composants en source unique.
+- **Suivi du cycle de vie** de la nomenclature : revues du statut des fournisseurs à intervalles réguliers, avec contrôle de la couverture de stock (en années) pour les composants en
+  source unique.
 - **Couches d'abstraction** dans le firmware, pour qu'un changement de
-  capteur soit une tâche de calibration, pas une réécriture.
+  capteur soit une tâche d'étalonnage, pas une réécriture.
 - **Délais de préavis contractuels** négociés avant d'en avoir besoin.
 
 ## Réflexion
@@ -125,7 +123,7 @@ La réponse à l'obsolescence la moins chère est celle conçue à l'avance :
 L'obsolescence n'est pas un coup de malchance ; c'est un événement programmé
 que l'on voit venir ou non. La contribution du chef de produit est rarement
 technique — elle consiste à mesurer honnêtement le temps disponible, à
-forcer les options sur une seule page et à obtenir une décision pendant
+condenser les options sur une seule page et à obtenir une décision pendant
 qu'il existe encore des options.
 
 ## Compétences démontrées
