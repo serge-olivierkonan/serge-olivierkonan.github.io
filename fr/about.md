@@ -76,7 +76,7 @@ en condition
 
 P&L · Tarification et effets de change · Prévisions/S&OP · Stocks et
 excédents/obsolescence · Support aux appels d'offres · Accompagnement des
-partenaires de distribution · Lettres d'information produit et formation/documents destinés aux clients
+partenaires de distribution · Lettres d'information produit · Supports de formation et documentation client
 
 </div>
 
