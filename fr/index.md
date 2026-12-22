@@ -54,7 +54,7 @@ protéger à la fois l'autonomie, la fiabilité et le coût unitaire.
 
 <div class="focus-card" markdown="1">
 
-**Tarification et portefeuille** — Des prix construits à partir des coûts, de
+**Tarification et portefeuille** : Des prix construits à partir des coûts, de
 l'économie des canaux de distribution et du positionnement concurrentiel ; des décisions jugées
 sur la marge, pas seulement sur le volume.
 
@@ -69,7 +69,7 @@ transitions de fin de vie vécues par les clients comme une continuité.
 
 <div class="focus-card" markdown="1">
 
-**Interopérabilité, sécurité et conformité** — Normes ouvertes, sécurisation des appareils tout au long de leur cycle de vie et préparation aux réglementations régionales pour des produits
+**Interopérabilité, sécurité et conformité** : Normes ouvertes, sécurisation des appareils tout au long de leur cycle de vie et préparation aux réglementations régionales pour des produits
 connectés devant s'intégrer dans des écosystèmes multi-fournisseurs des opérateurs de réseaux.
 
 </div>
