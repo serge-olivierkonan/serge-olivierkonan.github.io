@@ -75,6 +75,9 @@ exercices fictifs et des sources publiques.
   la stratégie, des exigences et du développement jusqu'à la fin de vie
 - Collaboration transverse avec les équipes des ventes, des offres, de l'ingénierie et des services professionnels pour aligner les développements sur les exigences
   du marché
+- Collaborer avec d'autres chefs de produit à l'intégration de modules de
+  communication dans une plateforme SaaS cloud de collecte et de gestion des
+  données de comptage
 - Communication interne et externe sur le portefeuille ; présentation des
   produits aux clients potentiels et représentation lors d'événements du
   secteur
@@ -87,6 +90,12 @@ exercices fictifs et des sources publiques.
 
 - Je diagnostique et je résous des problèmes complexes de matériel, logiciel,
   bases de données et réseaux sur des déploiements mondiaux.
+- Assurer le support de plateformes SaaS utilisées par les opérateurs de
+  réseaux et les villes : un système de tête de réseau universel pour les
+  données de comptage et une plateforme centrale de gestion d'équipements
+  pour la ville intelligente, sur l'électricité, l'eau et l'éclairage public
+- Travailler avec des fournisseurs de connectivité MVNO sur la connectivité
+  cellulaire derrière ces plateformes
 - Installation, maintenance et administration de systèmes, applications et
   infrastructures, y compris bases SQL et environnements Windows/Azure
 - Analyse des problèmes liés aux produits et aux processus, développement de solutions

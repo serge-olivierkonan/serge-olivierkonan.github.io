@@ -71,6 +71,8 @@ exercises and public sources.
   requirements and development through end-of-life
 - Working cross-functionally with sales, bid, engineering and professional
   services teams to align developments with market requirements
+- Collaborating with other product managers on integrating communication
+  modules into a cloud SaaS platform for meter data collection and management
 - Leading internal and external portfolio communications; presenting products
   to prospective customers and representing the portfolio at industry events
 - Coordinating interoperability, product-security and regional compliance
@@ -83,6 +85,11 @@ exercises and public sources.
 
 - Troubleshot and resolved complex hardware, software, database and networking
   problems across global deployments
+- Supporting SaaS platforms used by utilities and cities: a universal head-end
+  system for meter data and a central management platform for smart city
+  devices, across electricity, water and street lighting
+- Working with MVNO connectivity providers on the cellular connectivity
+  behind those platforms
 - Installed, maintained and administered systems, applications and
   infrastructure, including SQL databases and Windows/Azure environments
 - Investigated product and process issues, developed technical solutions, and
