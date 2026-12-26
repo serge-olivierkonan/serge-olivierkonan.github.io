@@ -245,3 +245,45 @@ a:visited { color: #5b4a8a; }
   .site-nav .page-link:not(:last-child) { margin-right: 12px; }
 }
 
+/* ---------- Animation layer: portfolio cut (26 Dec 2026) ----------
+   Hero entrance + card/link hovers + press states. No scroll reveal.
+   Pure CSS, no JS: content is never hidden by a script, printing is
+   unaffected, and reduced-motion settings switch it all off. */
+@keyframes pf-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-panel > * { animation: pf-rise .55s cubic-bezier(.22,1,.36,1) both; }
+.hero-panel > .hero-photo { animation-delay: .02s; }
+.hero-panel > .hero-eyebrow { animation-delay: .08s; }
+.hero-panel > h1 { animation-delay: .14s; }
+.hero-panel > p { animation-delay: .22s; }
+.hero-panel > .hero-actions { animation-delay: .30s; }
+
+.focus-card, .case-card {
+  transition: transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s ease, border-color .25s ease;
+}
+.focus-card:hover, .case-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba($ink, .12);
+  border-color: $violet-mid;
+}
+.focus-card.skills-card:hover {
+  border-color: $cyan;
+  box-shadow: 0 12px 26px rgba($ink, .28);
+}
+
+.btn-primary, .btn-secondary {
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .12s ease;
+}
+.btn-primary:active, .btn-secondary:active { transform: scale(.97); }
+
+.site-nav .page-link { transition: color .2s ease; }
+
+.share-btn { transition: border-color .2s ease, color .2s ease, transform .12s ease; }
+.share-btn:active { transform: scale(.94); }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-panel > * { animation: none; }
+  .focus-card, .case-card, .btn-primary, .btn-secondary, .share-btn { transition: none; }
+}
